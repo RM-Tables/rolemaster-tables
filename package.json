@@ -2,14 +2,13 @@
   "name": "rolemaster-tables",
   "version": "0.1.0",
   "private": true,
-  "description": "Unofficial, non-commercial fan transcription of Rolemaster combat tables as JSON + Markdown.",
+  "description": "Unofficial, non-commercial fan transcription of Rolemaster combat tables as JSON",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",
   "engines": { "node": ">=18" },
   "scripts": {
     "validate": "node tools/validate.mjs",
-    "render": "node tools/render-markdown.mjs",
-    "check": "node tools/validate.mjs && node tools/render-markdown.mjs && git diff --exit-code -- markdown",
+    "check": "node tools/validate.mjs",
     "example": "node tools/example.mjs"
   }
 }

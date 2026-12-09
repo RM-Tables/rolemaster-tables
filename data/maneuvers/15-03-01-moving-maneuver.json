@@ -1,0 +1,1279 @@
+{
+  "$schema": "../../schema/result-table.schema.json",
+  "id": "15.3.1",
+  "slug": "moving-maneuver",
+  "kind": "maneuver-table",
+  "category": "moving",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "15.3.1"
+  },
+  "name": {
+    "en": "Moving Maneuver Table",
+    "es": "Tabla de maniobras de movimiento"
+  },
+  "columns": [
+    {
+      "id": "routine",
+      "label": {
+        "en": "Routine",
+        "es": "Rutina"
+      }
+    },
+    {
+      "id": "easy",
+      "label": {
+        "en": "Easy",
+        "es": "Muy fácil"
+      }
+    },
+    {
+      "id": "light",
+      "label": {
+        "en": "Light",
+        "es": "Fácil"
+      }
+    },
+    {
+      "id": "medium",
+      "label": {
+        "en": "Medium",
+        "es": "Normal"
+      }
+    },
+    {
+      "id": "hard",
+      "label": {
+        "en": "Hard",
+        "es": "Difícil"
+      }
+    },
+    {
+      "id": "very-hard",
+      "label": {
+        "en": "Very Hard",
+        "es": "Muy difícil"
+      }
+    },
+    {
+      "id": "extremely-hard",
+      "label": {
+        "en": "Extremely Hard",
+        "es": "Extremadamente difícil"
+      }
+    },
+    {
+      "id": "sheer-folly",
+      "label": {
+        "en": "Sheer Folly",
+        "es": "Prácticamente imposible"
+      }
+    },
+    {
+      "id": "absurd",
+      "label": {
+        "en": "Absurd",
+        "es": "Absurdo"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": null,
+      "max": -200,
+      "results": {
+        "routine": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. 3 HP damage, unconscious for 3 rounds.",
+            "es": "Caída. 3 PG de daño, inconsciente durante 3 asaltos."
+          }
+        },
+        "easy": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Broken forearm. 5 HP damage, unconscious for 2 rounds.",
+            "es": "Caída. Antebrazo roto. 5 PG de daño, inconsciente durante 2 asaltos."
+          }
+        },
+        "light": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Broken arm, 10 HP damage. Unconscious for 5 rounds. Fall again upon waking.",
+            "es": "Caída. Brazo roto, 10 PG de daño. Inconsciente durante 5 asaltos. Caída de nuevo al despertar."
+          }
+        },
+        "medium": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Broken arm/leg, 15 HP damage. Unconscious for 5 rounds. Requires medical attention to move.",
+            "es": "Caída. Brazo/pierna roto, 15 PG de daño. Inconsciente durante 5 asaltos. Necesita atención médica para moverse."
+          }
+        },
+        "hard": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Broken arm and leg, 20 HP damage. Stunned and rolling. Requires immediate medical attention.",
+            "es": "Caída. Brazo y pierna rotos, 20 PG de daño. Aturdido y rodando. Necesita atención médica inmediata."
+          }
+        },
+        "very-hard": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Arm and leg broken, 25 HP damage. Broken ribs. Bleeding. Requires immediate medical attention.",
+            "es": "Caída. Brazo y pierna rotos, 25 PG de daño. Costillas rotas. Hemorragia. Necesita atención médica inmediata."
+          }
+        },
+        "extremely-hard": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Both legs broken, 30 HP damage. Unconscious. Critical compound fractures.",
+            "es": "Caída. Ambas piernas rotas, 30 PG de daño. Inconsciente. Fracturas abiertas críticas."
+          }
+        },
+        "sheer-folly": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Multiple compound fractures, 40 HP damage. Mortal condition: death in 1d10 rounds without medical attention.",
+            "es": "Caída. Múltiples fracturas abiertas, 40 PG de daño. Condición mortal: muerte en 1d10 asaltos sin atención médica."
+          }
+        },
+        "absurd": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Crushed skull. Instant death unless wearing a helm (in which case, 50 HP damage, unconscious indefinitely).",
+            "es": "Caída. Cráneo aplastado. Muerte instantánea a menos que lleve yelmo (en cuyo caso, 50 PG de daño, inconsciente indefinidamente)."
+          }
+        }
+      }
+    },
+    {
+      "min": -199,
+      "max": -151,
+      "results": {
+        "routine": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "easy": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. 1 HP damage, unconscious for 2 rounds.",
+            "es": "Caída. 1 PG de daño, inconsciente durante 2 asaltos."
+          }
+        },
+        "light": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. 1 HP damage, unconscious for 4 rounds. Disoriented upon recovery.",
+            "es": "Caída. 1 PG de daño, inconsciente durante 4 asaltos. Desorientado al recuperarse."
+          }
+        },
+        "medium": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. 10 HP damage, unconscious for 5 rounds. Requires medical attention: vital organs affected.",
+            "es": "Caída. 10 PG de daño, inconsciente durante 5 asaltos. Necesita atención médica: órganos vitales afectados."
+          }
+        },
+        "hard": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Broken leg, 15 HP damage, unconscious for 3 rounds. Cannot walk without aid.",
+            "es": "Caída. Pierna rota, 15 PG de daño, inconsciente durante 3 asaltos. No puede caminar sin ayuda."
+          }
+        },
+        "very-hard": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Multiple fractures, 20 HP damage. Unconscious. Broken ribs impede breathing.",
+            "es": "Caída. Múltiples fracturas, 20 PG de daño. Inconsciente. Costillas rotas impiden respirar."
+          }
+        },
+        "extremely-hard": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Broken leg and spinal injury, 25 HP damage. Paralyzed below the waist until healed.",
+            "es": "Caída. Pierna rota y lesión espinal, 25 PG de daño. Paralizado de cintura para abajo hasta ser curado."
+          }
+        },
+        "sheer-folly": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Catastrophic injuries, 30 HP damage. Unconscious for 1d10 rounds. Critical condition.",
+            "es": "Caída. Lesiones catastróficas, 30 PG de daño. Inconsciente durante 1d10 asaltos. Estado crítico."
+          }
+        },
+        "absurd": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Crushed flat, 35 HP damage. Multiple organ failure. Death in 1d10 rounds without immediate magical healing.",
+            "es": "Caída. Aplastado, 35 PG de daño. Fallo multiorgánico. Muerte en 1d10 asaltos sin curación mágica inmediata."
+          }
+        }
+      }
+    },
+    {
+      "min": -150,
+      "max": -101,
+      "results": {
+        "routine": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "easy": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "light": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. 1 HP damage, unconscious for 2 rounds.",
+            "es": "Caída. 1 PG de daño, inconsciente durante 2 asaltos."
+          }
+        },
+        "medium": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Twisted ankle, 3 HP damage. Movement at half speed for 24 hours.",
+            "es": "Caída. Tobillo torcido, 3 PG de daño. Movimiento a mitad de velocidad durante 24 horas."
+          }
+        },
+        "hard": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Broken arm, 5 HP damage. Stunned for 3 rounds.",
+            "es": "Caída. Brazo roto, 5 PG de daño. Aturdido durante 3 asaltos."
+          }
+        },
+        "very-hard": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Broken arm, 12 HP damage. Unconscious for 3 rounds. Requires medical attention.",
+            "es": "Caída. Brazo roto, 12 PG de daño. Inconsciente durante 3 asaltos. Necesita atención médica."
+          }
+        },
+        "extremely-hard": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Broken arm, 12 HP damage. Concussion. Stunned for 5 rounds.",
+            "es": "Caída. Brazo roto, 12 PG de daño. Conmoción cerebral. Aturdido durante 5 asaltos."
+          }
+        },
+        "sheer-folly": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. 15 HP damage. Broken ribs. Unconscious for 3 rounds. Internal bleeding.",
+            "es": "Caída. 15 PG de daño. Costillas rotas. Inconsciente durante 3 asaltos. Hemorragia interna."
+          }
+        },
+        "absurd": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. 20 HP damage. Broken arm and ribs. Internal bleeding. Medical emergency.",
+            "es": "Caída. 20 PG de daño. Brazo y costillas rotos. Hemorragia interna. Emergencia médica."
+          }
+        }
+      }
+    },
+    {
+      "min": -100,
+      "max": -51,
+      "results": {
+        "routine": {
+          "status": "partial",
+          "percentComplete": 10
+        },
+        "easy": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "light": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "medium": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. 3 HP damage. Stunned for 1 round.",
+            "es": "Caída. 3 PG de daño. Aturdido durante 1 asalto."
+          }
+        },
+        "hard": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Twisted ankle, 2 HP damage. -25 penalty to movement for 12 hours.",
+            "es": "Caída. Tobillo torcido, 2 PG de daño. Penalización de -25 al movimiento durante 12 horas."
+          }
+        },
+        "very-hard": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. Bruised ribs, 5 HP damage. -10 to all actions for 2 rounds.",
+            "es": "Caída. Costillas magulladas, 5 PG de daño. -10 a todas las acciones durante 2 asaltos."
+          }
+        },
+        "extremely-hard": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. 8 HP damage. Twisted knee. -30 penalty to movement for 24 hours.",
+            "es": "Caída. 8 PG de daño. Rodilla torcida. Penalización de -30 al movimiento durante 24 horas."
+          }
+        },
+        "sheer-folly": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. 10 HP damage. Broken finger. Stunned for 2 rounds.",
+            "es": "Caída. 10 PG de daño. Dedo roto. Aturdido durante 2 asaltos."
+          }
+        },
+        "absurd": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. 15 HP damage. Broken wrist. Stunned for 3 rounds. -20 to all actions.",
+            "es": "Caída. 15 PG de daño. Muñeca rota. Aturdido durante 3 asaltos. -20 a todas las acciones."
+          }
+        }
+      }
+    },
+    {
+      "min": -50,
+      "max": -26,
+      "results": {
+        "routine": {
+          "status": "partial",
+          "percentComplete": 30
+        },
+        "easy": {
+          "status": "partial",
+          "percentComplete": 10
+        },
+        "light": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "medium": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "hard": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. 1 HP damage. Stunned for 1 round.",
+            "es": "Caída. 1 PG de daño. Aturdido durante 1 asalto."
+          }
+        },
+        "very-hard": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. 2 HP damage. Lose balance, -10 to actions next round.",
+            "es": "Caída. 2 PG de daño. Pierdes el equilibrio, -10 a acciones en el siguiente asalto."
+          }
+        },
+        "extremely-hard": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. 3 HP damage. Stunned for 1 round.",
+            "es": "Caída. 3 PG de daño. Aturdido durante 1 asalto."
+          }
+        },
+        "sheer-folly": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. 5 HP damage. Stunned for 2 rounds.",
+            "es": "Caída. 5 PG de daño. Aturdido durante 2 asaltos."
+          }
+        },
+        "absurd": {
+          "status": "failure",
+          "text": {
+            "en": "Fall. 8 HP damage. Stunned for 2 rounds. -10 to actions next round.",
+            "es": "Caída. 8 PG de daño. Aturdido durante 2 asaltos. -10 a acciones en el siguiente asalto."
+          }
+        }
+      }
+    },
+    {
+      "min": -25,
+      "max": 0,
+      "results": {
+        "routine": {
+          "status": "partial",
+          "percentComplete": 50
+        },
+        "easy": {
+          "status": "partial",
+          "percentComplete": 30
+        },
+        "light": {
+          "status": "partial",
+          "percentComplete": 10
+        },
+        "medium": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "hard": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "very-hard": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "extremely-hard": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "sheer-folly": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "absurd": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        }
+      }
+    },
+    {
+      "min": 1,
+      "max": 20,
+      "results": {
+        "routine": {
+          "status": "partial",
+          "percentComplete": 70
+        },
+        "easy": {
+          "status": "partial",
+          "percentComplete": 50
+        },
+        "light": {
+          "status": "partial",
+          "percentComplete": 30
+        },
+        "medium": {
+          "status": "partial",
+          "percentComplete": 10
+        },
+        "hard": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "very-hard": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "extremely-hard": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "sheer-folly": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "absurd": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        }
+      }
+    },
+    {
+      "min": 21,
+      "max": 40,
+      "results": {
+        "routine": {
+          "status": "partial",
+          "percentComplete": 80
+        },
+        "easy": {
+          "status": "partial",
+          "percentComplete": 70
+        },
+        "light": {
+          "status": "partial",
+          "percentComplete": 50
+        },
+        "medium": {
+          "status": "partial",
+          "percentComplete": 30
+        },
+        "hard": {
+          "status": "partial",
+          "percentComplete": 10
+        },
+        "very-hard": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "extremely-hard": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "sheer-folly": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "absurd": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        }
+      }
+    },
+    {
+      "min": 41,
+      "max": 55,
+      "results": {
+        "routine": {
+          "status": "partial",
+          "percentComplete": 90
+        },
+        "easy": {
+          "status": "partial",
+          "percentComplete": 80
+        },
+        "light": {
+          "status": "partial",
+          "percentComplete": 70
+        },
+        "medium": {
+          "status": "partial",
+          "percentComplete": 50
+        },
+        "hard": {
+          "status": "partial",
+          "percentComplete": 30
+        },
+        "very-hard": {
+          "status": "partial",
+          "percentComplete": 10
+        },
+        "extremely-hard": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "sheer-folly": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "absurd": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        }
+      }
+    },
+    {
+      "min": 56,
+      "max": 65,
+      "results": {
+        "routine": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "easy": {
+          "status": "partial",
+          "percentComplete": 90
+        },
+        "light": {
+          "status": "partial",
+          "percentComplete": 80
+        },
+        "medium": {
+          "status": "partial",
+          "percentComplete": 70
+        },
+        "hard": {
+          "status": "partial",
+          "percentComplete": 50
+        },
+        "very-hard": {
+          "status": "partial",
+          "percentComplete": 30
+        },
+        "extremely-hard": {
+          "status": "partial",
+          "percentComplete": 10
+        },
+        "sheer-folly": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "absurd": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        }
+      }
+    },
+    {
+      "min": 66,
+      "max": 75,
+      "results": {
+        "routine": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "easy": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "light": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "medium": {
+          "status": "partial",
+          "percentComplete": 80
+        },
+        "hard": {
+          "status": "partial",
+          "percentComplete": 50
+        },
+        "very-hard": {
+          "status": "partial",
+          "percentComplete": 30
+        },
+        "extremely-hard": {
+          "status": "partial",
+          "percentComplete": 10
+        },
+        "sheer-folly": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "absurd": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        }
+      }
+    },
+    {
+      "min": 76,
+      "max": 85,
+      "results": {
+        "routine": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "easy": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "light": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "medium": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "hard": {
+          "status": "partial",
+          "percentComplete": 70
+        },
+        "very-hard": {
+          "status": "partial",
+          "percentComplete": 50
+        },
+        "extremely-hard": {
+          "status": "partial",
+          "percentComplete": 30
+        },
+        "sheer-folly": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        },
+        "absurd": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        }
+      }
+    },
+    {
+      "min": 86,
+      "max": 95,
+      "results": {
+        "routine": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "easy": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "light": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "medium": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "very-hard": {
+          "status": "partial",
+          "percentComplete": 50
+        },
+        "extremely-hard": {
+          "status": "partial",
+          "percentComplete": 30
+        },
+        "sheer-folly": {
+          "status": "partial",
+          "percentComplete": 10
+        },
+        "absurd": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 105,
+      "results": {
+        "routine": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "easy": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "light": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "medium": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "very-hard": {
+          "status": "partial",
+          "percentComplete": 70
+        },
+        "extremely-hard": {
+          "status": "partial",
+          "percentComplete": 50
+        },
+        "sheer-folly": {
+          "status": "partial",
+          "percentComplete": 30
+        },
+        "absurd": {
+          "status": "no-action",
+          "text": {
+            "en": "No action. The maneuver cannot be attempted at this difficulty.",
+            "es": "Sin acción. La maniobra no puede intentarse a esta dificultad."
+          }
+        }
+      }
+    },
+    {
+      "min": 106,
+      "max": 115,
+      "results": {
+        "routine": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "easy": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "light": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "medium": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "very-hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "extremely-hard": {
+          "status": "partial",
+          "percentComplete": 70
+        },
+        "sheer-folly": {
+          "status": "partial",
+          "percentComplete": 50
+        },
+        "absurd": {
+          "status": "partial",
+          "percentComplete": 10
+        }
+      }
+    },
+    {
+      "min": 116,
+      "max": 125,
+      "results": {
+        "routine": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "easy": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "light": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "medium": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "very-hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "extremely-hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "sheer-folly": {
+          "status": "partial",
+          "percentComplete": 50
+        },
+        "absurd": {
+          "status": "partial",
+          "percentComplete": 30
+        }
+      }
+    },
+    {
+      "min": 126,
+      "max": 135,
+      "results": {
+        "routine": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "easy": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "light": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "medium": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "very-hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "extremely-hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "sheer-folly": {
+          "status": "partial",
+          "percentComplete": 70
+        },
+        "absurd": {
+          "status": "partial",
+          "percentComplete": 30
+        }
+      }
+    },
+    {
+      "min": 136,
+      "max": 145,
+      "results": {
+        "routine": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "easy": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "light": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "medium": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "very-hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "extremely-hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "sheer-folly": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "absurd": {
+          "status": "partial",
+          "percentComplete": 50
+        }
+      }
+    },
+    {
+      "min": 146,
+      "max": 165,
+      "results": {
+        "routine": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "easy": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "light": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "medium": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "very-hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "extremely-hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "sheer-folly": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "absurd": {
+          "status": "partial",
+          "percentComplete": 70
+        }
+      }
+    },
+    {
+      "min": 166,
+      "max": 185,
+      "results": {
+        "routine": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "easy": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "light": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "medium": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "very-hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "extremely-hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "sheer-folly": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "absurd": {
+          "status": "success",
+          "percentComplete": 100
+        }
+      }
+    },
+    {
+      "min": 186,
+      "max": 225,
+      "results": {
+        "routine": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "easy": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "light": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "medium": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "very-hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "extremely-hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "sheer-folly": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "absurd": {
+          "status": "success",
+          "percentComplete": 100
+        }
+      }
+    },
+    {
+      "min": 226,
+      "max": 275,
+      "results": {
+        "routine": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "easy": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "light": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "medium": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "very-hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "extremely-hard": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "sheer-folly": {
+          "status": "success",
+          "percentComplete": 100
+        },
+        "absurd": {
+          "status": "success",
+          "percentComplete": 100
+        }
+      }
+    },
+    {
+      "min": 276,
+      "max": null,
+      "results": {
+        "routine": {
+          "status": "extraordinary",
+          "text": {
+            "en": "Extraordinary movement! The maneuver is completed with exceptional grace and speed. Gain +20 bonus to your next action.",
+            "es": "¡Movimiento extraordinario! La maniobra se completa con gracia y velocidad excepcionales. Bonificación de +20 a tu siguiente acción."
+          }
+        },
+        "easy": {
+          "status": "extraordinary",
+          "text": {
+            "en": "Extraordinary movement! The maneuver is completed with exceptional grace and speed. Gain +20 bonus to your next action.",
+            "es": "¡Movimiento extraordinario! La maniobra se completa con gracia y velocidad excepcionales. Bonificación de +20 a tu siguiente acción."
+          }
+        },
+        "light": {
+          "status": "extraordinary",
+          "text": {
+            "en": "Extraordinary movement! The maneuver is completed with exceptional grace and speed. Gain +20 bonus to your next action.",
+            "es": "¡Movimiento extraordinario! La maniobra se completa con gracia y velocidad excepcionales. Bonificación de +20 a tu siguiente acción."
+          }
+        },
+        "medium": {
+          "status": "extraordinary",
+          "text": {
+            "en": "Extraordinary movement! The maneuver is completed with exceptional grace and speed. Gain +20 bonus to your next action.",
+            "es": "¡Movimiento extraordinario! La maniobra se completa con gracia y velocidad excepcionales. Bonificación de +20 a tu siguiente acción."
+          }
+        },
+        "hard": {
+          "status": "extraordinary",
+          "text": {
+            "en": "Extraordinary movement! The maneuver is completed with exceptional grace and speed. Gain +20 bonus to your next action.",
+            "es": "¡Movimiento extraordinario! La maniobra se completa con gracia y velocidad excepcionales. Bonificación de +20 a tu siguiente acción."
+          }
+        },
+        "very-hard": {
+          "status": "extraordinary",
+          "text": {
+            "en": "Extraordinary movement! The maneuver is completed with exceptional grace and speed. Gain +20 bonus to your next action.",
+            "es": "¡Movimiento extraordinario! La maniobra se completa con gracia y velocidad excepcionales. Bonificación de +20 a tu siguiente acción."
+          }
+        },
+        "extremely-hard": {
+          "status": "extraordinary",
+          "text": {
+            "en": "Extraordinary movement! The maneuver is completed with exceptional grace and speed. Gain +20 bonus to your next action.",
+            "es": "¡Movimiento extraordinario! La maniobra se completa con gracia y velocidad excepcionales. Bonificación de +20 a tu siguiente acción."
+          }
+        },
+        "sheer-folly": {
+          "status": "extraordinary",
+          "text": {
+            "en": "Extraordinary movement! The maneuver is completed with exceptional grace and speed. Gain +20 bonus to your next action.",
+            "es": "¡Movimiento extraordinario! La maniobra se completa con gracia y velocidad excepcionales. Bonificación de +20 a tu siguiente acción."
+          }
+        },
+        "absurd": {
+          "status": "extraordinary",
+          "text": {
+            "en": "Extraordinary movement! The maneuver is completed with exceptional grace and speed. Gain +20 bonus to your next action.",
+            "es": "¡Movimiento extraordinario! La maniobra se completa con gracia y velocidad excepcionales. Bonificación de +20 a tu siguiente acción."
+          }
+        }
+      }
+    }
+  ]
+}

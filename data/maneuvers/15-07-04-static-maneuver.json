@@ -1,0 +1,341 @@
+{
+  "$schema": "../../schema/result-table.schema.json",
+  "id": "15.7.4",
+  "slug": "static-maneuver",
+  "kind": "maneuver-table",
+  "category": "static",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "15.7.4"
+  },
+  "name": {
+    "en": "Static Maneuver Table",
+    "es": "Tabla de maniobras estáticas"
+  },
+  "columns": [
+    {
+      "id": "general",
+      "label": {
+        "en": "General",
+        "es": "General"
+      }
+    },
+    {
+      "id": "influence",
+      "label": {
+        "en": "Influence",
+        "es": "Influencia e Interacción"
+      }
+    },
+    {
+      "id": "locks-and-traps",
+      "label": {
+        "en": "Locks & Traps",
+        "es": "Cerraduras y Trampas"
+      }
+    },
+    {
+      "id": "runes-and-objects",
+      "label": {
+        "en": "Runes & Objects",
+        "es": "Runas y Objetos"
+      }
+    },
+    {
+      "id": "perception",
+      "label": {
+        "en": "Perception",
+        "es": "Percepción"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": null,
+      "max": -26,
+      "results": {
+        "general": {
+          "status": "failure",
+          "text": {
+            "en": "FAILURE: You fail spectacularly and, if possible, achieve the opposite of what you intended.",
+            "es": "FRACASO: fallas espectacularmente y, en lo posible, consigues lo contrario a lo que pretendías."
+          }
+        },
+        "influence": {
+          "status": "failure",
+          "text": {
+            "en": "FAILURE: Your clumsy attempt at coercion turns the audience against you, intimidated in the opposite direction of what you intended. Unless circumstances change, any further attempt to influence them will fail.",
+            "es": "FRACASO: tu descuidado intento de coerción te echa encima a la audiencia, que queda intimidada al revés de lo que pretendías. A menos que cambien las circunstancias, cualquier nuevo intento de influenciarles fallará."
+          }
+        },
+        "locks-and-traps": {
+          "status": "failure",
+          "text": {
+            "en": "FAILURE: If picking a lock, your pick breaks off inside, making it impossible to open without removing the piece (requires a separate roll by someone else). Any trap connected to the lock triggers; if disarming a trap, it goes off.",
+            "es": "FRACASO: si intentabas forzar una cerradura, se te rompe la ganzúa y queda trabada dentro, haciéndolo imposible abrirla sin sacar el trozo (esto requiere otra tirada hecha por otro). Cualquier trampa conectada con la cerradura se dispara; si estabas desactivando una trampa, se dispara."
+          }
+        },
+        "runes-and-objects": {
+          "status": "failure",
+          "text": {
+            "en": "FAILURE: Any spell or ability in the magic item or scroll activates against you. The item is destroyed and you lose access to its spells or properties.",
+            "es": "FRACASO: cualquier hechizo o capacidad que hubiera en el objeto o papel mágico se activa contra ti. El ítem se destruye y pierdes la posibilidad de utilizar sus hechizos o propiedades."
+          }
+        },
+        "perception": {
+          "status": "failure",
+          "text": {
+            "en": "FAILURE: Not only do you gain no information, but what you think you perceived is worthless — you have confused the details or misunderstood. You cannot examine this subject in this location again.",
+            "es": "FRACASO: no sólo no consigues información alguna sino que la que obtienes carece de valor, ya que has confundido los detalles o has entendido mal. No puedes abordar de nuevo el tema en ese lugar."
+          }
+        }
+      }
+    },
+    {
+      "min": -25,
+      "max": 4,
+      "results": {
+        "general": {
+          "status": "failure",
+          "text": {
+            "en": "TOTAL FAILURE: Your incompetence causes a mental block and any static action attempted in the next 10 minutes (60 rounds) will automatically fail (see 05 to 75).",
+            "es": "FALLO TOTAL: tu incompetencia te ocasiona un bloqueo mental y cualquier acción estática intentada durante los 10 próximos minutos (60 asaltos) fallará (ver 05 a 75)."
+          }
+        },
+        "influence": {
+          "status": "failure",
+          "text": {
+            "en": "TOTAL FAILURE: Your audience rejects you, causing you to lose confidence and authority. Any attempt to influence them in the next 30 minutes (360 rounds) automatically fails (see 05 to 75).",
+            "es": "FALLO TOTAL: tu audiencia te rechaza, haciéndote perder la confianza y el aspecto de autoridad. Cualquier intento de influenciar en los siguientes 30 minutos (360 asaltos) falla (ver 05 a 75)."
+          }
+        },
+        "locks-and-traps": {
+          "status": "failure",
+          "text": {
+            "en": "TOTAL FAILURE: You have developed a mental block with this lock/trap and will automatically fail any subsequent attempt. If there is a trap or trapped lock, there is a 50% chance it triggers.",
+            "es": "FALLO TOTAL: has desarrollado un bloqueo mental en esta cerradura/trampa y fallarás automáticamente en cualquier intento posterior. Si se trata de una trampa o una cerradura con trampa, hay un 50% de probabilidad de que se dispare."
+          }
+        },
+        "runes-and-objects": {
+          "status": "failure",
+          "text": {
+            "en": "TOTAL FAILURE: You have developed a mental block with this rune/object and will automatically fail any subsequent attempt. There is a 50% chance the spell triggers.",
+            "es": "FALLO TOTAL: has desarrollado un bloqueo mental en esta runa/objeto y fallarás automáticamente en cualquier intento posterior. Hay un 50% de probabilidad de que el hechizo se dispare."
+          }
+        },
+        "perception": {
+          "status": "failure",
+          "text": {
+            "en": "TOTAL FAILURE: The confusion creates a mental block. All rolls you make in the next 10 minutes (60 rounds) automatically fail (see 05 to 75).",
+            "es": "FALLO TOTAL: la confusión te crea un bloqueo mental. Estás perdido y todas las tiradas que realizas en los próximos 10 minutos (60 asaltos) fallarán automáticamente (ver 05 a 75)."
+          }
+        }
+      }
+    },
+    {
+      "min": 5,
+      "max": 75,
+      "results": {
+        "general": {
+          "status": "failure",
+          "text": {
+            "en": "FAILURE: You have failed. You cannot attempt this action in the same location until the following day.",
+            "es": "FALLO: has fallado. No puedes intentar de nuevo esa acción en el mismo lugar hasta el día siguiente."
+          }
+        },
+        "influence": {
+          "status": "failure",
+          "text": {
+            "en": "FAILURE: You have failed. Your audience will not be receptive to any influence attempt until the following day.",
+            "es": "FALLO: has fallado. Tu audiencia no será receptiva a intento alguno de influencia hasta el día siguiente."
+          }
+        },
+        "locks-and-traps": {
+          "status": "failure",
+          "text": {
+            "en": "FAILURE: Nothing comes to mind for opening the lock/disarming the trap. After 24 hours you may make a new Perception roll; if successful, you may try again.",
+            "es": "FALLO: no se te ocurre nada para forzar la cerradura/desactivar la trampa. Al cabo de 24 horas puedes hacer una nueva tirada de Percepción y, si la consigues, puedes realizar un nuevo intento."
+          }
+        },
+        "runes-and-objects": {
+          "status": "failure",
+          "text": {
+            "en": "FAILURE: Nothing comes to mind for reading the rune/using the object. When you have advanced 1 level you may make a new attempt.",
+            "es": "FALLO: no se te ocurre nada para leer la runa/usar el objeto. Cuando hayas subido 1 nivel puedes realizar un nuevo intento."
+          }
+        },
+        "perception": {
+          "status": "failure",
+          "text": {
+            "en": "FAILURE: You gain no information, but believe you have learned everything available. You cannot examine this subject in the same area until the following day.",
+            "es": "FALLO: no obtienes información alguna, pero crees haber aprendido todo lo que había disponible. No puedes abordar de nuevo el tema en la misma zona hasta el día siguiente."
+          }
+        }
+      }
+    },
+    {
+      "min": 76,
+      "max": 90,
+      "results": {
+        "general": {
+          "status": "partial",
+          "text": {
+            "en": "PARTIAL SUCCESS: If possible, you achieve 20% of your goal. You cannot attempt the same action in the same location for 3 hours.",
+            "es": "ÉXITO PARCIAL: si es posible, consigues el 20% de lo que te proponías. No puedes intentar la misma acción en el mismo lugar durante 3 horas."
+          }
+        },
+        "influence": {
+          "status": "partial",
+          "text": {
+            "en": "PARTIAL SUCCESS: Your audience is still listening. You may continue attempting to influence them.",
+            "es": "ÉXITO PARCIAL: tu audiencia aún te escucha. Puedes continuar intentando influenciarles."
+          }
+        },
+        "locks-and-traps": {
+          "status": "partial",
+          "text": {
+            "en": "PARTIAL SUCCESS: You have deciphered part of the lock/trap mechanism and have an intuition of the result. However, proceeding now could be counterproductive. Do something else for 10 minutes, then try again.",
+            "es": "ÉXITO PARCIAL: has conseguido descifrar parte del funcionamiento de la cerradura/trampa y tienes la intuición de cómo será el resultado. Sin embargo, en este momento podría ser contraproductivo. Haz algo diferente durante 10 minutos y vuelve a intentarlo."
+          }
+        },
+        "runes-and-objects": {
+          "status": "partial",
+          "text": {
+            "en": "PARTIAL SUCCESS: You have an intuition of how to read/use the rune/object. You know how many abilities/spells it contains and what they are. However, you cannot yet read/use it and cannot make another attempt for one week.",
+            "es": "ÉXITO PARCIAL: tienes la intuición de cómo leer/usar la runa/objeto. Sabes cuántas habilidades/hechizos contiene y cuáles son. Sin embargo, aún no puedes leerla/usarlo y no puedes hacer otro intento hasta dentro de una semana."
+          }
+        },
+        "perception": {
+          "status": "partial",
+          "text": {
+            "en": "PARTIAL SUCCESS: You obtain part of the desired information and realize there is more to learn. You may try again after 3 rounds of contemplation.",
+            "es": "ÉXITO PARCIAL: obtienes parte de la información deseada y te das cuenta de que te falta algo. Puedes intentarlo de nuevo tras 3 asaltos de contemplación."
+          }
+        }
+      }
+    },
+    {
+      "min": 91,
+      "max": 110,
+      "results": {
+        "general": {
+          "status": "partial",
+          "text": {
+            "en": "NEAR SUCCESS: If possible, you achieve 50% of your goal. You may attempt the same action again after 3 rounds.",
+            "es": "CASI UN ÉXITO: si es posible, consigues el 50% de lo que te proponías. Puedes intentar la misma acción al cabo de 3 asaltos."
+          }
+        },
+        "influence": {
+          "status": "partial",
+          "text": {
+            "en": "NEAR SUCCESS: Keep talking — you are getting through to your audience. You receive +20 to your next roll.",
+            "es": "CASI UN ÉXITO: sigue hablando, estás llegando a tu audiencia. Tienes un +20 a tu próxima tirada."
+          }
+        },
+        "locks-and-traps": {
+          "status": "partial",
+          "text": {
+            "en": "NEAR SUCCESS: You almost have it. If you spend 2 rounds meditating on your last attempt (no other activity), you may try again with +5.",
+            "es": "CASI UN ÉXITO: casi lo tienes. Si inviertes 2 asaltos meditando acerca de tu último intento (sin ninguna otra actividad) puedes intentarlo de nuevo con un +5."
+          }
+        },
+        "runes-and-objects": {
+          "status": "partial",
+          "text": {
+            "en": "NEAR SUCCESS: You almost have it. You learn how many spells/abilities your target contains and what they are. If you wait 24 hours and meditate for 2 more hours (no other activity) on your last attempt, you may try again with +10.",
+            "es": "CASI UN ÉXITO: casi lo tienes. Te enteras de cuántos hechizos/capacidades contiene tu objetivo y cuáles son. Si esperas 24 horas y meditas 2 horas más (sin otra actividad) sobre tu último intento, puedes intentarlo de nuevo con un +10."
+          }
+        },
+        "perception": {
+          "status": "partial",
+          "text": {
+            "en": "NEAR SUCCESS: You obtain part of the desired information and realize there is more to learn. You may try again after 3 rounds of contemplation.",
+            "es": "CASI UN ÉXITO: obtienes parte de la información deseada y te das cuenta de que te falta algo. Puedes intentarlo de nuevo tras 3 asaltos de contemplación."
+          }
+        }
+      }
+    },
+    {
+      "min": 111,
+      "max": 175,
+      "results": {
+        "general": {
+          "status": "success",
+          "text": {
+            "en": "SUCCESS: Your static action succeeds.",
+            "es": "ÉXITO: tu acción estática tiene éxito."
+          }
+        },
+        "influence": {
+          "status": "success",
+          "text": {
+            "en": "SUCCESS: You have influenced your audience.",
+            "es": "ÉXITO: has influenciado a tu audiencia."
+          }
+        },
+        "locks-and-traps": {
+          "status": "success",
+          "text": {
+            "en": "SUCCESS: The lock/trap is open/disarmed. You receive +50 to any subsequent attempt with this same device.",
+            "es": "ÉXITO: la cerradura/trampa está abierta/desactivada. Tienes un +50 a cualquier intento posterior con ese mismo dispositivo."
+          }
+        },
+        "runes-and-objects": {
+          "status": "success",
+          "text": {
+            "en": "SUCCESS: You learn a spell or ability from the item or rune scroll and can use it as long as you hold it in hand (single-use runes). You also discover all remaining spells or abilities (if any) and may re-read/use their properties.",
+            "es": "ÉXITO: aprendes un hechizo o habilidad del objeto o papel con runas y puedes utilizarlos siempre que tengas una u otra cosa en la mano (las runas son de un solo uso). También descubres qué son el resto de los hechizos o habilidades (si los hay) y puedes re-leer/utilizar sus propiedades."
+          }
+        },
+        "perception": {
+          "status": "success",
+          "text": {
+            "en": "SUCCESS: You obtain all available information.",
+            "es": "ÉXITO: consigues toda la información disponible."
+          }
+        }
+      }
+    },
+    {
+      "min": 176,
+      "max": null,
+      "results": {
+        "general": {
+          "status": "success",
+          "text": {
+            "en": "ABSOLUTE SUCCESS: Your static action succeeds and you gain +30 to any subsequent static action with the same device for the next 10 minutes (60 rounds).",
+            "es": "ÉXITO ABSOLUTO: tu acción estática tiene éxito y además tienes un +30 a cualquier acción estática posterior con ese mismo dispositivo durante los 10 próximos minutos (60 asaltos)."
+          }
+        },
+        "influence": {
+          "status": "success",
+          "text": {
+            "en": "ABSOLUTE SUCCESS: Not only have you influenced your audience, but you also receive a permanent +50 to influence them in future occasions, until you do something that makes them lose confidence in you.",
+            "es": "ÉXITO ABSOLUTO: no sólo has influenciado a tu audiencia sino que además recibes un +50 permanente para influenciarles en sucesivas ocasiones hasta que hagas algo que les haga perder la confianza en ti."
+          }
+        },
+        "locks-and-traps": {
+          "status": "success",
+          "text": {
+            "en": "ABSOLUTE SUCCESS: In the future you can automatically open/disarm this lock/trap (as long as it is identical). You also receive +10 to similar ones in the future.",
+            "es": "ÉXITO ABSOLUTO: en el futuro podrás forzar/desactivar esta cerradura/trampa automáticamente (siempre que sea idéntica). Además, tienes un +10 a otras similares en el futuro."
+          }
+        },
+        "runes-and-objects": {
+          "status": "success",
+          "text": {
+            "en": "ABSOLUTE SUCCESS: You learn all spells or abilities and can use them as long as you hold the item or scroll in hand (single-use runes).",
+            "es": "ÉXITO ABSOLUTO: aprendes todos los hechizos o habilidades y puedes utilizarlos siempre que tengas el objeto o papel en la mano (las runas son de un solo uso)."
+          }
+        },
+        "perception": {
+          "status": "success",
+          "text": {
+            "en": "ABSOLUTE SUCCESS: You perceive everything in the area you examine, including information about topics other than your main focus. You also receive +20 to your next Perception roll within the next 10 minutes (60 rounds).",
+            "es": "ÉXITO ABSOLUTO: percibes todo lo que hay en la zona que examinas. Esto incluye información sobre otros temas distintos al que te ocupa. Además tienes un +20 a la tirada de percepción en los siguientes 10 minutos (60 asaltos)."
+          }
+        }
+      }
+    }
+  ]
+}

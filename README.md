@@ -2,7 +2,7 @@
 
 *[Versión en español](README.es.md)*
 
-The combat tables for **Rolemaster (2nd edition, Spanish edition by JOC Internacional)** as clean, machine-readable **JSON**, with readable **Markdown** views in English and Spanish.
+The combat tables for **Rolemaster (2nd edition, Spanish edition by JOC Internacional)** as clean, machine-readable **JSON**, with a one-command generator for readable **Markdown** views in English and Spanish.
 
 > ⚠️ **Unofficial, non-commercial fan project.** It is not affiliated with Iron Crown Enterprises (ICE) or JOC Internacional. The game material belongs to its rights holders, and is shared for owners of the out-of-print books. **Read the [DISCLAIMER](DISCLAIMER.md) before using it.**
 
@@ -34,7 +34,7 @@ The combat tables for **Rolemaster (2nd edition, Spanish edition by JOC Internac
 
 Every critical and fumble result has its text in **English and Spanish**, its **effects as structured fields** (hits, stun, bleeding, parry restrictions, penalties, death…), and an optional, more graphic **"gore" text variant**.
 
-Browse the Markdown views: **[English](markdown/en/README.md)** · **[Español](markdown/es/README.md)**.
+Readable Markdown views (English and Spanish) are not stored in the repo, to keep it light. Generate them with `npm run render` (see [Using the data](#using-the-data)).
 
 See [KNOWN-ISSUES.md](KNOWN-ISSUES.md) for OCR fixes and open questions.
 
@@ -56,7 +56,7 @@ rolemaster-tables/
 │   ├── resistance-rolls/
 │   ├── maneuvers/
 │   └── catalogs/
-├── markdown/                     ← GENERATED from data/ (npm run render)
+├── markdown/                     ← generated locally by `npm run render` (git-ignored, not in the repo)
 │   ├── en/   (same tree as data/, plus README.md index)
 │   └── es/
 ├── schema/                       ← JSON Schema (draft 2020-12) for each kind of file
@@ -75,7 +75,7 @@ data/<kind>/<subkind>/<table-number>-<slug>.json
 - **Table number**: as printed in the book, with each part zero-padded to 2 digits and joined by `-`, so files sort in book order.
 - **Slug**: lower-case English name, joined with `-`.
 - Inside the file, `id` keeps the printed form (`"2.12"`), and `slug` repeats the slug.
-- The Markdown view lives at the same path under `markdown/<lang>/` with `.md`.
+- The generated Markdown view goes to the same path under `markdown/<lang>/`, with `.md`.
 
 The validator enforces all of this.
 
@@ -163,7 +163,7 @@ Roll (or level) × column → a number. Used for resistance-roll modifiers. Rows
 
 ## Using the data
 
-**Just reading?** Open the [Markdown views](markdown/en/README.md) on GitHub.
+**Just reading?** Open any file under [`data/`](data/) on GitHub. For tidy tables, download the repo (Code → Download ZIP), run `npm run render` (Node 18+), and open `markdown/en/README.md` or `markdown/es/README.md`.
 
 **In your own code**, fetch the raw JSON (any language works):
 
@@ -191,8 +191,8 @@ Try `npm run example` for a full attack → critical resolution.
 | Command | What it does |
 |---|---|
 | `npm run validate` | Checks every file in `data/` against the schema and the naming rules |
-| `npm run render` | Regenerates `markdown/` from `data/` |
-| `npm run check` | Both, and fails if `markdown/` is out of date (this is what CI runs) |
+| `npm run render` | Generates the Markdown views in `markdown/` from `data/` (local only, not committed) |
+| `npm run check` | Validates and renders everything (this is what CI runs) |
 
 The JSON Schemas also work with any standard validator, for example `npx ajv-cli validate --spec=draft2020 -s schema/attack-table.schema.json -r schema/common.schema.json -d "data/attack-tables/**/*.json"`.
 
@@ -211,7 +211,7 @@ Corrections and new tables are welcome. Read **[CONTRIBUTING.md](CONTRIBUTING.md
 
 - ⏳ **This is a spare-time project, not a full-time one. Reviews can take weeks or months.** Please be patient.
 - Nobody pushes directly. Everything goes through a reviewed pull request from a fork.
-- Edit `data/` only, run `npm run check`, and commit the regenerated `markdown/` with it.
+- Edit `data/` only, and run `npm run check` before you push. Don't commit `markdown/`.
 - Cite book, table and page for every correction.
 - Only out-of-print editions. Never material from a product that is currently sold. No scans or PDFs.
 - One table, or one kind of fix, per pull request.

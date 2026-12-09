@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schema/catalog.schema.json",
+  "kind": "catalog",
+  "id": "severity-levels",
+  "items": [
+    {
+      "id": "A",
+      "label": {
+        "es": "Menor",
+        "en": "Minor"
+      }
+    },
+    {
+      "id": "B",
+      "label": {
+        "es": "Leve",
+        "en": "Light"
+      }
+    },
+    {
+      "id": "C",
+      "label": {
+        "es": "Moderado",
+        "en": "Moderate"
+      }
+    },
+    {
+      "id": "D",
+      "label": {
+        "es": "Grave",
+        "en": "Severe"
+      }
+    },
+    {
+      "id": "E",
+      "label": {
+        "es": "Muy grave",
+        "en": "Very Severe"
+      }
+    },
+    {
+      "id": "F",
+      "label": {
+        "es": "Crítico",
+        "en": "Critical"
+      }
+    },
+    {
+      "id": "G",
+      "label": {
+        "es": "Devastador",
+        "en": "Devastating"
+      }
+    }
+  ]
+}

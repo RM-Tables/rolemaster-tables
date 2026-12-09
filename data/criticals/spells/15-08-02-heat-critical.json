@@ -1,0 +1,1666 @@
+{
+  "$schema": "../../../schema/result-table.schema.json",
+  "id": "15.8.2",
+  "slug": "heat-critical",
+  "kind": "critical-table",
+  "category": "spell",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "15.8.2"
+  },
+  "name": {
+    "es": "Aciertos Críticos de Calor",
+    "en": "Heat Criticals"
+  },
+  "columns": [
+    {
+      "id": "A",
+      "label": {
+        "en": "A",
+        "es": "A"
+      }
+    },
+    {
+      "id": "B",
+      "label": {
+        "en": "B",
+        "es": "B"
+      }
+    },
+    {
+      "id": "C",
+      "label": {
+        "en": "C",
+        "es": "C"
+      }
+    },
+    {
+      "id": "D",
+      "label": {
+        "en": "D",
+        "es": "D"
+      }
+    },
+    {
+      "id": "E",
+      "label": {
+        "en": "E",
+        "es": "E"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 1,
+      "max": 5,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The air grows warm.",
+            "es": "El aire se calienta."
+          },
+          "textGore": {
+            "en": "Oh, how precious. The air got slightly warmer. Are you certain that was a spell and not just a disappointed sigh?",
+            "es": "Oh, qué tierno. El aire se ha calentado un poquito. ¿Estás seguro de que eso era un hechizo y no un suspiro de decepción?"
+          },
+          "notation": "hp=0"
+        },
+        "B": {
+          "text": {
+            "en": "A gust of hot air.",
+            "es": "Brisa de aire caliente."
+          },
+          "textGore": {
+            "en": "A gust of warm air. Congratulations, you've achieved what any cow manages by breathing. Your master must be so proud.",
+            "es": "Una brisa de aire caliente. Enhorabuena, has logrado lo que cualquier vaca consigue al respirar. Tu maestro debe estar tan orgulloso."
+          },
+          "notation": "hp=0"
+        },
+        "C": {
+          "text": {
+            "en": "A warm slap.",
+            "es": "Soplamocos \"calentito\"."
+          },
+          "textGore": {
+            "en": "A tepid slap that barely reddens the cheek. I've seen birthday candles more threatening, you pathetic apprentice.",
+            "es": "Un soplamocos tibio que apenas enrojece la mejilla. He visto velas de cumpleaños más amenazantes, patético aprendiz."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "hp=1"
+        },
+        "D": {
+          "text": {
+            "en": "A warm slap.",
+            "es": "Soplamocos \"calentito\"."
+          },
+          "textGore": {
+            "en": "Was that supposed to be a fire spell? Adorable. The foe feels a warmth comparable to sitting near an extinguished fireplace.",
+            "es": "¿Eso pretendía ser un hechizo de fuego? Adorable. El adversario siente un calorcito comparable al de sentarse cerca de una chimenea apagada."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "hp=2"
+        },
+        "E": {
+          "text": {
+            "en": "A warm slap.",
+            "es": "Soplamocos \"calentito\"."
+          },
+          "textGore": {
+            "en": "The foe blinks, confused. Was that a spell or did someone sneeze in their face? Arcane mediocrity has found its champion.",
+            "es": "El adversario parpadea, confuso. ¿Ha sido un conjuro o le ha estornudado alguien en la cara? La mediocridad arcana tiene un nuevo paladín."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "hp=3"
+        }
+      }
+    },
+    {
+      "min": 6,
+      "max": 10,
+      "results": {
+        "A": {
+          "text": {
+            "en": "A warm slap.",
+            "es": "Soplamocos \"calentito\"."
+          },
+          "textGore": {
+            "en": "A warm little tap barely worth mentioning in the annals of magical incompetence. The foe doesn't even sweat.",
+            "es": "Un golpecito cálido que apenas merece mención en los anales de la incompetencia mágica. El adversario ni siquiera suda."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "hp=1"
+        },
+        "B": {
+          "text": {
+            "en": "A warm slap.",
+            "es": "Soplamocos \"calentito\"."
+          },
+          "textGore": {
+            "en": "What a spectacular display of nullity. A tepid slap that would make any fire elemental weep with laughter.",
+            "es": "Qué espectacular demostración de nulidad. Un bofetón tibio que haría llorar de risa a cualquier elemental de fuego."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "hp=2"
+        },
+        "C": {
+          "text": {
+            "en": "A warm slap.",
+            "es": "Soplamocos \"calentito\"."
+          },
+          "textGore": {
+            "en": "The heat is so pathetic the foe almost appreciates the warmth. Did your master teach you blindfolded?",
+            "es": "El calor es tan ridículo que el adversario casi agradece la tibieza. ¿Tu maestro te enseñó con los ojos vendados?"
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "hp=3"
+        },
+        "D": {
+          "text": {
+            "en": "A warm slap.",
+            "es": "Soplamocos \"calentito\"."
+          },
+          "textGore": {
+            "en": "A warm pat. The foe rubs their face more from surprise than pain. Utter incompetence.",
+            "es": "Un cachete calentito. El adversario se frota la cara más por sorpresa que por dolor. Pedazo de inepto."
+          },
+          "effects": {
+            "hits": 4
+          },
+          "notation": "hp=4"
+        },
+        "E": {
+          "text": {
+            "en": "A warm slap.",
+            "es": "Soplamocos \"calentito\"."
+          },
+          "textGore": {
+            "en": "A lukewarm slap. Pathetic. My grandmother summons more heat opening her oven. stunned=1",
+            "es": "Una bofetada tibia. Patético. Mi abuela invoca más calor al abrir el horno. stunned=1"
+          },
+          "effects": {
+            "hits": 4,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=4 initiative_loss_rounds=1"
+        }
+      }
+    },
+    {
+      "min": 11,
+      "max": 15,
+      "results": {
+        "A": {
+          "text": {
+            "en": "A blast of hard, hot air.",
+            "es": "Chorro de aire duro y caliente."
+          },
+          "textGore": {
+            "en": "A blast of hot air that at least musses the foe's hair. Progress, I suppose, for someone of your exceedingly limited capabilities.",
+            "es": "Un chorro de aire caliente que al menos despeina al adversario. Es un progreso, supongo, para alguien de tus limitadísimas capacidades."
+          },
+          "effects": {
+            "hits": 2,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=2 initiative_loss_rounds=1"
+        },
+        "B": {
+          "text": {
+            "en": "Intense heat, with little consequence.",
+            "es": "Calor intenso, con pocas consecuencias."
+          },
+          "textGore": {
+            "en": "Intense heat that amounts to nothing. Like you, dear: all promise, no results. The skin barely reddens.",
+            "es": "Calor intenso que no llega a nada. Como tú, querido: mucha promesa, ningún resultado. La piel apenas enrojece."
+          },
+          "effects": {
+            "hits": 2,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=2initiative_loss_rounds=1"
+        },
+        "C": {
+          "text": {
+            "en": "Foe struggles to regain balance.",
+            "es": "El adversario intenta recuperar el equilibrio."
+          },
+          "textGore": {
+            "en": "The foe stumbles from the hot air. Nearly as clumsy as the caster of this spell, though at least they have an excuse.",
+            "es": "El adversario trastabilla por el aire caliente. Casi tan torpe como el lanzador de este hechizo, pero al menos él tiene excusa."
+          },
+          "effects": {
+            "hits": 3,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=3 initiative_loss_rounds=1"
+        },
+        "D": {
+          "text": {
+            "en": "Foe struggles to regain balance.",
+            "es": "El adversario intenta recuperar el equilibrio."
+          },
+          "textGore": {
+            "en": "Heat pushes the foe, who struggles to stay standing. Minimal blisters form on exposed skin.",
+            "es": "El calor empuja al adversario, que lucha por mantenerse en pie. Mínimas ampollas se forman en la piel expuesta."
+          },
+          "effects": {
+            "hits": 4,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=4 initiative_loss_rounds=1"
+        },
+        "E": {
+          "text": {
+            "en": "Foe feels the heat.",
+            "es": "El adversario siente el calor."
+          },
+          "textGore": {
+            "en": "The foe feels heat creep under the armor. Arm hair singes with a pathetic little sizzle.",
+            "es": "El adversario siente el calor colarse bajo la armadura. Los vellos del brazo se chamuscan con un olorcillo patético."
+          },
+          "effects": {
+            "hits": 5,
+            "initiativeLossRounds": 2
+          },
+          "notation": "hp=5 initiative_loss_rounds=2 (without armor)"
+        }
+      }
+    },
+    {
+      "min": 16,
+      "max": 20,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Fire flares around foe.",
+            "es": "El fuego a su alrededor."
+          },
+          "textGore": {
+            "en": "Fire crackles around the foe without conviction. A campfire is more impressive than this arcane embarrassment.",
+            "es": "El fuego a su alrededor crepita sin convicción. Una hoguera de campamento es más impresionante que esta vergüenza arcana."
+          },
+          "effects": {
+            "hits": 3,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=3 initiative_loss_rounds=1"
+        },
+        "B": {
+          "text": {
+            "en": "Strike causes foe to lose balance.",
+            "es": "El golpe hace que pierda el equilibrio."
+          },
+          "textGore": {
+            "en": "The heat blast causes loss of balance. Skin reddens like a common tomato. Is this truly your best?",
+            "es": "El golpe de calor le hace perder el equilibrio. La piel se enrojece como un vulgar tomate. ¿Es esto lo mejor que tienes?"
+          },
+          "effects": {
+            "initiativeLossRounds": 2
+          },
+          "notation": "hp=0 initiative_loss_rounds=2"
+        },
+        "C": {
+          "text": {
+            "en": "Strike causes foe to lose balance.",
+            "es": "El golpe hace que pierda el equilibrio."
+          },
+          "textGore": {
+            "en": "Loses balance as heat licks the skin. Small blisters begin forming on the hands. Mediocre, but at least visible.",
+            "es": "Pierde el equilibrio mientras el calor le lame la piel. Pequeñas ampollas empiezan a formarse en las manos. Mediocre, pero al menos visible."
+          },
+          "effects": {
+            "hits": 5,
+            "initiativeLossRounds": 2
+          },
+          "notation": "hp=5 initiative_loss_rounds=2"
+        },
+        "D": {
+          "text": {
+            "en": "Loses balance.",
+            "es": "Pierde el equilibrio."
+          },
+          "textGore": {
+            "en": "A blast of searing air throws them off balance. Flesh begins to redden and swell at the impact zone.",
+            "es": "Un empujón de aire abrasador lo desequilibra. La carne empieza a enrojecerse y a hincharse en la zona de impacto."
+          },
+          "effects": {
+            "hits": 6,
+            "noParryRounds": 1
+          },
+          "notation": "hp=6 cannot_stop_stop=1"
+        },
+        "E": {
+          "text": {
+            "en": "Blast of hot air throws foe off balance.",
+            "es": "Chorro de aire caliente que desequilibra."
+          },
+          "textGore": {
+            "en": "A jet of hot air that at least manages to singe. Hair curls and sweat pours down irritated skin.",
+            "es": "Un chorro de aire caliente que al menos logra chamuscarlo. El pelo se riza y el sudor le corre a chorros por la piel irritada."
+          },
+          "effects": {
+            "hits": 7,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=7 must_stop=1"
+        }
+      }
+    },
+    {
+      "min": 21,
+      "max": 35,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Loses balance.",
+            "es": "Pierde el equilibrio."
+          },
+          "textGore": {
+            "en": "Loses balance amid hot vapors. Skin turns an angry red. Almost looks like someone talented cast this.",
+            "es": "Pierde el equilibrio entre vapores calientes. La piel se vuelve de un rojo furioso. Casi parece que alguien con talento lanzó esto."
+          },
+          "effects": {
+            "hits": 4,
+            "initiativeLossRounds": 2
+          },
+          "notation": "hp=4 initiative_loss_rounds=2"
+        },
+        "B": {
+          "text": {
+            "en": "Irritating smoke.",
+            "es": "Humo muy molesto."
+          },
+          "textGore": {
+            "en": "Caustic smoke draws tears and fills lungs with burning ash. Eyes become bloodshot. Unpleasant, at minimum.",
+            "es": "El humo cáustico le arranca lágrimas y le llena los pulmones de ceniza ardiente. Los ojos se le inyectan en sangre. Desagradable, como mínimo."
+          },
+          "effects": {
+            "hits": 6,
+            "initiativeLossRounds": 2
+          },
+          "notation": "hp=6 initiative_loss_rounds=2"
+        },
+        "C": {
+          "text": {
+            "en": "Minor burns.",
+            "es": "Quemaduras leves."
+          },
+          "textGore": {
+            "en": "First-degree burns cover exposed skin. Flesh blisters and weeps yellowish lymph. A sweet-sour aroma of roasting meat rises.",
+            "es": "Quemaduras de primer grado cubren la piel expuesta. La carne se ampolla y supura una linfa amarillenta. Un aroma agridulce de carne asada se eleva en el aire."
+          },
+          "effects": {
+            "hits": 7,
+            "mustParryRounds": 1,
+            "bleedPerRound": 1
+          },
+          "notation": "hp=7 must_stop=1 bleed=1"
+        },
+        "D": {
+          "text": {
+            "en": "Minor burns.",
+            "es": "Quemaduras leves."
+          },
+          "textGore": {
+            "en": "Skin rises in blisters that burst, leaving raw dermis exposed. Subcutaneous fat bubbles slightly. Smell of roast pork.",
+            "es": "La piel se levanta en ampollas que revientan dejando la dermis en carne viva. La grasa subcutánea burbujea levemente. Olor a cerdo asado."
+          },
+          "effects": {
+            "hits": 8,
+            "mustParryRounds": 2,
+            "bleedPerRound": 1
+          },
+          "notation": "hp=8 must_stop=2 bleed=1"
+        },
+        "E": {
+          "text": {
+            "en": "Minor burns.",
+            "es": "Quemaduras leves."
+          },
+          "textGore": {
+            "en": "Burns across all exposed surface. Skin cracks like bread crust, revealing pink, moist flesh beneath.",
+            "es": "Quemaduras en toda la superficie expuesta. La piel se agrieta como corteza de pan, dejando ver la carne rosada y húmeda debajo."
+          },
+          "effects": {
+            "hits": 9,
+            "mustParryRounds": 2,
+            "bleedPerRound": 2
+          },
+          "notation": "hp=9 must_stop=2 bleed=2"
+        }
+      }
+    },
+    {
+      "min": 36,
+      "max": 45,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Minor burns.",
+            "es": "Quemaduras leves."
+          },
+          "textGore": {
+            "en": "Skin blisters grotesquely. Plasma-filled vesicles burst and ooze down the armor. At least your spell is no longer invisible.",
+            "es": "La piel se ampolla grotescamente, las vesículas llenas de plasma revientan y chorrean por la armadura. Al menos ya no es invisible tu hechizo."
+          },
+          "effects": {
+            "hits": 6,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=6 must_stop=1"
+        },
+        "B": {
+          "text": {
+            "en": "Minor burns.",
+            "es": "Quemaduras leves."
+          },
+          "textGore": {
+            "en": "Second-degree burns. Skin peels off in moist, translucent strips, exposing pulsing subcutaneous tissue.",
+            "es": "Quemaduras de segundo grado. La piel se despega en tiras húmedas y traslúcidas, dejando el tejido subcutáneo al descubierto y palpitante."
+          },
+          "effects": {
+            "hits": 7,
+            "mustParryRounds": 1,
+            "bleedPerRound": 1
+          },
+          "notation": "hp=7 must_stop=1 bleed=1"
+        },
+        "C": {
+          "text": {
+            "en": "Minor burns.",
+            "es": "Quemaduras leves."
+          },
+          "textGore": {
+            "en": "Flesh bubbles and crackles. Fat renders beneath the skin like lard in a pan. Blisters merge into a gleaming, suppurating mass.",
+            "es": "La carne burbujea y crepita. La grasa se derrite bajo la piel como manteca en una sartén. Las ampollas se funden en una masa supurante y brillante."
+          },
+          "effects": {
+            "hits": 8,
+            "mustParryRounds": 2,
+            "bleedPerRound": 1
+          },
+          "notation": "hp=8 must_stop=2 bleed=1"
+        },
+        "D": {
+          "text": {
+            "en": "Pain from wounds.",
+            "es": "Dolor por las heridas."
+          },
+          "textGore": {
+            "en": "Pain turns screams into animal howls. Skin chars at the edges and the raw flesh beneath pulses and bleeds.",
+            "es": "El dolor convierte los gritos en aullidos animales. La piel se carboniza por los bordes y la carne viva debajo palpita y sangra."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 1,
+            "bleedPerRound": 2
+          },
+          "notation": "hp=9 stunned=1 bleed=2"
+        },
+        "E": {
+          "text": {
+            "en": "Cloak destroyed if worn.",
+            "es": "Si lleva capa, queda destruida."
+          },
+          "textGore": {
+            "en": "Cloak erupts in flames that cling to the back. Burning fabric fuses with skin. Removing it tears off the entire dermis.",
+            "es": "Si lleva capa, estalla en llamas que se adhieren a la espalda. La tela ardiente se fusiona con la piel. Al retirarla, se arranca la dermis entera."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1,
+            "bleedPerRound": 3
+          },
+          "notation": "hp=10 stunned=1 bleed=3"
+        }
+      }
+    },
+    {
+      "min": 46,
+      "max": 50,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Minor burns.",
+            "es": "Quemaduras leves."
+          },
+          "textGore": {
+            "en": "Skin rises in bubbles of boiling plasma. The flesh beneath gleams moist and pink while the sickly-sweet stench of roast pork fills the battlefield.",
+            "es": "La piel se levanta en burbujas de plasma hirviente. La carne debajo reluce, húmeda y rosada, mientras el olor dulzón de cerdo asado invade el campo de batalla."
+          },
+          "effects": {
+            "hits": 7,
+            "mustParryRounds": 1,
+            "bleedPerRound": 1
+          },
+          "notation": "hp=7 must_stop=1 bleed=1"
+        },
+        "B": {
+          "text": {
+            "en": "Minor burns.",
+            "es": "Quemaduras leves."
+          },
+          "textGore": {
+            "en": "Burns leave hand tendons exposed, whitish and trembling. Fingernails blacken and curl like talons.",
+            "es": "Quemaduras que dejan los tendones de las manos expuestos, blanquecinos y temblorosos. Las uñas se ennegrecen y se curvan como garras."
+          },
+          "effects": {
+            "hits": 8,
+            "mustParryRounds": 2,
+            "bleedPerRound": 1
+          },
+          "notation": "hp=8 must_stop=2 bleed=1"
+        },
+        "C": {
+          "text": {
+            "en": "Fire stuns foe. Minor burns.",
+            "es": "El fuego aturde al adversario. Quemaduras leves."
+          },
+          "textGore": {
+            "en": "Fire stuns the foe as facial skin blisters and bursts, plasma streaming down the chin. Eyelids swell shut.",
+            "es": "El fuego aturde al adversario mientras la piel del rostro se ampolla y revienta, derramando plasma por la barbilla. Los párpados se hinchan cerrándose por sí solos."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 1,
+            "bleedPerRound": 2
+          },
+          "notation": "hp=9 stunned=1 bleed=2"
+        },
+        "D": {
+          "text": {
+            "en": "Fire stuns foe. Non-metal headgear destroyed if worn.",
+            "es": "El fuego aturde al adversario. Si lleva cubrecabezas no metálico, queda destruido."
+          },
+          "textGore": {
+            "en": "Fire devours the headgear, fusing it with the scalp. Removing it takes hair, skin, and chunks of skull flesh.",
+            "es": "El fuego devora el cubrecabezas que se fusiona con el cuero cabelludo. Al arrancarlo, se lleva pelo, piel y trozos de carne del cráneo."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1,
+            "bleedPerRound": 3
+          },
+          "notation": "hp=10 stunned=1 bleed=3"
+        },
+        "E": {
+          "text": {
+            "en": "Fire stuns foe. Wooden weapon destroyed if wielded.",
+            "es": "El fuego aturde al adversario. Si usa arma de madera, queda destruida."
+          },
+          "textGore": {
+            "en": "The wooden weapon burns like a torch. Incandescent splinters embed in the palm, charring the flesh between fingers.",
+            "es": "El arma de madera arde como una antorcha. Las astillas incandescentes se incrustan en la palma de la mano, calcinando la carne entre los dedos."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 2,
+            "bleedPerRound": 3
+          },
+          "notation": "hp=12 stunned=2 bleed=3"
+        }
+      }
+    },
+    {
+      "min": 51,
+      "max": 55,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Loses balance.",
+            "es": "Pierde el equilibrio."
+          },
+          "textGore": {
+            "en": "Loses balance as leg skin cracks from heat. Trousers smolder and fuse to blistered flesh.",
+            "es": "Pierde el equilibrio mientras la piel de las piernas se cuartea por el calor. Los pantalones humean y se adhieren a la carne ampollada."
+          },
+          "effects": {
+            "hits": 8,
+            "mustParryRounds": 2,
+            "bleedPerRound": 1
+          },
+          "notation": "hp=8 must_stop=2 bleed=1"
+        },
+        "B": {
+          "text": {
+            "en": "Loses balance.",
+            "es": "Pierde el equilibrio."
+          },
+          "textGore": {
+            "en": "Heat knocks the foe down. Forearm skin peels like old paper, revealing moist, pink muscle gleaming in the light.",
+            "es": "El calor le derriba. La piel de los antebrazos se pela como papel viejo, revelando músculo rosado y húmedo que reluce a la luz."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 1,
+            "bleedPerRound": 1
+          },
+          "notation": "hp=8 stunned=1 bleed=1"
+        },
+        "C": {
+          "text": {
+            "en": "Burns to legs.",
+            "es": "Quemaduras en las piernas."
+          },
+          "textGore": {
+            "en": "Legs burn. Skin detaches in strips revealing translucent, pulsing fascia. Fat drips into a steaming puddle.",
+            "es": "Las piernas arden. La piel se despega en jirones dejando ver la fascia muscular, traslúcida y pulsante. La grasa gotea dejando un charco humeante."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "bleedPerRound": 1
+          },
+          "notation": "hp=0 stunned=2 bleed=1 (con armadura) / bleed=3 (sin armadura)"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to head.",
+            "es": "Golpe en la cabeza."
+          },
+          "textGore": {
+            "en": "Strike to head. Scalp blisters and bursts, spilling a broth of blood and lymph across the brow. stunned=2",
+            "es": "Golpe en la cabeza. El cuero cabelludo se ampolla y revienta, derramando un caldo de sangre y linfa por la frente. stunned=2"
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 2,
+            "bleedPerRound": 2
+          },
+          "notation": "hp=8 bleed=2 (con armadura) /hp=11 bleed=4  (sin armadura) --> NOTA en este caso el stunned=2 es independiente de la armadura, tenlo en cuenta para los siguientes."
+        },
+        "E": {
+          "text": {
+            "en": "Driven back 1 meter.",
+            "es": "Retrocede 1 metro."
+          },
+          "textGore": {
+            "en": "Driven back 1 meter by heat. Arm skin has swollen and the flesh reeks of barbecue.",
+            "es": "Retrocede 1 metro empujado por el calor. La piel de los brazos se ha hinchado y la carne huele a barbacoa."
+          },
+          "effects": {
+            "hits": 13,
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "bleedPerRound": 3
+          },
+          "notation": "hp=13 stunned=1 cant_stop=1 bleed=3"
+        }
+      }
+    },
+    {
+      "min": 56,
+      "max": 60,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Loses balance.",
+            "es": "Pierde el equilibrio."
+          },
+          "textGore": {
+            "en": "Heat knocks the foe down. Lips crack and bleed as facial skin turns red and erupts in purulent vesicles.",
+            "es": "El calor le tira al suelo. Los labios se agrietan y sangran mientras la piel de la cara enrojece y se llena de vesículas purulentas."
+          },
+          "effects": {
+            "hits": 9,
+            "initiativeLossRounds": 2,
+            "bleedPerRound": 2
+          },
+          "notation": "hp=9 initiative_loss_rounds=2 bleed=2"
+        },
+        "B": {
+          "text": {
+            "en": "Burns to legs.",
+            "es": "Quemaduras en las piernas."
+          },
+          "textGore": {
+            "en": "With metal leg armor: red-hot metal renders subcutaneous fat that bubbles between the joints. hp=8 bleed=3. Without: flesh roasts directly, darkening and crackling. hp=9 bleed=3.",
+            "es": "Con armadura de metal en piernas: el metal al rojo vivo funde la grasa subcutánea que burbujea entre las junturas. hp=8 bleed=3. Sin armadura: la carne se asa directamente, oscureciéndose y crepitando. hp=9 bleed=3."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 2,
+            "bleedPerRound": 3
+          },
+          "notation": "hp=8 stunned=2 bleed=3. Con armadura metal piernas: hp=8. Sin metal: hp=9."
+        },
+        "C": {
+          "text": {
+            "en": "Cloth garments on back destroyed.",
+            "es": "Piezas de tela en la espalda destruidas."
+          },
+          "textGore": {
+            "en": "Back cloth garments erupt in flames. Skin beneath partially melts; shoulder blades visible under a layer of charred flesh.",
+            "es": "Las piezas de tela de la espalda estallan en llamas. La piel debajo se derrite parcialmente, los omóplatos quedan visibles bajo una capa de carne chamuscada."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "bleedPerRound": 2
+          },
+          "notation": "hp=10 stunned=2 bleed=2"
+        },
+        "D": {
+          "text": {
+            "en": "Clothing catches fire, 2 rounds to extinguish.",
+            "es": "Ropas se incendian, 2 asaltos para apagar."
+          },
+          "textGore": {
+            "en": "Clothing catches fire and molten fabric adheres to skin like burning pitch. 2 rounds to extinguish — tearing the fabric tears the skin with it.",
+            "es": "Las ropas se incendian y la tela fundida se adhiere a la piel como brea ardiente. 2 asaltos para apagar, y al arrancar la tela sale la piel con ella."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "bleedPerRound": 9
+          },
+          "notation": "hp=12 stunned=1 cant_stop=1 bleed=9"
+        },
+        "E": {
+          "text": {
+            "en": "Loses balance.",
+            "es": "Pierde el equilibrio."
+          },
+          "textGore": {
+            "en": "Loses balance as heat strikes like a wall. Flank skin blisters into a suppurating, crackling mass.",
+            "es": "Pierde el equilibrio cuando el calor le golpea como una pared. La piel del costado se ampolla en una masa supurante y crepitante."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 2,
+            "noParryRounds": 1,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "hp=15 stunned=2 cant_stop=1 bleed=3 penalty=-10/perm"
+        }
+      }
+    },
+    {
+      "min": 61,
+      "max": 65,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Burns to legs.",
+            "es": "Quemaduras en las piernas."
+          },
+          "textGore": {
+            "en": "With leg armor: metal sears against skin. Thighs cook inside the armor like stewed meat. stunned=2",
+            "es": "Con armadura en piernas: el metal hierve contra la piel. Los muslos se cuecen dentro de la armadura como carne estofada. stunned=2"
+          },
+          "effects": {
+            "hits": 7,
+            "bleedPerRound": 1
+          },
+          "notation": "hp=7 bleed=1 (con armadura)"
+        },
+        "B": {
+          "text": {
+            "en": "Burns to legs.",
+            "es": "Quemaduras en las piernas."
+          },
+          "textGore": {
+            "en": "Legs burn. Skin blackens and splits like dry bark, revealing layers of rendered fat dripping to the ankles.",
+            "es": "Las piernas arden. La piel se ennegrece y se parte como corteza seca, revelando capas de grasa fundida que gotean hasta los tobillos."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 1,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -5
+            }
+          },
+          "notation": "hp=9 stunned=1 bleed=2 penalty=-5/perm"
+        },
+        "C": {
+          "text": {
+            "en": "Burns to upper legs.",
+            "es": "Quemaduras en la parte superior de las piernas."
+          },
+          "textGore": {
+            "en": "Upper legs sear. Thigh muscles contract spasmodically, flesh visible through ruined skin. Fat bubbles and hisses.",
+            "es": "La parte superior de las piernas se abrasa. Los músculos del muslo se contraen espasmódicamente, visible la carne a través de la piel destrozada. La grasa burbujea y sisea."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "hp=10 cant_stop=1 stunned=1 bleed=3 penalty=-10/perm"
+        },
+        "D": {
+          "text": {
+            "en": "Burns to upper legs.",
+            "es": "Quemaduras en la parte superior de las piernas."
+          },
+          "textGore": {
+            "en": "Groin sears. Skin retracts exposing pulsing tendons and vessels. The smell of burnt flesh is unbearable.",
+            "es": "La ingle se abrasa. La piel se retrae exponiendo tendones y vasos que palpitan. El olor a carne quemada es insoportable."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 1,
+            "bleedPerRound": 4
+          },
+          "notation": "hp=10 stunned=2 cant_stop=1. Con armadura piernas: bleed=4. Sin armadura: hp=13 bleed=6."
+        },
+        "E": {
+          "text": {
+            "en": "Searing strike burns legs.",
+            "es": "Intenso golpe que quema las piernas."
+          },
+          "textGore": {
+            "en": "A searing strike that cooks the legs. Muscles visibly shrink and harden beneath charred skin. Tendons snap audibly.",
+            "es": "Un golpe abrasador que cocina las piernas. Los músculos se encogen y endurecen visiblemente bajo la piel carbonizada. Se oyen chasquidos de tendones contrayéndose."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "bleedPerRound": 4,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "hp=15 stunned=2 cant_stop=2 bleed=4 penalty=-10/perm"
+        }
+      }
+    },
+    {
+      "min": 66,
+      "max": 66,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Drops everything held. Burns to chest.",
+            "es": "Deja caer todo lo que tenía en las manos. Quemaduras en el pecho."
+          },
+          "textGore": {
+            "en": "Drops everything because palm skin has fused to the handle. Releasing it tears the flesh away. Chest burns leave ribs partially visible.",
+            "es": "Deja caer todo lo que tenía en las manos porque la piel de las palmas se ha fundido con el mango. Al soltar, se arranca la carne. Quemaduras en el pecho dejan las costillas parcialmente visibles."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "bleedPerRound": 0,
+            "penalty": {
+              "value": -15
+            }
+          },
+          "notation": "hp=9 cant_stop=2 stunned=2 bleed=0 penalty=-15/perm"
+        },
+        "B": {
+          "text": {
+            "en": "Organic armor destroyed if worn. Burns to chest.",
+            "es": "Si lleva armadura orgánica, queda destruida. Quemaduras en el pecho."
+          },
+          "textGore": {
+            "en": "Organic armor burns and fuses with the torso. Attempting removal tears off the entire chest skin, exposing pectoral muscles — red, steaming.",
+            "es": "La armadura orgánica arde y se fusiona con el torso. Al intentar retirarla, se arranca la piel entera del pecho, dejando los músculos pectorales expuestos, rojos y humeantes."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "bleedPerRound": 4
+          },
+          "notation": "hp=10 stunned=2 bleed=4"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to chest knocks foe down.",
+            "es": "Golpe contra el pecho que derriba al oponente."
+          },
+          "textGore": {
+            "en": "Chest strike sends foe flying. Sternum cracks. Torso skin splits open and pectoral fat bubbles visibly. hp=12",
+            "es": "El golpe contra el pecho lo lanza al suelo. El esternón cruje. La piel del torso se raja y la grasa pectoral burbujea visiblemente. hp=12"
+          },
+          "effects": {
+            "hits": 12,
+            "bleedPerRound": 2
+          },
+          "notation": "hp=12. Con armadura brazo: bleed=2. Sin armadura: brazo inutilizado, bleed=4."
+        },
+        "D": {
+          "text": {
+            "en": "Strike to neck. Without armor: unconscious.",
+            "es": "Golpe contra el cuello. Sin armadura: inconsciente."
+          },
+          "textGore": {
+            "en": "Strike to neck. With armor: neck flesh cooks and superficial veins burst. bleed=3 penalty=-10. Without armor: trachea burns, esophagus sears, skin chars leaving cervical vertebrae visible. Unconscious, bleed=10.",
+            "es": "Golpe contra el cuello. Con armadura: la carne del cuello se cuece y las venas superficiales estallan. bleed=3 penalty=-10. Sin armadura: la tráquea se quema, el esófago se abrasa y la piel se carboniza dejando las vértebras cervicales visibles. Inconsciente, bleed=10."
+          },
+          "effects": {
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "Con armadura: bleed=3 penalty=-10/perm. Sin armadura: outcome=incapacitation bleed=10."
+        },
+        "E": {
+          "text": {
+            "en": "Strike to head. With helm: unconscious, bleed=5. Without helm: instant death (head vaporized).",
+            "es": "Golpe contra la cabeza. Con yelmo: inconsciente, bleed=5. Sin yelmo: muerte instantánea (cabeza vaporizada)."
+          },
+          "textGore": {
+            "en": "Magnificent. Strike to head. With helm: red-hot metal slowly boils the brain; eyes liquefy and drool down the cheeks. Unconscious, bleed=5. Without helm: head vaporizes like a pumpkin in a volcano. Instant death.",
+            "es": "Magnífico. Golpe contra la cabeza. Con yelmo: el metal al rojo vivo cuece el cerebro lentamente, los ojos se licúan y chorrean por las mejillas. Inconsciente, bleed=5. Sin yelmo: la cabeza se vaporiza como una calabaza en un volcán. Muerte instantánea."
+          },
+          "effects": {
+            "outcome": "death"
+          },
+          "notation": "outcome=death (sin yelmo) / outcome=incapacitation (con yelmo)"
+        }
+      }
+    },
+    {
+      "min": 67,
+      "max": 70,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to back.",
+            "es": "Golpe en la espalda."
+          },
+          "textGore": {
+            "en": "Strike to back flays the skin in a perfect rectangle, leaving dorsal muscles exposed and steaming like steak on a griddle.",
+            "es": "Golpe en la espalda que arranca la piel en un rectángulo perfecto, dejando los músculos dorsales expuestos y humeantes como un filete en la plancha."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 2,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -5
+            }
+          },
+          "notation": "hp=8 stunned=2 bleed=2 penalty=-5/perm"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to back.",
+            "es": "Golpe en la espalda."
+          },
+          "textGore": {
+            "en": "Heat penetrates the back. Muscles contract and harden beneath blistered skin. Shoulder blades burn to the bone.",
+            "es": "El calor penetra la espalda. Los músculos se contraen y endurecen bajo la piel ampollada. Los omóplatos se queman hasta el hueso."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 2,
+            "noParryRounds": 1,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "hp=7 stunned=2 cant_stop=1 bleed=2 penalty=-10/perm"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to back.",
+            "es": "Golpe en la espalda."
+          },
+          "textGore": {
+            "en": "Spine burns beneath the skin. Paravertebral muscles roast and crackle. A furrow of charred flesh traces the spinal column.",
+            "es": "La columna vertebral arde bajo la piel. Los músculos paravertebrales se asan y crepitan. Un surco de carne carbonizada marca la espina dorsal."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "noParryRounds": 1,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -15
+            }
+          },
+          "notation": "hp=0 stunned=2 cant_stop=1 bleed=2 penalty=-15/perm"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to back knocks foe down. Organic material on back destroyed.",
+            "es": "Golpe en la espalda que derriba al oponente. Material orgánico de la espalda destruido."
+          },
+          "textGore": {
+            "en": "Strike to back knocks foe down. Organic matter incinerates; skin sloughs off in charred sheets, ribcage partially visible.",
+            "es": "Golpe en la espalda que lo derriba. La materia orgánica se incinera y la piel se desprende en láminas chamuscadas, dejando la caja torácica parcialmente visible."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 1,
+            "bleedPerRound": 3,
+            "outcome": "incapacitation"
+          },
+          "notation": "hp=15 stunned=1 bleed=3 outcome=incapacitation"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to shield arm. Without armor: loses arm.",
+            "es": "Golpe en el brazo del escudo. Sin armadura: pierde el brazo."
+          },
+          "textGore": {
+            "en": "Strike to shield arm. With armor: arm veins cook and burst, blood boils and bubbles through joints. bleed=4 penalty=-15. Without armor: arm chars to the bone. Flesh falls away like overcooked meat. Loses arm, bleed=5.",
+            "es": "Golpe en el brazo del escudo. Con armadura: las venas del brazo se cuecen y estallan, la sangre hierve y burbujea por las articulaciones. bleed=4 penalty=-15. Sin armadura: el brazo se calcina hasta el hueso. La carne se despega como carne cocida. Pierde el brazo, bleed=5."
+          },
+          "effects": {
+            "bleedPerRound": 4,
+            "penalty": {
+              "value": -15
+            }
+          },
+          "notation": "Con armadura: bleed=4 penalty=-15/perm. Sin armadura: pierde brazo, bleed=5."
+        }
+      }
+    },
+    {
+      "min": 71,
+      "max": 75,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Hot smoke blinds foe.",
+            "es": "Humo caliente que ciega."
+          },
+          "textGore": {
+            "en": "Searing smoke blinds the foe by scorching the corneas. Eyes weep blood and eyelashes burn like tiny matches.",
+            "es": "Humo ardiente le ciega mientras quema las córneas. Los ojos lagrimean sangre y las pestañas arden como cerillas diminutas."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          },
+          "notation": "hp=12 cant_stop=1 stunned=1"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to chest.",
+            "es": "Golpe en el pecho."
+          },
+          "textGore": {
+            "en": "Strike to chest. Sternum cracks from heat. Skin opens like a book and subcutaneous fat melts in torrents.",
+            "es": "Golpe en el pecho. El esternón se agrieta por el calor. La piel se abre como un libro y la grasa subcutánea se derrite a borbotones."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 2,
+            "noParryRounds": 1,
+            "penalty": {
+              "value": -15
+            },
+            "attackerBonus": 10
+          },
+          "notation": "hp=9 stunned=2 cant_stop=1 penalty=-15/perm bonus=10"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to chest. Organic armor destroyed.",
+            "es": "Golpe en el pecho. Armadura orgánica destruida."
+          },
+          "textGore": {
+            "en": "Impressive. Strike to chest. Organic armor fuses with the ribs. Without armor: skin opens, intestines peek out steaming between melted abdominal muscles. bleed=6 penalty=-25.",
+            "es": "Impresionante. Golpe en el pecho. La armadura orgánica se fusiona con las costillas. Sin armadura: la piel se abre, los intestinos se entrevan humeantes entre los músculos abdominales derretidos. bleed=6 penalty=-25."
+          },
+          "effects": {
+            "stunnedRounds": 3
+          },
+          "notation": "stunned=3. Armadura orgánica destruida. Sin armadura: bleed=6 penalty=-25/perm."
+        },
+        "D": {
+          "text": {
+            "en": "Shield arm. If shield carried, drops it (organic destroyed). Without shield: loses use of arm.",
+            "es": "Brazo del escudo. Si lleva escudo, lo deja caer (orgánico destruido). Sin escudo: pierde uso del brazo."
+          },
+          "textGore": {
+            "en": "Shield arm. If shield carried, drops it as ash (organic=incinerated). Without shield: arm muscles melt onto the bone, tendons snap like guitar strings. stunned=6, loses use of arm, penalty=-50.",
+            "es": "Brazo del escudo. Si lleva escudo, lo deja caer convertido en ceniza (orgánico=incinerado). Sin escudo: los músculos del brazo se derriten pegándose al hueso, los tendones se parten como cuerdas de guitarra. stunned=6, pierde uso del brazo, penalty=-50."
+          },
+          "notation": "Con escudo: pierde escudo (orgánico destruido). Sin escudo: stunned=6, brazo inútil, penalty=-50/perm."
+        },
+        "E": {
+          "text": {
+            "en": "Strike to chest. Armor destroyed. Without armor: knocked down.",
+            "es": "Golpe en el pecho. Armadura destruida. Sin armadura: derribado."
+          },
+          "textGore": {
+            "en": "Extraordinary. Strike to chest. Armor melts over the ribs. hp=12, stunned=3 rounds. Without armor: torso bursts open like a grenade, carbonized ribs jutting through melted flesh. bleed=6 penalty=-60.",
+            "es": "Extraordinario. Golpe en el pecho. La armadura se funde sobre las costillas. hp=12, stunned=3 asaltos. Sin armadura: el torso se abre como una granada, las costillas se asoman carbonizadas entre la carne derretida. bleed=6 penalty=-60."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 3
+          },
+          "notation": "hp=12 stunned=3. Armadura destruida. Sin armadura: derribado, bleed=6 penalty=-60/perm."
+        }
+      }
+    },
+    {
+      "min": 76,
+      "max": 80,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Wound to the side.",
+            "es": "Herida en el costado."
+          },
+          "textGore": {
+            "en": "Wound to the side. Floating ribs crack from heat and puncture intestines, which begin boiling inside the abdomen.",
+            "es": "Herida en el costado. Las costillas flotantes se agrietan por el calor y perforan los intestinos, que empiezan a hervir dentro del abdomen."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 1,
+            "bleedPerRound": 2
+          },
+          "notation": "hp=10 stunned=2 cant_stop=1 bleed=2"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to arm. Cloth garments destroyed. Drops held items.",
+            "es": "Golpe en el brazo. Prendas de tela destruidas. Deja caer objetos."
+          },
+          "textGore": {
+            "en": "Strike to arm. Cloth fuses with skin. Attempting to drop items leaves finger flesh stuck to them. Tendons exposed and cauterized.",
+            "es": "Golpe en el brazo. La tela se funde con la piel. Al intentar soltar los objetos, la carne de los dedos se queda pegada. Tendones expuestos y cauterizados."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "bleedPerRound": 2
+          },
+          "notation": "hp=0 stunned=2 bleed=2"
+        },
+        "C": {
+          "text": {
+            "en": "Shield arm. If shield carried, drops it. Without shield: loses use of arm. Organic shield destroyed.",
+            "es": "Brazo del escudo. Si escudo, lo deja caer. Sin escudo: pierde uso del brazo. Escudo orgánico destruido."
+          },
+          "textGore": {
+            "en": "Shield arm. Shield welds to hand. Without shield: fingers fuse into a charred mass, forearm bones crack from heat. stunned=6, loses use of arm, penalty=-50.",
+            "es": "Brazo del escudo. El escudo se suelda a la mano. Sin escudo: los dedos se fusionan en una masa carbonizada, los huesos del antebrazo se agrietan por el calor. stunned=6, pierde uso brazo, penalty=-50."
+          },
+          "notation": "Con escudo: pierde escudo. Sin escudo: stunned=6, brazo inútil, penalty=-50/perm. Escudo orgánico destruido."
+        },
+        "D": {
+          "text": {
+            "en": "Loses weapon hand. Severe burns. Held items possibly destroyed.",
+            "es": "Pierde la mano del arma. Quemaduras importantes. Objetos posiblemente destruidos."
+          },
+          "textGore": {
+            "en": "Loses weapon hand. Exquisite cautery: the stump smolders and blackened carpal bones protrude like burnt twigs. Fingers fall to the ground still gripping the weapon.",
+            "es": "Pierde la mano del arma. Exquisito cauterio: el muñón humea y los huesos del carpo sobresalen ennegrecidos como ramitas quemadas. Los dedos caen al suelo aún agarrando el arma."
+          },
+          "effects": {
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "bleedPerRound": 5
+          },
+          "notation": "hp=0 cant_stop=3 stunned=3 bleed=5"
+        },
+        "E": {
+          "text": {
+            "en": "Shield arm. With shield: shield destroyed, loses hand. Without shield: loses arm, unconscious.",
+            "es": "Brazo del escudo. Con escudo: escudo destruido, pierde mano. Sin escudo: pierde brazo, inconsciente."
+          },
+          "textGore": {
+            "en": "Shield arm. With shield: shield explodes into a rain of burning splinters embedding in the face. Loses hand; stump is a smoldering coal. stunned=6. Without shield: arm burns to the shoulder, muscles melt leaving the humerus black and gleaming. Unconscious.",
+            "es": "Brazo del escudo. Con escudo: el escudo estalla en una lluvia de astillas ardientes que se incrustan en el rostro. Pierde la mano, el muñón es un carbón humeante. stunned=6. Sin escudo: el brazo arde hasta el hombro, los músculos se derriten dejando el húmero negro y brillante. Inconsciente."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 6
+          },
+          "notation": "hp=20. Con escudo: destruido, pierde mano, stunned=6. Sin escudo: pierde brazo, outcome=incapacitation."
+        }
+      }
+    },
+    {
+      "min": 81,
+      "max": 85,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to back.",
+            "es": "Golpe en la espalda."
+          },
+          "textGore": {
+            "en": "Devastating back strike. Kidneys cook inside the body. Skin peels off in sheets revealing blackened ribs and steaming flesh.",
+            "es": "Golpe devastador en la espalda. Los riñones se cuecen dentro del cuerpo. La piel se despega en sábanas revelando costillas ennegrecidas y carne humeante."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 2,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "hp=8 stunned=2 bleed=2 penalty=-20/perm"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to back knocks foe down. Organic material destroyed.",
+            "es": "Golpe en la espalda que derriba al oponente. Materia orgánica destruida."
+          },
+          "textGore": {
+            "en": "Back completely charred. Spine exposed, white and steaming amid masses of carbonized flesh. Fat pools in burning puddles.",
+            "es": "La espalda se calcina completamente. La columna vertebral queda expuesta, blanca y humeante entre masas de carne carbonizada. La grasa gotea formando charcos ardientes."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "bleedPerRound": 2
+          },
+          "notation": "hp=0 stunned=1 bleed=2"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to leg. Without armor: leg useless.",
+            "es": "Golpe en la pierna. Sin armadura: pierna inutilizada."
+          },
+          "textGore": {
+            "en": "Strike to leg. With armor: tibia cracks from heat, bone marrow boils inside. bleed=2 penalty=-20. Without armor: leg completely roasted, muscles separate from bone like suckling pig. Leg useless, penalty=-80.",
+            "es": "Golpe en la pierna. Con armadura: la tibia se agrieta por el calor, la médula ósea hierve dentro del hueso. bleed=2 penalty=-20. Sin armadura: la pierna se asa completamente, los músculos se separan del hueso como carne de cochinillo. Pierna inutilizada, penalty=-80."
+          },
+          "effects": {
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "Con armadura: bleed=2 penalty=-20/perm. Sin armadura: pierna inutilizada, penalty=-80/perm."
+        },
+        "D": {
+          "text": {
+            "en": "Burns both arms and chest. Loses use of both arms.",
+            "es": "Quema ambos brazos y pecho. Pierde uso de ambos brazos."
+          },
+          "textGore": {
+            "en": "Both arms and chest burn simultaneously. Biceps melt, tendons snap like threads, chest skin opens revealing lungs expanding and contracting, scorched and steaming. Loses use of both arms.",
+            "es": "Ambos brazos y el pecho arden simultáneamente. Los bíceps se derriten, los tendones se rompen como hilos, y la piel del pecho se abre dejando ver los pulmones que se expanden y contraen, chamuscados y humeantes. Pierde uso de ambos brazos."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 9
+          },
+          "notation": "hp=15 stunned=9"
+        },
+        "E": {
+          "text": {
+            "en": "Inhales flames. Throat and lungs seared. Dies after 12 rounds.",
+            "es": "Inhala llamas. Garganta y pulmones abrasados. Muere después de 12 asaltos."
+          },
+          "textGore": {
+            "en": "Sublime destruction. Inhales pure flame. Trachea incinerates instantly. Lungs fill with fire and explode in a shower of boiling blood from mouth and nose. Throat becomes a charred tube. Dies after 12 rounds of pure agony.",
+            "es": "Sublime destrucción. Inhala llamas puras. La tráquea se incinera al instante. Los pulmones se llenan de fuego y explotan en una ducha de sangre hirviendo que le sale por la boca y la nariz. La garganta se convierte en un tubo carbonizado. Muere después de 12 asaltos de pura agonía."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "death"
+          },
+          "notation": "hp=20 outcome=death"
+        }
+      }
+    },
+    {
+      "min": 86,
+      "max": 90,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Knocks foe down. Organic foot and shin protection destroyed.",
+            "es": "Derriba al adversario. Destruye protecciones orgánicas del pie y pantorrilla."
+          },
+          "textGore": {
+            "en": "Knocks foe down. Foot and shin roast inside organic protection, fusing with flesh. Toes become charcoal.",
+            "es": "Derriba al adversario. El pie y la pantorrilla se asan dentro de las protecciones orgánicas, que se fusionan con la carne. Los dedos del pie se convierten en carbón."
+          },
+          "effects": {
+            "hits": 10
+          },
+          "notation": "hp=10"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to leg. Organic protection burns.",
+            "es": "Golpe en la pierna. Protecciones orgánicas arden."
+          },
+          "textGore": {
+            "en": "Strike to leg. Organic protection burns like tinder; subcutaneous fat fuels the flames. Muscle cooks alive, contracting spasmodically. bleed=6 for 1 round.",
+            "es": "Golpe en la pierna. Las protecciones orgánicas arden como yesca, y la grasa subcutánea alimenta las llamas. El músculo se cocina vivo, contrayéndose espasmódicamente. bleed=6 durante 1 asalto."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 3,
+            "bleedPerRound": 6
+          },
+          "notation": "hp=10 stunned=3 bleed=6"
+        },
+        "C": {
+          "text": {
+            "en": "Burns to lower leg. Loses foot (cauterized).",
+            "es": "Quemaduras en pierna inferior. Pierde el pie (cauterizado)."
+          },
+          "textGore": {
+            "en": "Lower leg sears. Foot chars and separates from the ankle with a wet snap. Stump cauterized, black and steaming, fibula protruding like a burnt stake.",
+            "es": "La pierna inferior se abrasa. El pie se carboniza y se separa del tobillo con un chasquido húmedo. El muñón queda cauterizado, negro y humeante, con el hueso del peroné asomando como una estaca."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 6,
+            "noParryRounds": 6,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -85
+            }
+          },
+          "notation": "hp=15 cant_stop=6 stunned=6 bleed=3 penalty=-85/perm"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to abdomen. With armor: destroyed, unconscious. Without armor: dies in 12 rounds.",
+            "es": "Golpe en abdomen. Con armadura: destruida, inconsciente. Sin armadura: muere en 12 asaltos."
+          },
+          "textGore": {
+            "en": "Strike to abdomen. Admirable. With armor: armor melts and seals the intestines inside, which boil audibly. Unconscious, bleed=2. Without armor: abdomen opens. Intestines spill out steaming and cook on the ground. Dies in 12 rounds.",
+            "es": "Golpe en el abdomen. Admirable. Con armadura: la armadura se funde y sella los intestinos dentro, que hierven audiblemente. Inconsciente, bleed=2. Sin armadura: el abdomen se abre. Los intestinos se desparraman humeantes y se cuecen sobre el suelo. Muere en 12 asaltos."
+          },
+          "effects": {
+            "bleedPerRound": 2,
+            "outcome": "incapacitation"
+          },
+          "notation": "Con armadura: destruida, outcome=incapacitation, bleed=2. Sin armadura: outcome=death (12 asaltos)."
+        },
+        "E": {
+          "text": {
+            "en": "Lower body engulfed in flames. Dies after 9 rounds.",
+            "es": "Mitad inferior del cuerpo en llamas. Muere después de 9 asaltos."
+          },
+          "textGore": {
+            "en": "Lower body erupts in flames. Legs become living torches. Body fat fuels an unquenchable fire. Hip bones crack from heat. Dies after 9 rounds.",
+            "es": "La mitad inferior del cuerpo estalla en llamas. Las piernas se convierten en antorchas vivientes. La grasa corporal alimenta un fuego que no se puede apagar. Los huesos de las caderas se agrietan por el calor. Muere después de 9 asaltos."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "death"
+          },
+          "notation": "hp=20 outcome=death"
+        }
+      }
+    },
+    {
+      "min": 91,
+      "max": 95,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Fire sears the hip.",
+            "es": "Fuego abrasa la cadera."
+          },
+          "textGore": {
+            "en": "Fire sears the hip to the bone. The coxofemoral joint chars and the femoral head protrudes, black and gleaming, through melted flesh. The stench defies description.",
+            "es": "El fuego abrasa la cadera hasta el hueso. La articulación coxofemoral se carboniza y la cabeza del fémur se asoma negra y brillante entre la carne derretida. El olor es indescriptible."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -30
+            }
+          },
+          "notation": "hp=12 cant_stop=2 stunned=2 penalty=-30/perm"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to head. Organic helm destroyed.",
+            "es": "Golpe en la cabeza. Yelmo orgánico destruido."
+          },
+          "textGore": {
+            "en": "Strike to head. Skull burns beneath the helm. Without helm: scalp incinerates and scalp vessels burst in a rain of boiling blood. bleed=8. Organic helm destroyed, fused with skin. Fights at -95 for 6 rounds.",
+            "es": "Golpe en la cabeza. El cráneo arde bajo el yelmo. Sin yelmo: el cuero cabelludo se incinera y los vasos del cuero cabelludo estallan en una lluvia de sangre hirviente. bleed=8. Yelmo orgánico destruido, fusionado con la piel. Lucha con -95 durante 6 asaltos."
+          },
+          "effects": {
+            "penalty": {
+              "value": -95,
+              "rounds": 6
+            }
+          },
+          "notation": "penalty=-95/6r. Yelmo orgánico destruido. Sin yelmo: bleed=8."
+        },
+        "C": {
+          "text": {
+            "en": "Burns to upper leg. Loses use of leg.",
+            "es": "Quemaduras en pierna superior. Pierde uso de la pierna."
+          },
+          "textGore": {
+            "en": "Upper leg completely charred. Femur exposed, white and steaming. Quadriceps melt like wax. Permanently loses use of leg.",
+            "es": "La pierna superior se calcina completamente. El fémur queda expuesto, blanco y humeante. Los músculos cuádriceps se derriten como cera. Pierde uso de la pierna permanentemente."
+          },
+          "effects": {
+            "hits": 18,
+            "stunnedRounds": 6,
+            "noParryRounds": 6,
+            "bleedPerRound": 4,
+            "penalty": {
+              "value": -90
+            }
+          },
+          "notation": "hp=18 cant_stop=6 stunned=6 bleed=4 penalty=-90/perm"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to head. With full helm: eyes destroyed, coma 2 days. Without helm: dies in 6 rounds.",
+            "es": "Golpe en la cabeza. Con yelmo completo: ojos destruidos, coma 2 días. Sin yelmo: muere en 6 asaltos."
+          },
+          "textGore": {
+            "en": "Fascinating. Strike to head. With full helm: red-hot metal boils the eyeballs, which explode inside the sockets, spilling boiling vitreous humor. Coma 2 days. Without helm: brain cooks inside the skull like an egg. Facial skin melts and teeth are exposed in a macabre grin. Dies in 6 rounds.",
+            "es": "Fascinante. Golpe en la cabeza. Con yelmo completo: el metal al rojo cuece los globos oculares que explotan dentro de las cuencas, derramando humor vítreo hirviente. Coma 2 días. Sin yelmo: el cerebro se cuece dentro del cráneo como un huevo. La piel de la cara se derrite y los dientes quedan expuestos en una sonrisa macabra. Muere en 6 asaltos."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "death"
+          },
+          "notation": "hp=20. Con yelmo: ojos destruidos, coma 2 días. Sin yelmo: outcome=death (6 asaltos)."
+        },
+        "E": {
+          "text": {
+            "en": "Strike to chest. Organic material destroyed. Dies after 6 rounds from shock.",
+            "es": "Golpe en el pecho. Material orgánico destruido. Muere después de 6 asaltos por shock."
+          },
+          "textGore": {
+            "en": "Devastating chest strike. Ribcage splits open from heat. Lungs cook and the heart beats visibly between charred ribs, until it too sears and bursts. Organic material incinerated. Dies after 6 rounds of unbearable agony.",
+            "es": "Golpe demoledor en el pecho. La caja torácica se abre por el calor. Los pulmones se cuecen y el corazón late visible entre costillas carbonizadas, hasta que también él se abrasa y estalla. Material orgánico incinerado. Muere después de 6 asaltos de insoportable agonía."
+          },
+          "effects": {
+            "hits": 25,
+            "outcome": "death"
+          },
+          "notation": "hp=25 outcome=death"
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 99,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to neck area. Without armor: knocked down.",
+            "es": "Golpe en zona del cuello. Sin armadura: derribado."
+          },
+          "textGore": {
+            "en": "Strike to neck. With armor: neck flesh fuses with metal, jugular veins burst spilling boiling blood down the chest. cant_stop=3 stunned=3. Without armor: neck skin volatilizes, leaving trachea and carotids exposed, pulsing and scorched. bleed=8.",
+            "es": "Golpe en la zona del cuello. Con armadura: la carne del cuello se funde con el metal, las venas yugulares estallan derramando sangre hirviente que le corre por el pecho. cant_stop=3 stunned=3. Sin armadura: la piel del cuello se volatiliza, dejando la tráquea y las carótidas expuestas, pulsantes y chamuscadas. bleed=8."
+          },
+          "effects": {
+            "stunnedRounds": 3,
+            "noParryRounds": 3
+          },
+          "notation": "Con armadura: cant_stop=3 stunned=3. Sin armadura: derribado, bleed=8."
+        },
+        "B": {
+          "text": {
+            "en": "Strike to neck destroys throat. Unable to act for 9 rounds, then dies.",
+            "es": "Golpe en cuello que destruye la garganta. No puede hacer nada 9 asaltos, luego muere."
+          },
+          "textGore": {
+            "en": "Exquisite. Neck completely charred. Throat destroyed: vocal cords incinerate, esophagus melts, trachea becomes a tube of charcoal. Only steam rises where screams once were. Unable to act for 9 rounds, then dies.",
+            "es": "Exquisito. El cuello se calcina completamente. La garganta se destruye: las cuerdas vocales se incineran, el esófago se funde y la tráquea se convierte en un tubo de carbón. Solo sale vapor donde antes había gritos. No puede hacer nada durante 9 asaltos, luego muere."
+          },
+          "effects": {
+            "hits": 20,
+            "bleedPerRound": 12,
+            "attackerBonus": 10,
+            "outcome": "death"
+          },
+          "notation": "hp=20 bleed=12 outcome=death bonus=10"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to chest. With armor: destroyed, dies in 9 rounds. Without armor: dies instantly.",
+            "es": "Golpe en pecho. Con armadura: destruida, muere en 9 asaltos. Sin armadura: muere en el acto."
+          },
+          "textGore": {
+            "en": "Strike to chest. With armor: armor melts and seals the ribcage like a coffin of molten metal. Lungs cook inside. Dies in 9 rounds. Without armor: chest opens and the heart explodes, projecting boiling blood in a 2-meter radius. Dies instantly.",
+            "es": "Golpe en el pecho. Con armadura: la armadura se derrite y sella la caja torácica como un ataúd de metal fundido. Los pulmones se cuecen dentro. Muere en 9 asaltos. Sin armadura: el pecho se abre y el corazón explota proyectando sangre hirviente en un radio de 2 metros. Muere en el acto."
+          },
+          "effects": {
+            "outcome": "death"
+          },
+          "notation": "outcome=death"
+        },
+        "D": {
+          "text": {
+            "en": "Side engulfed in flames. Dies after 6 rounds. Fractures, organ loss, blood boiling.",
+            "es": "Costado en llamas. Muere después de 6 asaltos. Fracturas, pérdida de órganos, sangre hirviendo."
+          },
+          "textGore": {
+            "en": "The bards will sing of this — if anyone remains with a tongue to sing. Flank erupts in flames. Internal organs liquefy. Blood boils and seeps from every orifice. Ribs fracture from internal steam pressure. Dies after 6 rounds.",
+            "es": "Los bardos cantarán sobre esto, si queda alguien con lengua para cantar. El costado estalla en llamas. Los órganos internos se licúan. La sangre hierve y sale por cada orificio del cuerpo. Las costillas se fracturan por la presión del vapor interno. Muere después de 6 asaltos."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "death"
+          },
+          "notation": "hp=20 outcome=death"
+        },
+        "E": {
+          "text": {
+            "en": "Dehydrates and crumbles to dust. Instant death.",
+            "es": "Se deshidrata y se convierte en polvo. Muerte instantánea."
+          },
+          "textGore": {
+            "en": "A masterwork of destruction. Every drop of water in the body evaporates instantly. Skin contracts and cracks. Muscles become jerky. Organs mummify. Crumbles to dust and dry bones that scatter in the wind. Instant death.",
+            "es": "Obra maestra de la destrucción. Cada gota de agua del cuerpo se evapora instantáneamente. La piel se contrae y agrieta. Los músculos se convierten en cecina. Los órganos se momifican. Se convierte en polvo y huesos secos que se desmoronan al viento. Muerte instantánea."
+          },
+          "effects": {
+            "attackerBonus": 10,
+            "outcome": "death"
+          },
+          "notation": "outcome=death bonus=10"
+        }
+      }
+    },
+    {
+      "min": 100,
+      "max": 100,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Terrible strike to the head.",
+            "es": "Terrible golpe en la cabeza."
+          },
+          "textGore": {
+            "en": "Terrible strike to the head. Skull cracks from heat and the brain partially cooks. Blood boils inside the cranial cavity and bubbles out through ears and nose.",
+            "es": "Terrible golpe en la cabeza. El cráneo se agrieta por el calor y el cerebro se cuece parcialmente. La sangre hierve dentro de la cavidad craneal y sale burbujeando por las orejas y la nariz."
+          },
+          "effects": {
+            "hits": 15
+          },
+          "notation": "hp=15"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to neck fuses vertebrae and melts skin to clothing. Permanent paralysis.",
+            "es": "Golpe en cuello que fusiona vértebras y pega piel a ropas. Parálisis permanente."
+          },
+          "textGore": {
+            "en": "Destructive perfection. Neck strike fuses cervical vertebrae into a mass of melted bone. Skin melts and bonds to clothing. Nerves char one by one. Permanent paralysis from the neck — condemned to live as a statue of scorched flesh.",
+            "es": "Perfección destructiva. El golpe en el cuello fusiona las vértebras cervicales en una masa de hueso fundido. La piel se derrite y se pega a las ropas. Los nervios se calcinan uno a uno. Parálisis permanente desde el cuello, condenado a vivir como una estatua de carne chamuscada."
+          },
+          "effects": {
+            "hits": 25,
+            "outcome": "incapacitation"
+          },
+          "notation": "hp=25 outcome=incapacitation"
+        },
+        "C": {
+          "text": {
+            "en": "Head reduced to a blackened stump. Instant death.",
+            "es": "Cabeza se convierte en muñón ennegrecido. Muerte instantánea."
+          },
+          "textGore": {
+            "en": "Head reduced to a blackened, smoking stump. Eyes evaporated, teeth fused into a white gleaming mass, remnant skull resembles broken pottery. The ancient texts did not do justice to this level of devastation. Instant death.",
+            "es": "La cabeza se convierte en un muñón ennegrecido y humeante. Los ojos se han evaporado, los dientes se han fundido en una masa blanca y brillante, y lo que queda del cráneo parece cerámica rota. Los textos antiguos no hacían justicia a este nivel de devastación. Muerte instantánea."
+          },
+          "effects": {
+            "attackerBonus": 10,
+            "outcome": "death"
+          },
+          "notation": "outcome=death bonus=10"
+        },
+        "D": {
+          "text": {
+            "en": "Heat vaporizes the midsection. Body splits in two. Death.",
+            "es": "Calor convierte en vapor la parte central del cuerpo. Se parte en dos. Muerte."
+          },
+          "textGore": {
+            "en": "Superb. Heat vaporizes the midsection. Torso explodes outward in a cloud of vaporized blood and liquefied organs. The two halves fall in opposite directions, connected only by a thread of steaming intestine. Death.",
+            "es": "Soberbio. El calor convierte en vapor la parte central del cuerpo. El torso explota hacia afuera en una nube de sangre vaporizada y órganos licuados. Las dos mitades caen en direcciones opuestas, conectadas solo por un hilo de intestino humeante. Muerte."
+          },
+          "effects": {
+            "attackerBonus": 15,
+            "outcome": "death"
+          },
+          "notation": "outcome=death bonus=15"
+        },
+        "E": {
+          "text": {
+            "en": "Only charred fragments of teeth and bone remain. Instant death.",
+            "es": "Solo quedan trozos de dientes y huesos achicharrados. Muerte instantánea."
+          },
+          "textGore": {
+            "en": "The magnum opus of annihilation. The entire body burns at a temperature that transcends nature. Flesh evaporates, bones calcify and pulverize, teeth explode like popcorn. In the end, only a small pile of grey ash, tooth fragments, and charred bone splinters remain. Bards will sing of this for generations. Instant death.",
+            "es": "La magnum opus del aniquilamiento. El cuerpo entero arde a una temperatura que trasciende lo natural. La carne se evapora, los huesos se calcinan y se pulverizan, los dientes explotan como palomitas de maíz. Al final, solo queda un montoncito de ceniza gris, fragmentos de dientes y astillas de hueso achicharrado. Los bardos cantarán sobre esto durante generaciones. Muerte instantánea."
+          },
+          "effects": {
+            "attackerBonus": 20,
+            "outcome": "death"
+          },
+          "notation": "outcome=death bonus=20"
+        }
+      }
+    }
+  ]
+}

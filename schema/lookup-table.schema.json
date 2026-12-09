@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "lookup-table.schema.json",
+  "title": "Lookup table",
+  "description": "Generic roll (rows) x column -> numeric value. Used for resistance-roll and maneuver modifier tables.",
+  "type": "object",
+  "required": ["id", "slug", "kind", "category", "source", "name", "columns", "rows"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "common.schema.json#/$defs/tableId" },
+    "slug": { "$ref": "common.schema.json#/$defs/slug" },
+    "kind": { "const": "lookup-table" },
+    "category": { "type": "string" },
+    "source": { "$ref": "common.schema.json#/$defs/source" },
+    "name": { "$ref": "common.schema.json#/$defs/i18n" },
+    "description": { "$ref": "common.schema.json#/$defs/i18n" },
+    "valueMeaning": { "$ref": "common.schema.json#/$defs/i18n" },
+    "rowAxis": {
+      "description": "What the rows are keyed by when not a d100 roll, e.g. 'attacker-level'.",
+      "type": "string"
+    },
+    "columns": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "properties": { "id": { "type": "string" }, "label": { "$ref": "common.schema.json#/$defs/i18n" } }
+      }
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          { "$ref": "common.schema.json#/$defs/roll" },
+          {
+            "type": "object",
+            "required": ["values"],
+            "properties": {
+              "values": {
+                "description": "One per column. null = no entry; strings are table-specific codes such as 'F' (fumble).",
+                "type": "array",
+                "items": { "type": ["integer", "string", "null"] }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "extras": { "description": "Companion modifier lists printed next to the table.", "type": "object" }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,635 @@
+{
+  "$schema": "../../schema/result-table.schema.json",
+  "id": "4.14",
+  "slug": "unarmed-fumble",
+  "kind": "fumble-table",
+  "category": "unarmed",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "4.14"
+  },
+  "name": {
+    "es": "Pifia sin Arma",
+    "en": "Unarmed Fumble"
+  },
+  "columns": [
+    {
+      "id": "martial-arts-strikes",
+      "label": {
+        "en": "Martial arts strikes",
+        "es": "Artes marciales: golpes"
+      }
+    },
+    {
+      "id": "martial-arts-sweeps",
+      "label": {
+        "en": "Martial arts sweeps",
+        "es": "Artes marciales: barridos"
+      }
+    },
+    {
+      "id": "brawling",
+      "label": {
+        "en": "Brawling",
+        "es": "Pelea"
+      }
+    },
+    {
+      "id": "animals",
+      "label": {
+        "en": "Animals",
+        "es": "Animales"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 1,
+      "max": 25,
+      "results": {
+        "martial-arts-strikes": {
+          "text": {
+            "en": "Your target is VERY fast. You lose your chance to attack.",
+            "es": "Tu objetivo es MUY rápido. Pierdes la oportunidad de atacarle."
+          },
+          "textGore": {
+            "es": "Tu objetivo se mueve como una anguila engrasada. Te quedas con el puño en el aire, mirando como un idiota. Pierdes el ataque."
+          }
+        },
+        "martial-arts-sweeps": {
+          "text": {
+            "en": "At best, your grip on your enemy's arm is weak. Try again next round.",
+            "es": "En el mejor de los casos tu presa en el brazo de tu enemigo es débil. Inténtalo en próximo asalto."
+          },
+          "textGore": {
+            "es": "Tu agarre en el brazo del enemigo es flojo como saludo de funcionario. Tu enemigo se libera con una sonrisa. Inténtalo el próximo asalto."
+          }
+        },
+        "brawling": {
+          "text": {
+            "en": "You catch your breath. Try again next round.",
+            "es": "Tomas un respiro. Inténtalo el siguiente asalto."
+          },
+          "textGore": {
+            "es": "Tomas aire como un asmático. El asalto pasa sin que des un solo golpe. Inténtalo el siguiente."
+          }
+        },
+        "animals": {
+          "text": {
+            "en": "Your enemy's defenses appear formidable. Try again next round.",
+            "es": "Las defensas de tu enemigo parecen formidables. Inténtalo el siguiente asalto."
+          },
+          "textGore": {
+            "es": "Las defensas de tu enemigo parecen muralla de fortaleza. Tragas saliva y esperas. Inténtalo el siguiente asalto."
+          }
+        }
+      }
+    },
+    {
+      "min": 26,
+      "max": 30,
+      "results": {
+        "martial-arts-strikes": {
+          "text": {
+            "en": "You trip over your own feet. Spend the rest of the round trying to regain your balance.",
+            "es": "Tropiezas con tus pies. Tómate el resto del asalto intentando mantener el equilibrio."
+          },
+          "textGore": {
+            "es": "Tropiezas con tus propios pies como un crío. El resto del asalto lo gastas haciendo equilibrios para no comer suelo."
+          }
+        },
+        "martial-arts-sweeps": {
+          "text": {
+            "en": "Your attack is weak and off-target. Spend the remainder of the round recovering.",
+            "es": "Tu ataque es débil y fuera de lugar. Pasa lo que queda de asalto recuperándote."
+          },
+          "textGore": {
+            "es": "Tu ataque es blando y mal encarado. Pasas lo que queda de asalto sobándote la muñeca y resoplando."
+          }
+        },
+        "brawling": {
+          "text": {
+            "en": "You are distracted by that attractive person you spot in the distance. You have lost your chance to attack.",
+            "es": "Te distrae aquella persona tan atractiva que ves a lo lejos. Has perdido la oportunidad de atacar."
+          },
+          "textGore": {
+            "es": "Te distrae alguien interesante al fondo de la sala. Pierdes el ataque por puro embobamiento. Patético."
+          }
+        },
+        "animals": {
+          "text": {
+            "en": "Its sudden movement startles you. You lose your chance to attack.",
+            "es": "Su repentino movimiento te sorprende. Pierdes la oportunidad de atacar."
+          },
+          "textGore": {
+            "es": "El bicho se mueve como un rayo y te coge a contrapié. Pierdes el ataque mientras intentas no perder un dedo."
+          }
+        }
+      }
+    },
+    {
+      "min": 31,
+      "max": 40,
+      "results": {
+        "martial-arts-strikes": {
+          "text": {
+            "en": "You think you know what you are doing. Spend the rest of the round trying to remember how to execute that technique.",
+            "es": "Crees que sabes lo que estás haciendo. Pasa el resto del asalto intentando recordar cómo hacer ese movimiento."
+          },
+          "textGore": {
+            "es": "Te crees un maestro. No lo eres. Pasas el resto del asalto intentando recordar cómo cojones se hacía esa técnica."
+          }
+        },
+        "martial-arts-sweeps": {
+          "text": {
+            "en": "You sprain a finger during the attack. You fail to connect and spend the rest of the round stunned.",
+            "es": "Te tuerces un dedo durante el ataque. No logras impactar y pasas el resto de asalto aturdido."
+          },
+          "textGore": {
+            "es": "Te tuerces un dedo con un crujido seco. Duele como una herida abierta. El ataque falla y quedas aturdido lo que queda de asalto."
+          }
+        },
+        "brawling": {
+          "text": {
+            "en": "The object you are holding suddenly breaks! You are stunned for the remainder of the round.",
+            "es": "¡El objeto que sostienes en las manos se rompe de repente! Quedas aturdido lo que queda de asalto."
+          },
+          "textGore": {
+            "es": "¡Lo que llevabas en las manos se rompe en pedazos! Te quedas con dos trozos inútiles y cara de tonto. Aturdido lo que queda de asalto."
+          }
+        },
+        "animals": {
+          "text": {
+            "en": "You attack too quickly, catching only garments. You are stunned for the rest of the round.",
+            "es": "Atacas demasiado rápido, alcanzado ropajes solamente. Estás aturdido el resto del asalto."
+          },
+          "textGore": {
+            "es": "Atacas con demasiada prisa y solo alcanzas el pelaje. Tu enemigo te observa, paciente, mientras quedas aturdido el resto del asalto."
+          }
+        }
+      }
+    },
+    {
+      "min": 41,
+      "max": 50,
+      "results": {
+        "martial-arts-strikes": {
+          "text": {
+            "en": "You overextend yourself. Spend next round parrying while your muscles recover.",
+            "es": "Sobrepasas tu límite. Pasa el próximo asalto parando mientras tus músculos se recuperan."
+          },
+          "textGore": {
+            "es": "Tiras de los músculos como si fueras a romperlos. Y casi. Pasa el próximo asalto parando mientras los nervios te recuerdan tus límites."
+          }
+        },
+        "martial-arts-sweeps": {
+          "text": {
+            "en": "You lose your balance during the throw. You must parry for the next 2 rounds while you recover.",
+            "es": "Pierdes el equilibrio durante el lanzamiento. Debes parar los siguientes 2 asaltos mientras te recuperas."
+          },
+          "textGore": {
+            "es": "Pierdes el equilibrio en plena proyección y casi besas el suelo. Debes parar los siguientes 2 asaltos mientras tu cuerpo deja de tambalearse."
+          }
+        },
+        "brawling": {
+          "text": {
+            "en": "You duck just in time! Spend the next round parrying while you search for another opening in his defense.",
+            "es": "¡Te agachas justo a tiempo! Pasas el siguiente asalto parando mientras intentas encontrar otra abertura en su defensa."
+          },
+          "textGore": {
+            "es": "¡Te agachas justo a tiempo! El puño del enemigo te roza la oreja. Pasas el próximo asalto parando mientras buscas un hueco en su defensa."
+          }
+        },
+        "animals": {
+          "text": {
+            "en": "You realize this foe is too much for you. You must attack a different opponent next round.",
+            "es": "Te das cuenta de que este enemigo es demasiado para ti. Deberás atacar a otro oponente el próximo asalto."
+          },
+          "textGore": {
+            "es": "Te das cuenta de que esta bestia es demasiado para ti. Mejor cambiar de objetivo el próximo asalto antes de acabar tripa al sol."
+          }
+        }
+      }
+    },
+    {
+      "min": 51,
+      "max": 60,
+      "results": {
+        "martial-arts-strikes": {
+          "text": {
+            "en": "In your haste you have forgotten your best techniques. You may only perform level 1 attacks for 2 rounds.",
+            "es": "Con las prisas has olvidado tus mejores movimientos. Sólo podrás realizar ataques de nivel 1 durante 2 asaltos."
+          },
+          "textGore": {
+            "es": "Con la prisa se te olvidan los movimientos buenos. Solo podrás hacer ataques de nivel 1 durante 2 asaltos. Como un crío."
+          }
+        },
+        "martial-arts-sweeps": {
+          "text": {
+            "en": "A mistimed sweep trips you into the ground. You are stunned for 2 rounds.",
+            "es": "Barrido fuera de tiempo que te hace tropezar con el suelo. Te aturdes 2 asaltos."
+          },
+          "textGore": {
+            "es": "Barrido fuera de tiempo: tropiezas y te comes el suelo de bruces. Aturdido 2 asaltos con sabor a tierra y sangre."
+          }
+        },
+        "brawling": {
+          "text": {
+            "en": "A minute ago there was a chair here! You may only perform Small attacks for the next 2 rounds.",
+            "es": "¡Hace un minuto aquí había una silla! Sólo puedes realizar ataques Pequeño durante los siguientes dos asaltos."
+          },
+          "textGore": {
+            "es": "¡Juraría que aquí había una silla! Solo puedes hacer ataques Pequeño durante los próximos 2 asaltos. Improvisa, manazas."
+          }
+        },
+        "animals": {
+          "text": {
+            "en": "You must attack a different foe next round. Additionally, you may only perform Small attacks for 2 rounds.",
+            "es": "Deberás atacar a otro enemigo el siguiente asalto. Además, sólo podrás realizar ataques Pequeños durante 2 asaltos."
+          },
+          "textGore": {
+            "es": "Te toca cambiar de objetivo el siguiente asalto. Además, solo podrás hacer ataques Pequeños durante 2 asaltos. Humillante."
+          }
+        }
+      }
+    },
+    {
+      "min": 61,
+      "max": 65,
+      "results": {
+        "martial-arts-strikes": {
+          "text": {
+            "en": "An error in your attack leaves you in an embarrassing stance with muscle spasms. You must parry for the next 2 rounds.",
+            "es": "Un error en el ataque hace que tomes una bochornosa posición y tengas espasmos musculares. Debes parar los próximos 2 asaltos."
+          },
+          "textGore": {
+            "es": "Por un error de cálculo terminas en una postura grotesca con la pierna donde no debería. Espasmos musculares. Debes parar 2 asaltos."
+          }
+        },
+        "martial-arts-sweeps": {
+          "text": {
+            "en": "Your enemy's deft movement leaves you attempting a throw on thin air. You must parry for 2 rounds while you try to locate him.",
+            "es": "El hábil movimiento de tu enemigo te deja intentado hacer una proyección al aire. Debes parar 2 asaltos mientras intentas localizar dónde está."
+          },
+          "textGore": {
+            "es": "El movimiento ágil de tu enemigo te deja proyectando al aire como un idiota. Pasas 2 asaltos parando mientras lo localizas."
+          }
+        },
+        "brawling": {
+          "text": {
+            "en": "Your attack misses by a wide margin. You nearly fall after stumbling. You must parry for the next 2 rounds while you recover.",
+            "es": "Tu ataque falla por mucho. Casi caes al suelo después de tropezar. Deberás parar los próximos dos asaltos mientras te recuperas."
+          },
+          "textGore": {
+            "es": "Tu ataque falla con margen escandaloso. Tropiezas y casi caes. Debes parar los próximos 2 asaltos mientras tu enemigo se ríe."
+          }
+        },
+        "animals": {
+          "text": {
+            "en": "You are confused. All attacks for the next 3 rounds are at half OB while you get your bearings.",
+            "es": "Estás confundido. Todos los ataques de los próximos 3 asaltos serán a la mitad de BO mientras te orientas."
+          },
+          "textGore": {
+            "es": "Estás confundido. La cabeza te da vueltas. Tus ataques de los próximos 3 asaltos van a la mitad de BO mientras intentas no caer."
+          }
+        }
+      }
+    },
+    {
+      "min": 66,
+      "max": 66,
+      "results": {
+        "martial-arts-strikes": {
+          "text": {
+            "en": "What are you thinking! Your strike impacts the nearest solid object that is not your opponent. Deliver an 'A' Crush critical to yourself.",
+            "es": "¡En qué estás pensando! Tu golpe impacta en el objeto sólido más cercano que no sea tu oponente. Tira un crítico 'A' de Aplastamiento sobre ti mismo."
+          },
+          "textGore": {
+            "es": "¿En qué pensabas? Tu puño impacta contra el objeto sólido más cercano (que no es tu oponente). Crítico 'A' de Aplastamiento contra ti mismo. Los huesos del puño dicen hola."
+          }
+        },
+        "martial-arts-sweeps": {
+          "text": {
+            "en": "An acrobatic maneuver leaves you flat on your back. Receive an 'A' Crush critical.",
+            "es": "Movimiento acrobático que te deja tirado de espaldas en el suelo. Recibes un crítico 'A' de Aplastamiento."
+          },
+          "textGore": {
+            "es": "Pirueta acrobática que termina contigo de espaldas en el suelo, sin aire ni dignidad. Crítico 'A' de Aplastamiento. Servido a ti mismo."
+          }
+        },
+        "brawling": {
+          "text": {
+            "en": "Someone blinds you just as you were about to attack! Receive an 'A' Brawl critical.",
+            "es": "¡Alguien te ciega justo cuando ibas a atacar! Recibes un crítico 'A' de Pelea."
+          },
+          "textGore": {
+            "es": "¡Alguien te lanza algo a los ojos justo cuando ibas a golpear! Crítico 'A' de Pelea contra ti mismo. La taberna entera lo ha visto."
+          }
+        },
+        "animals": {
+          "text": {
+            "en": "The wind shifts and you smell food! You must disengage from combat and seek the nearest source of nourishment.",
+            "es": "¡El viento cambia y hueles a comida! Deberás desbanarte del combate y buscar la fuente de alimento más cercana a ti."
+          },
+          "textGore": {
+            "es": "¡El viento cambia y hueles comida! Tu bestialidad te traiciona: te largas del combate hacia la fuente de alimento más cercana. Tu compañero tendrá que entender."
+          }
+        }
+      }
+    },
+    {
+      "min": 67,
+      "max": 70,
+      "results": {
+        "martial-arts-strikes": {
+          "text": {
+            "en": "Poor stance. You must parry for the next 2 rounds while you recover.",
+            "es": "Mala posición. Debes parar los siguientes dos asaltos mientras te recuperas."
+          },
+          "textGore": {
+            "es": "Postura nefasta. Las rodillas crujen como leña vieja. Debes parar los próximos 2 asaltos mientras te recuperas."
+          }
+        },
+        "martial-arts-sweeps": {
+          "text": {
+            "en": "Your foe is too powerful! You contemplate the lesson he has taught you while spending the next 2 rounds parrying.",
+            "es": "¡Tu enemigo es demasiado poderoso! Contemplas la lección que te ha dado mientras pasas los siguientes dos asaltos parando."
+          },
+          "textGore": {
+            "es": "¡Tu enemigo te supera con creces! Te traga la lección como sapo amargo. Pasas los próximos 2 asaltos parando."
+          }
+        },
+        "brawling": {
+          "text": {
+            "en": "You manage to catch a chair someone hurled at you. You can only parry for the next 2 rounds while you try to rid yourself of it.",
+            "es": "Logras atrapar una silla que alguien te ha lanzado. Sólo puedes parar durante los siguientes dos asaltos mientras intentas desembarazarte de ella."
+          },
+          "textGore": {
+            "es": "Atrapas al vuelo una silla que alguien te ha lanzado. Solo puedes parar los próximos 2 asaltos mientras te quitas el armatoste de encima."
+          }
+        },
+        "animals": {
+          "text": {
+            "en": "You are distracted by a fly circling above your head. You may only use half of your attack resources for the next 2 rounds.",
+            "es": "Te distraes con una mosca que no para de dar vueltas sobre tu cabeza. Sólo podrás usar la mitad de tus recursos de ataque durante los dos siguientes asaltos."
+          },
+          "textGore": {
+            "es": "Una mosca te zumba alrededor de la cabeza y te saca de tus casillas. Solo usas la mitad de tus recursos de ataque los próximos 2 asaltos."
+          }
+        }
+      }
+    },
+    {
+      "min": 71,
+      "max": 80,
+      "results": {
+        "martial-arts-strikes": {
+          "text": {
+            "en": "Your attempt at an advanced technique stuns you for the remainder of this round and the next.",
+            "es": "El intento de usar una técnica avanzada te aturde el resto de este asalto y el próximo."
+          },
+          "textGore": {
+            "es": "Intentas una técnica avanzada y tu cuerpo dice 'no'. Te quedas aturdido lo que queda del asalto y el próximo entero."
+          }
+        },
+        "martial-arts-sweeps": {
+          "text": {
+            "en": "Your enemy easily avoids your clumsy sweep. You are out of reach and stunned and unable to parry for 1 round.",
+            "es": "Tu enemigo evita con facilidad tu torpe barrido. Quedas fuera de alcance y aturdido y sin poder parar durante 1 asalto."
+          },
+          "textGore": {
+            "es": "Tu enemigo esquiva con la elegancia de un bailarín tu torpe barrido. Quedas fuera de alcance, aturdido y sin parar 1 asalto."
+          }
+        },
+        "brawling": {
+          "text": {
+            "en": "Your pugilistic attempts are laughable. You are stunned for 2 rounds as you strike that post while your enemy ducks.",
+            "es": "Tus intentos pugilísticos son de risa. Quedas aturdido durante dos asaltos mientras golpeas a ese poste y tu enemigo se agacha."
+          },
+          "textGore": {
+            "es": "Tu boxeo es para reírse. Golpeas un poste con todo el puño. Aturdido 2 asaltos mientras tu enemigo se agacha entre carcajadas."
+          }
+        },
+        "animals": {
+          "text": {
+            "en": "That shiny piece of metal distracts you. You suffer a -50 for 2 rounds.",
+            "es": "Esa brillante pieza de metal te distrae. Sufres un -50 durante 2 asaltos."
+          },
+          "textGore": {
+            "es": "Una pieza brillante de metal te hipnotiza como urraca. Sufres -50 durante 2 asaltos. Hasta los críos lo verían venir."
+          }
+        }
+      }
+    },
+    {
+      "min": 81,
+      "max": 85,
+      "results": {
+        "martial-arts-strikes": {
+          "text": {
+            "en": "Your knee strikes one of your enemy's bones, causing an interesting sensation. You are stunned for 1 round and unable to parry for 2 rounds.",
+            "es": "Tu rodilla choca contra un hueso de tu enemigo causándote una interesante sensación. Estás aturdido durante 1 asalto e incapaz de parar durante dos asaltos."
+          },
+          "textGore": {
+            "es": "Tu rodilla choca contra un hueso protuberante del enemigo. La rótula cruje. Aturdido 1 asalto y sin parar 2 asaltos."
+          }
+        },
+        "martial-arts-sweeps": {
+          "text": {
+            "en": "You have suddenly forgotten what you were supposed to do after that throw. You lose the next 3 rounds trying to remember.",
+            "es": "Has olvidado de repente o que ibas a hacer después de esa proyección. Pierdes los siguientes 3 asaltos intentando recordarlo."
+          },
+          "textGore": {
+            "es": "De pronto se te ha ido la cabeza. ¿Qué ibas a hacer después de la proyección? Pierdes 3 asaltos intentando recordarlo."
+          }
+        },
+        "brawling": {
+          "text": {
+            "en": "The crowd crushes you against the wall. You lose 3 rounds trying to extricate yourself from that uncomfortable position.",
+            "es": "La muchedumbre te aplasta contra el muro. Pierdes 3 asaltos mientras intentas salir de esa incómoda posición."
+          },
+          "textGore": {
+            "es": "La muchedumbre te aplasta contra el muro como sardina en cuba. Pierdes 3 asaltos buscando aire y dignidad."
+          }
+        },
+        "animals": {
+          "text": {
+            "en": "Why are your young ones crying? You suffer a -50 for 3 rounds before realizing it was that mocking bird again.",
+            "es": "¿Por qué están tus crías llorando? Sufres un -50 durante 3 asaltos antes de darte cuenta de que era ese pájaro guasón otra vez."
+          },
+          "textGore": {
+            "es": "¿Tus crías lloran? Tu instinto se descontrola y sufres -50 durante 3 asaltos antes de darte cuenta de que era ese maldito pájaro imitador."
+          }
+        }
+      }
+    },
+    {
+      "min": 86,
+      "max": 90,
+      "results": {
+        "martial-arts-strikes": {
+          "text": {
+            "en": "You know your strike was spectacular. However, your foe was lucky enough to block it. You are stunned for 2 rounds due to his intuition.",
+            "es": "¿Sabes que tu golpe ha sido espectacular. Sin embargo, tu enemigo ha tenido la suerte de bloquearlo. Estás aturdido durante 2 asaltos debido a su intuición."
+          },
+          "textGore": {
+            "es": "Tu golpe es espectacular. Realmente. Pero el cabronazo del enemigo lo ha bloqueado por puro instinto. Aturdido 2 asaltos por la frustración."
+          }
+        },
+        "martial-arts-sweeps": {
+          "text": {
+            "en": "Suddenly you comprehend what your master was telling you all these years! You are stunned for 2 rounds. Please, look to the past.",
+            "es": "¡De repente comprendes lo que te decía tu maestro durante todos estos años! Estás aturdido durante 2 asaltos. Por favor, mira en el pasado."
+          },
+          "textGore": {
+            "es": "¡Comprendes de golpe lo que tu maestro intentaba enseñarte hace años! Aturdido 2 asaltos en plena epifanía mística. Lástima del momento."
+          }
+        },
+        "brawling": {
+          "text": {
+            "en": "Was that someone flying over you? You are stunned for 2 rounds as a large object passes over your head.",
+            "es": "¿Eso era alguien volando sobre ti? Quedas aturdido durante 2 asaltos mientras un objeto grande pasa sobre tu cabeza."
+          },
+          "textGore": {
+            "es": "¿Eso era un cuerpo volando sobre tu cabeza? Aturdido 2 asaltos mientras un objeto pesado pasa rozando tu coronilla."
+          }
+        },
+        "animals": {
+          "text": {
+            "en": "You are intimidated by your enemy's sudden display of strength. Perhaps this was a bad idea. You suffer -50 for 2 rounds while you try to find a way out.",
+            "es": "Quedas intimidado por esa muestra repentina de fuerza de tu enemigo. Quizá haya sido una mala idea. Sufres -50 durante 2 asaltos mientras intentas encontrar una manera de largarte."
+          },
+          "textGore": {
+            "es": "Tu enemigo te enseña los colmillos en una mueca tan brutal que la sangre se te hiela. Sufres -50 durante 2 asaltos mientras buscas por dónde largarte."
+          }
+        }
+      }
+    },
+    {
+      "min": 91,
+      "max": 95,
+      "results": {
+        "martial-arts-strikes": {
+          "text": {
+            "en": "You dislocate your ankle trying to recover. You fall and are stunned in the process.",
+            "es": "Te dislocas el tobillo intentando recuperarte. Caes e intentas quedar aturdido en el proceso."
+          },
+          "textGore": {
+            "es": "Te dislocas el tobillo con un crujido húmedo. Caes al suelo entre maldiciones y quedas aturdido en el barro."
+          }
+        },
+        "martial-arts-sweeps": {
+          "text": {
+            "en": "Your 'graceful' sweep ends with your own fall. Stunned for 2 rounds and think about getting up quickly afterward.",
+            "es": "Tu barrido 'con gracia' acaba con tu propia caída. Aturdido 2 asaltos y piensa en levantarte rápido después."
+          },
+          "textGore": {
+            "es": "Tu barrido 'elegante' termina contigo dando con los huesos en el suelo. Aturdido 2 asaltos. Levántate rápido o serás pasto."
+          }
+        },
+        "brawling": {
+          "text": {
+            "en": "You slip on a puddle on the floor. You fall hard. You are stunned for 2 rounds as you crawl seeking cover.",
+            "es": "Resbalaas sobre charco del suelo. Caes con dureza. Estás aturdido durante 2 asaltos mientras te arrastras buscando protección."
+          },
+          "textGore": {
+            "es": "Resbalas en un charco que prefieres no identificar. Caes con un golpe seco. Aturdido 2 asaltos arrastrándote para no ser pisoteado."
+          }
+        },
+        "animals": {
+          "text": {
+            "en": "You leap in surprise not only due to your enemy but at yourself. You land badly. Receive an 'A' Crush critical.",
+            "es": "Saltas sorprendido no sólo debido a tu enemigo sino a ti mismo. Caes de mala manera. Recibes un crítico 'A' de Aplastamiento."
+          },
+          "textGore": {
+            "es": "Te asustas tanto del enemigo como de ti mismo. Saltas torpemente y caes hecho un fardo. Crítico 'A' de Aplastamiento, cortesía de tu propia cobardía."
+          }
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 99,
+      "results": {
+        "martial-arts-strikes": {
+          "text": {
+            "en": "In the excitement you try to put your feet in three places at once. You fall, stunning yourself for 3 rounds. You cannot parry for 2 rounds.",
+            "es": "Con la emoción intentas meter tus pies en tres sitios a la vez. Cae, aturdiéndote durante 3 asaltos. No puedes parar durante 2 asaltos."
+          },
+          "textGore": {
+            "es": "La excitación te puede. Intentas poner los pies en tres sitios a la vez y la física te da un revés. Caes, aturdido 3 asaltos y sin parar 2."
+          }
+        },
+        "martial-arts-sweeps": {
+          "text": {
+            "en": "Your indecision causes you to attempt two different throws at the same time. You are stunned and unable to parry for 3 rounds. Think faster!",
+            "es": "Tu indecisión hace que intentes dos proyecciones diferentes en el mismo momento. Quedas aturdido y sin poder parar durante 3 asaltos. ¡Piensa más rápido!"
+          },
+          "textGore": {
+            "es": "Indeciso como siempre, intentas dos proyecciones a la vez y tu cerebro se cuelga. Aturdido y sin parar 3 asaltos. ¡Piensa más rápido, lerdo!"
+          }
+        },
+        "brawling": {
+          "text": {
+            "en": "While dodging a blow you lose your footing. You fall and are stunned for 3 rounds and unable to parry for 2 rounds.",
+            "es": "Al esquivar un golpe pierdes pie. Cae y quedas aturdido durante 3 asaltos y sin poder parar 2 asaltos."
+          },
+          "textGore": {
+            "es": "Esquivas un golpe pero pierdes los pies. Caes con un porrazo seco. Aturdido 3 asaltos y sin parar 2 mientras buscas qué te ha dado."
+          }
+        },
+        "animals": {
+          "text": {
+            "en": "You dodge to one side trying to avoid your enemy's attack. Unfortunately, you become entangled in the roots of the vegetation. You suffer a -50 to all actions for 3 rounds.",
+            "es": "Esquivas hacia un lado intentando evitar el ataque de tu enemigo. Desgraciadamente, quedas atrapado entre las raíces de la vegetación. Sufres un -50 a todas las acciones durante 3 asaltos."
+          },
+          "textGore": {
+            "es": "Esquivas hacia un lado y caes atrapado entre raíces y zarzas. La maldita vegetación es peor que el enemigo. -50 a todas las acciones durante 3 asaltos."
+          }
+        }
+      }
+    },
+    {
+      "min": 100,
+      "max": 100,
+      "results": {
+        "martial-arts-strikes": {
+          "text": {
+            "en": "You forget even the most basic movements. You hurl yourself at your opponent, receiving a 'B' Crush critical in the attempt.",
+            "es": "Olvidas incluso los movimientos más básicos. Te lanzas contra tu oponente recibiendo un crítico 'B' de Aplastamiento en el intento."
+          },
+          "textGore": {
+            "es": "Olvidas incluso los movimientos más básicos y te lanzas contra el enemigo como un toro ciego. Crítico 'B' de Aplastamiento contigo mismo. Patético."
+          }
+        },
+        "martial-arts-sweeps": {
+          "text": {
+            "en": "Your embarrassing sweep ends with you falling and striking the ground with your head. Stunned and unable to parry for 6 rounds.",
+            "es": "Tu embarazoso barrido acaba haciéndote caer y golpeando el suelo con la cabeza. Aturdido y sin poder parar durante 6 asaltos."
+          },
+          "textGore": {
+            "es": "Tu bochornoso barrido termina contigo golpeando el suelo con la frente. Crujido seco. Aturdido y sin parar 6 asaltos."
+          }
+        },
+        "brawling": {
+          "text": {
+            "en": "Someone crashes into your back suddenly. You smash your head on a table as you fall. Stunned and unable to parry for 6 rounds.",
+            "es": "Alguien se estrella contra tu espalda repentinamente. Golpeas con tu cabeza en una mesa mientras caes. Aturdido y sin poder parar durante 6 asaltos."
+          },
+          "textGore": {
+            "es": "Alguien se estrella contra tu espalda. Caes y te abres la frente contra una mesa con un sonido húmedo. Aturdido y sin parar 6 asaltos."
+          }
+        },
+        "animals": {
+          "text": {
+            "en": "Flee! You must turn and run. Your survival instinct tells you it is time to leave the scene. Your enemy may attack your back as you attempt to flee.",
+            "es": "¡Huye! Debes darte la vuelta y correr. Tu instinto de supervivencia te han dicho que es el momento de salir de la escena. Tu enemigo puede atacarte por la espalda mientras intentas irte."
+          },
+          "textGore": {
+            "es": "¡Huye, bestia, huye! Tu instinto de supervivencia te grita en los oídos. Das media vuelta y corres. Tu enemigo te lleva la mirada en la nuca y puede atacarte por la espalda mientras escapas."
+          }
+        }
+      }
+    }
+  ]
+}

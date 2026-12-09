@@ -1,0 +1,1612 @@
+{
+  "$schema": "../../../schema/result-table.schema.json",
+  "id": "4.6",
+  "slug": "brawling",
+  "kind": "critical-table",
+  "category": "physical",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "4.6"
+  },
+  "name": {
+    "es": "Pelea",
+    "en": "Brawling"
+  },
+  "columns": [
+    {
+      "id": "A",
+      "label": {
+        "en": "A",
+        "es": "A"
+      }
+    },
+    {
+      "id": "B",
+      "label": {
+        "en": "B",
+        "es": "B"
+      }
+    },
+    {
+      "id": "C",
+      "label": {
+        "en": "C",
+        "es": "C"
+      }
+    },
+    {
+      "id": "D",
+      "label": {
+        "en": "D",
+        "es": "D"
+      }
+    },
+    {
+      "id": "E",
+      "label": {
+        "en": "E",
+        "es": "E"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 1,
+      "max": 5,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Weak. You're getting old.",
+            "es": "Débil. Te estás haciendo viejo."
+          },
+          "textGore": {
+            "es": "Tus puños cortan el aire con la elegancia de un saco de patatas. Tu enemigo ni se molesta en cubrirse."
+          },
+          "notation": "+0PV"
+        },
+        "B": {
+          "text": {
+            "en": "Maybe next time.",
+            "es": "Quizás la próxima vez."
+          },
+          "textGore": {
+            "es": "Empujón que no empuja nada. Tu enemigo se queda exactamente donde estaba, evaluando opciones de carnicería."
+          },
+          "notation": "+0PV"
+        },
+        "C": {
+          "text": {
+            "en": "You almost had it.",
+            "es": "Casi lo consigues."
+          },
+          "textGore": {
+            "es": "Le rozas. Un punto de daño y la satisfacción de saber que técnicamente has acertado."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "D": {
+          "text": {
+            "en": "Nice move.",
+            "es": "Gran movimiento."
+          },
+          "textGore": {
+            "es": "Conexión limpia. Dos puntos y un labio partido. Sangre en sus dientes cuando sonríe."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        },
+        "E": {
+          "text": {
+            "en": "Light blow, but your foe thinks it was your best shot.",
+            "es": "Golpe ligero, pero tu enemigo piensa que ha sido tu mejor ataque."
+          },
+          "textGore": {
+            "es": "Le golpeas con el dorso. Dos puntos. Él cree que eso era todo lo que tenías. Se prepara para devolvértela en serio."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        }
+      }
+    },
+    {
+      "min": 6,
+      "max": 10,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You strike the top of your foe's head.",
+            "es": "Golpeas la parte superior de la cabeza de tu enemigo."
+          },
+          "textGore": {
+            "es": "Coronilla golpeada. Un punto. Sus oídos zumban un instante. Solo un instante."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "B": {
+          "text": {
+            "en": "Glancing blow.",
+            "es": "Golpe de refilón."
+          },
+          "textGore": {
+            "es": "Refilón en la sien. Un punto. El sudor le entra en los ojos al parpadear."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "C": {
+          "text": {
+            "en": "You pull your foe's hair.",
+            "es": "Tiras del pelo a tu enemigo."
+          },
+          "textGore": {
+            "es": "Le agarras del pelo y tiras. Dos puntos y un mechón en tu puño. Recuérdale qué se siente."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        },
+        "D": {
+          "text": {
+            "en": "You gain initiative next round.",
+            "es": "Obtienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "es": "Lo coges desprevenido. Dos puntos y la iniciativa del próximo asalto. Sabe que ha perdido el ritmo."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        },
+        "E": {
+          "text": {
+            "en": "You fail to connect properly.",
+            "es": "No logras conectar bien."
+          },
+          "textGore": {
+            "es": "Le golpeas en el plexo. Cinco puntos. Se dobla, must_stop. Respirar duele."
+          },
+          "effects": {
+            "hits": 5,
+            "mustParryRounds": 1
+          },
+          "notation": "+5PV - X"
+        }
+      }
+    },
+    {
+      "min": 11,
+      "max": 15,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You shove your foe back with the punch. You have initiative next round.",
+            "es": "Empujas a tu enemigo con el puñetazo. Tienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "es": "Puñetazo recto que lo aparta. Un punto. La iniciativa es tuya. Lo lee en tu cara."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "B": {
+          "text": {
+            "en": "Deflected attack, but you gain initiative next round.",
+            "es": "Ataque desviado, pero obtienes la iniciativa del próximo asalto."
+          },
+          "textGore": {
+            "es": "Desvías su golpe con el codo. Dos puntos para él. La iniciativa cambia de manos en una respiración."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        },
+        "C": {
+          "text": {
+            "en": "You move swiftly after blocking his blow. You gain initiative next round.",
+            "es": "Te mueves con celeridad después de bloquear su golpe. Obtienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "es": "Bloqueo y contraataque. Dos puntos. Sigue de pie pero te mira de otra manera."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        },
+        "D": {
+          "text": {
+            "en": "You use your body like a broom. You unbalance your enemy.",
+            "es": "Usas tu cuerpo como una escoba. Desequilibras a tu enemigo."
+          },
+          "textGore": {
+            "es": "Hombro contra hombro. Dos puntos, must_stop. Lo desequilibras un metro hacia atrás."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 1
+          },
+          "notation": "+2PV - X"
+        },
+        "E": {
+          "text": {
+            "en": "You block your foe's forearm. You gain initiative next round.",
+            "es": "Bloqueas el antebrazo de tu enemigo. Ganas la iniciativa del asalto siguiente."
+          },
+          "textGore": {
+            "es": "Bloqueas su antebrazo y golpeas. Cuatro puntos, must_stop. La muñeca le cruje. No grave. Aún."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 1
+          },
+          "notation": "+4PV - X"
+        }
+      }
+    },
+    {
+      "min": 16,
+      "max": 20,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe stumbles to one side, off balance. You gain initiative next round.",
+            "es": "Tu enemigo se aparta a un lado desequilibrado. Obtienes la iniciativa el siguiente asalto."
+          },
+          "textGore": {
+            "es": "Se aparta torpemente. Dos puntos y la iniciativa. Su talón resbala en su propia sangre."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        },
+        "B": {
+          "text": {
+            "en": "Your backhand is impressive — you crack it across his face, unbalancing him.",
+            "es": "El revés de tu mano es impresionante, le cruzas la cara, desequilibrándole."
+          },
+          "textGore": {
+            "es": "Revés cruzado en la cara. Dos puntos, must_stop. Un hilo de sangre del labio le baja al mentón."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 1
+          },
+          "notation": "+2PV - X"
+        },
+        "C": {
+          "text": {
+            "en": "You close on your foe intent on knocking him out. A shove to the side unbalances him.",
+            "es": "Te acercas a tu enemigo con la intención de dejarlo inconsciente. Empujón en el costado que lo desequilibra."
+          },
+          "textGore": {
+            "es": "Empujón al costado, le falta el aire. Tres puntos, must_stop. Sus pulmones piden tregua."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1
+          },
+          "notation": "+3PV - X"
+        },
+        "D": {
+          "text": {
+            "en": "You drive your elbow into your foe's side, making him stumble. Your follow-up punch misses.",
+            "es": "Metes el codo en el costado de tu enemigo haciéndole tropezar. Tu puñetazo subsiguiente falla."
+          },
+          "textGore": {
+            "es": "Codo en el costado y tropieza. Cuatro puntos, must_stop dos asaltos. Una costilla cruje sin romperse del todo."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 2
+          },
+          "notation": "+4PV - 2X"
+        },
+        "E": {
+          "text": {
+            "en": "You close and strike your foe's side. You gain initiative next round.",
+            "es": "Te acercas y golpeas el costado de tu enemigo. Obtienes la iniciativa del próximo asalto."
+          },
+          "textGore": {
+            "es": "Cinco puntos en el costado, aturdido. La iniciativa es tuya. Le has sacado el aire de los pulmones."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1
+          },
+          "notation": "+5PV - O"
+        }
+      }
+    },
+    {
+      "min": 21,
+      "max": 35,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Well aimed. You gain initiative for the next 2 rounds.",
+            "es": "Bien dirigido. Obtienes la iniciativa de los dos próximos asaltos."
+          },
+          "textGore": {
+            "es": "Bien dirigido. Tres puntos y la iniciativa de dos asaltos. Empieza a calcular distancia."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "+3PV"
+        },
+        "B": {
+          "text": {
+            "en": "You push your foe back and kick his leg. You gain initiative next round.",
+            "es": "Empujas tu enemigo hacia atrás y le pateas la pierna. Ganas la iniciativa del asalto siguiente."
+          },
+          "textGore": {
+            "es": "Empujón y patada a la pierna. Tres puntos, must_stop. Cojea sin saberlo."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1
+          },
+          "notation": "+3PV - X"
+        },
+        "C": {
+          "text": {
+            "en": "You attempt to flip your enemy by lifting his foot.",
+            "es": "Intentas voltear a tu enemigo levantándole el pie."
+          },
+          "textGore": {
+            "es": "Le levantas el pie. Cuatro puntos, must_stop, +10 para ti. Cae mal apoyado, el tobillo cede un instante."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 1,
+            "attackerBonus": 10
+          },
+          "notation": "+4PV - X - (+10)"
+        },
+        "D": {
+          "text": {
+            "en": "You trip your foe. He stumbles 5 meters before regaining his balance.",
+            "es": "Pones la zancadilla a tu enemigo. Tropieza durante 5 metros antes de recuperar el equilibrio."
+          },
+          "textGore": {
+            "es": "Zancadilla limpia. Cinco puntos, aturdido, must_stop. Tropieza cinco metros antes de encontrar el equilibrio."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1,
+            "mustParryRounds": 1
+          },
+          "notation": "+5PV - O - X"
+        },
+        "E": {
+          "text": {
+            "en": "Low blow to the side that bruises the ribs. Your foe crashes into the nearest obstacle.",
+            "es": "Golpe bajo en el costado que magulla las costillas. Tu enemigo golpea contra el obstáculo más cercano."
+          },
+          "textGore": {
+            "es": "Costado machacado. Ocho puntos, aturdido, -20 cuatro asaltos. Le mandas contra el muro más cercano. El muro gana."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 1,
+            "penalty": {
+              "value": -20,
+              "rounds": 4
+            }
+          },
+          "notation": "+6PV - O - 4(-20)"
+        }
+      }
+    },
+    {
+      "min": 36,
+      "max": 45,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Light graze. You gain initiative for the next 2 rounds.",
+            "es": "Ligero roce. Ganas la iniciativa los dos siguientes asaltos."
+          },
+          "textGore": {
+            "es": "Roce limpio. Cuatro puntos y dos asaltos de iniciativa. Ya empieza a respirar por la boca."
+          },
+          "effects": {
+            "hits": 4
+          },
+          "notation": "+4PV"
+        },
+        "B": {
+          "text": {
+            "en": "Blow to the leg that leaves your foe staggering. You stomp hard to press your advantage.",
+            "es": "Golpe en la pierna que deja tambaleándose a tu enemigo. Le das un pisotón con fuerza para obtener algo más de ventaja."
+          },
+          "textGore": {
+            "es": "Patada baja y pisotón. Cuatro puntos, must_stop. La rodilla le hace ruido. Mal ruido."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 1
+          },
+          "notation": "+4PV - X"
+        },
+        "C": {
+          "text": {
+            "en": "Kick to the calf. You gain initiative next round.",
+            "es": "Puntapié en la pantorrilla. Obtienes la iniciativa del próximo asalto."
+          },
+          "textGore": {
+            "es": "Pantorrilla pateada. Cinco puntos, aturdido, -20 permanente. El moratón sale antes de que termine el asalto."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "+5PV - O - (-20)"
+        },
+        "D": {
+          "text": {
+            "en": "You strike low, hitting the calf. He staggers back with an ugly bruise.",
+            "es": "Golpeas bajo alcanzado la pantorrilla. Se tambalea hacia atrás con un feo moratón."
+          },
+          "textGore": {
+            "es": "Pantorrilla alcanzada. Seis puntos, aturdido dos asaltos. Retrocede a trompicones con la pierna entumecida."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 2
+          },
+          "notation": "+6PV - 2O"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to the back of the leg that allows you to attack from behind next round.",
+            "es": "Ataque en la parte trasera de la pierna que te permitirá atacarle por la espalda el próximo asalto."
+          },
+          "textGore": {
+            "es": "Tendón corveal castigado. Diez puntos, aturdido. Le quedas a la espalda el próximo asalto. Indefensa, la nuca."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1
+          },
+          "notation": "+10PV - O"
+        }
+      }
+    },
+    {
+      "min": 46,
+      "max": 50,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Glancing blow to your foe's back. You gain initiative for the next 3 rounds.",
+            "es": "Golpe de refilón en la espalda de tu enemigo. Obtienes la iniciativa de los tres asaltos siguientes."
+          },
+          "textGore": {
+            "es": "Refilón en la espalda. Cinco puntos, tres asaltos de iniciativa. La columna se le tensa por reflejo."
+          },
+          "effects": {
+            "hits": 5
+          },
+          "notation": "+5PV"
+        },
+        "B": {
+          "text": {
+            "en": "Your foe charges you while you duck under and position yourself behind him. He realizes his mistake.",
+            "es": "Tu enemigo arremete contra ti mientras tu pasas por debajo de él y te colocas a su espalda. Se da cuenta del error."
+          },
+          "textGore": {
+            "es": "Te agachas, le pasas por debajo y le caes a la espalda. Cinco puntos, aturdido. Ya no sabe dónde estás."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1
+          },
+          "notation": "+5PV - O"
+        },
+        "C": {
+          "text": {
+            "en": "You grab your foe and drive your knee into his side. The blow lifts him off the ground and leaves him staggering.",
+            "es": "Agarras a tu enemigo hundiendo tu rodilla en su costado. El golpe levanta a tu enemigo del suelo y lo deja tambaleándose."
+          },
+          "textGore": {
+            "es": "Rodilla en el costado. Seis puntos, aturdido, -5 permanente, +5 para ti. Lo levantas del suelo medio palmo."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 1,
+            "penalty": {
+              "value": -5
+            },
+            "attackerBonus": 5
+          },
+          "notation": "+6PV - O - (+5)"
+        },
+        "D": {
+          "text": {
+            "en": "You unbalance your foe and slam a solid punch into his back.",
+            "es": "Desequilibras a tu enemigo y le golpeas en la espalda con un buen puñetazo."
+          },
+          "textGore": {
+            "es": "Puñetazo en plena espalda con todo el cuerpo. Diez puntos, aturdido, sin poder parar. El riñón le habla."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          },
+          "notation": "+10PV - O⊗"
+        },
+        "E": {
+          "text": {
+            "en": "You strike your foe with brutal force.",
+            "es": "Golpeas a tu enemigo con brutalidad."
+          },
+          "textGore": {
+            "es": "Carnicería metódica. Diez puntos, aturdido, sin poder parar. Le pegas mientras decide qué músculo le duele más."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          },
+          "notation": "+10PV - O⊗"
+        }
+      }
+    },
+    {
+      "min": 51,
+      "max": 55,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The attack slams into his chest. Your foe falls back on the defensive.",
+            "es": "El ataque impacta con fuerza en el pecho. Tu enemigo retrocede a la defensiva."
+          },
+          "textGore": {
+            "es": "Impacto en el esternón. Cinco puntos, must_stop. Retrocede a la defensiva con la guardia bien arriba."
+          },
+          "effects": {
+            "hits": 5,
+            "mustParryRounds": 1
+          },
+          "notation": "+5PV - X"
+        },
+        "B": {
+          "text": {
+            "en": "You punch your foe in the chest. He wobbles.",
+            "es": "Golpeas a tu enemigo en el pecho. Se bambolea."
+          },
+          "textGore": {
+            "es": "Golpe seco al pecho. Seis puntos, aturdido. Se balancea sobre los talones. A punto de caer."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 1
+          },
+          "notation": "+6PV - O"
+        },
+        "C": {
+          "text": {
+            "en": "Classic grab of your foe's collar. You strike him hard. He staggers back 1.5 meters.",
+            "es": "Agarre típico en la ropa del cuello de tu enemigo. Le golpeas con dureza. Retrocede 1,5 metros."
+          },
+          "textGore": {
+            "es": "Agarre del cuello, golpe en la sien. Ocho puntos, aturdido dos. Retrocede metro y medio. La oreja le pita."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 2
+          },
+          "notation": "+8PV - 2O"
+        },
+        "D": {
+          "text": {
+            "en": "Chest blow that leaves a solid bruise. Your foe looks genuinely surprised.",
+            "es": "Golpe en pecho que deja una buena magulladura. Tu enemigo parece realmente sorprendido."
+          },
+          "textGore": {
+            "es": "Pecho magullado, hematoma feo. Diez puntos, aturdido, sin poder parar, -10 permanente. Te mira como si te hubieras saltado las reglas."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+10PV - O⊗ - (-10)"
+        },
+        "E": {
+          "text": {
+            "en": "Chest wound that knocks your foe down. Your attack places you exactly where he stood a moment ago.",
+            "es": "Herida en pecho que derriba a tu enemigo. Tu ataque te coloca justamente en el lugar en el que se encontraba hace un momento."
+          },
+          "textGore": {
+            "es": "Cae al suelo. Diez puntos, aturdido dos, sin poder parar dos. Te quedas justo donde él estaba hace medio segundo."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          },
+          "notation": "+10PV - 2O⊗"
+        }
+      }
+    },
+    {
+      "min": 56,
+      "max": 60,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe shoves you away while you strike his leg in response.",
+            "es": "Tu enemigo te echa mientras tu le golpeas en la pierna en respuesta."
+          },
+          "textGore": {
+            "es": "Patada cruzada en la pierna. Cinco puntos, aturdido. Su rodilla flaquea pero aguanta."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1
+          },
+          "notation": "+5PV - O"
+        },
+        "B": {
+          "text": {
+            "en": "You duck and strike your foe from the side. The impact on the thigh leaves a fine bruise.",
+            "es": "Te agachas y golpeas de lado a tu enemigo. El impacto en el muslo deja un bonito moratón."
+          },
+          "textGore": {
+            "es": "Agachado, golpe lateral al muslo. Seis puntos, aturdido dos. El moratón crece a ojos vista."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 2
+          },
+          "notation": "+6PV - 2O"
+        },
+        "C": {
+          "text": {
+            "en": "Powerful fist blow to your foe's thigh.",
+            "es": "Golpe poderoso con el puño en el muslo de tu enemigo."
+          },
+          "textGore": {
+            "es": "Puñetazo brutal al muslo. Ocho puntos, aturdido dos, sin poder parar dos. El nervio le grita."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          },
+          "notation": "+8PV - 2O⊗"
+        },
+        "D": {
+          "text": {
+            "en": "You drop your forearm with all your weight onto your foe's thigh. You have initiative next round.",
+            "es": "Dejas caer tu antebrazo con todo tu peso sobre el muslo de tu enemigo. Tienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "es": "Antebrazo cargado sobre el muslo. Diez puntos, aturdido dos, sin poder parar dos. La iniciativa es tuya. La pierna ya no responde bien."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          },
+          "notation": "+10PV - 2O⊗"
+        },
+        "E": {
+          "text": {
+            "en": "You don't know what a sweep or a throw is, but it must be very similar to what you just did. You knock your opponent to the ground.",
+            "es": "No sabes lo que es un barrido o un lanzamiento pero debe ser algo muy parecido a lo que has hecho. Derribas a tu oponente en el suelo."
+          },
+          "textGore": {
+            "es": "Barrido improvisado. Diez puntos, aturdido tres, sin poder parar tres. Cae de espaldas con un golpe seco que se oye en toda la sala."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 3,
+            "noParryRounds": 3
+          },
+          "notation": "+10PV - 3O⊗"
+        }
+      }
+    },
+    {
+      "min": 61,
+      "max": 65,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Arm strike gives your foe a bruised bicep. You are cruel.",
+            "es": "Impacto en el brazo que proporciona a tu enemigo un bíceps magullado. Eres cruel."
+          },
+          "textGore": {
+            "es": "Bíceps machacado. Seis puntos, must_stop, -25 un asalto. El brazo le pesa el doble."
+          },
+          "effects": {
+            "hits": 6,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -25,
+              "rounds": 1
+            }
+          },
+          "notation": "+6PV - (X -25)"
+        },
+        "B": {
+          "text": {
+            "en": "You break through your foe's guard and strike him in the face. He can barely stand.",
+            "es": "Bloqueas la guardia de tu enemigo y le golpeas en la cara. Casi no puede tenerse en pie."
+          },
+          "textGore": {
+            "es": "Le rompes la guardia. Puño en plena cara. Seis puntos, aturdido, sin poder parar. La nariz le sangra a chorros."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          },
+          "notation": "+6PV - O⊗"
+        },
+        "C": {
+          "text": {
+            "en": "You catch your foe's weapon arm and slam it against your knee. He drops his weapon.",
+            "es": "Cazas el brazo del arma de tu enemigo y lo golpeas contra tu rodilla. El enemigo deja caer el arma."
+          },
+          "textGore": {
+            "es": "Brazo del arma contra tu rodilla. Ocho puntos, aturdido dos, sin poder parar dos, +5 para ti. Suelta lo que llevaba."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": 5
+            }
+          },
+          "notation": "+8PV - 2O⊗ - (+5)"
+        },
+        "D": {
+          "text": {
+            "en": "Nerve strike to the arm causes him to drop everything he was carrying.",
+            "es": "Impacto en el nervio del brazo que hace que deje caer todo lo que estuviese cargando."
+          },
+          "textGore": {
+            "es": "Nervio del brazo aplastado. Diez puntos, aturdido dos, sin poder parar dos. Todo lo que sostenía cae al suelo."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": 5
+            }
+          },
+          "notation": "+10PV - 2O⊗ - (+5)"
+        },
+        "E": {
+          "text": {
+            "en": "Forceful blow to the shoulder followed by a punch to the face.",
+            "es": "Golpe en el hombro con fuerza y el consiguiente puñetazo en la cara."
+          },
+          "textGore": {
+            "es": "Hombro y mandíbula en combo. Diez puntos, aturdido cuatro, sin poder parar cuatro. La cabeza le rebota como un trapo."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 4,
+            "noParryRounds": 4
+          },
+          "notation": "+10PV - 4O⊗"
+        }
+      }
+    },
+    {
+      "min": 66,
+      "max": 66,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You seize your foe's weapon arm and wrench the weapon free. Your enemy spins away from your grip.",
+            "es": "Apresas el brazo del arma de tu enemigo arrancándole de un tirón su arma. Tu enemigo se aleja dando vueltas de tu agarre."
+          },
+          "textGore": {
+            "es": "Le arrancas el arma del brazo. Ocho puntos, aturdido seis, -15 permanente. Se aleja girando, desarmado y sin orientación."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 6,
+            "penalty": {
+              "value": -15
+            }
+          },
+          "notation": "+8PV - 6O - (-75)"
+        },
+        "B": {
+          "text": {
+            "en": "You hammer your foe's kidneys, knowing it hurts. He clutches his side and falls. Finish him — don't let his pain linger.",
+            "es": "Martilleas los riñones de tu enemigo, sabiendo que le duele. Se agarra el costado y cae. Acaba con él, que no dure demasiado su dolor."
+          },
+          "textGore": {
+            "es": "Riñones martilleados. Dieciocho puntos, aturdido tres, -60 seis asaltos. Se agarra el costado mientras se desploma. Termina con él antes de que tenga tiempo de sufrir mucho."
+          },
+          "effects": {
+            "hits": 18,
+            "stunnedRounds": 3,
+            "penalty": {
+              "value": -60,
+              "rounds": 6
+            }
+          },
+          "notation": "+18PV - 3O - 6(-60)"
+        },
+        "C": {
+          "text": {
+            "en": "Ugly blow to your foe's jaw. Knocks out 2 teeth and reduces appearance by 5 when he smiles.",
+            "es": "Golpe feo en la mandíbula de tu enemigo. Le hace saltar 2 dientes y que reduce la apariencia en 5 cuando sonríe."
+          },
+          "textGore": {
+            "es": "Mandíbula reventada, dos dientes al suelo. Nueve puntos, aturdido seis, sin poder parar seis, -45 permanente. Va a sonreír menos a partir de ahora."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 6,
+            "noParryRounds": 6,
+            "penalty": {
+              "value": -45
+            }
+          },
+          "notation": "+9PV - 6O⊗ - (-45)"
+        },
+        "D": {
+          "text": {
+            "en": "You gouge your fingers into his eyes, blinding him. There is a 10% chance it is permanent.",
+            "es": "Le metes los dedos en los ojos, dejándole ciego. Hay un 10% de probabilidades de que sea permanente."
+          },
+          "textGore": {
+            "es": "Dedos en los ojos. Quince puntos, -60 permanente. Ciego. Un diez por ciento de probabilidad de que sea para siempre. Los ojos no perdonan."
+          },
+          "effects": {
+            "hits": 15,
+            "penalty": {
+              "value": -60
+            }
+          },
+          "notation": "+15PV - (-60)"
+        },
+        "E": {
+          "text": {
+            "en": "The impact to the face is so severe it fractures your foe's cheekbone. Bone splinters mortally wound your enemy, who expires after 10 rounds of agony.",
+            "es": "El impacto en la cara es tan fuerte que fractura el pómulo de tu enemigo. Las astillas hieren mortalmente a tu enemigo que expira después de 10 asaltos de agonía."
+          },
+          "textGore": {
+            "es": "Pómulo destrozado, astillas hacia adentro. Muere en diez asaltos de agonía silenciosa. +10 para ti. Has destrozado una vida con los nudillos."
+          },
+          "effects": {
+            "hits": 10,
+            "attackerBonus": 10,
+            "outcome": "death"
+          },
+          "notation": "(+10)"
+        }
+      }
+    },
+    {
+      "min": 67,
+      "max": 70,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Blow to the abdomen. Your foe doubles over and vomits.",
+            "es": "Golpe en el abdomen. Tu enemigo se dobla y vomita."
+          },
+          "textGore": {
+            "es": "Puñetazo al abdomen. Cuatro puntos, aturdido dos, sin poder parar dos. Vomita lo que comió."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          },
+          "notation": "+4PV - 2O⊗"
+        },
+        "B": {
+          "text": {
+            "en": "Chest impact. You have achieved punching perfection.",
+            "es": "Impacto en el pecho. Has logrado la perfección dando puñetazos."
+          },
+          "textGore": {
+            "es": "Puño perfecto al pecho. Ocho puntos, aturdido, sin poder parar. Le has dejado el aire por el suelo."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          },
+          "notation": "+8PV - O⊗"
+        },
+        "C": {
+          "text": {
+            "en": "Hard impact to the forearm that fractures it.",
+            "es": "Impacto fuerte en el antebrazo que lo fractura."
+          },
+          "textGore": {
+            "es": "Antebrazo partido. Diez puntos, aturdido dos, sin poder parar dos. El hueso asoma en un ángulo que no debería."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          },
+          "notation": "+10PV - 2O⊗"
+        },
+        "D": {
+          "text": {
+            "en": "You crush your foe's hip. You gain initiative next round.",
+            "es": "Machacas la cadera de tu enemigo. Obtienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "es": "Cadera machacada. Doce puntos, aturdido dos, sin poder parar dos, -10 permanente. La iniciativa es tuya. Va a cojear lo que queda de pelea."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+12PV - 2O⊗ - (-10)"
+        },
+        "E": {
+          "text": {
+            "en": "You hurl your foe onto a solid object. He falls prone.",
+            "es": "Lanzas a tu enemigo sobre un objeto sólido. Cae derribado."
+          },
+          "textGore": {
+            "es": "Lo lanzas contra el primer obstáculo sólido. Doce puntos. Cae como un saco. La pared queda manchada."
+          },
+          "effects": {
+            "hits": 12
+          },
+          "notation": "+12PV"
+        }
+      }
+    },
+    {
+      "min": 71,
+      "max": 75,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Leg impact that damages the muscle and sends your foe stumbling backward.",
+            "es": "Impacto en la pierna que daña el músculo y hace que tu enemigo retroceda a trompicones."
+          },
+          "textGore": {
+            "es": "Músculo de la pierna desgarrado. Seis puntos, aturdido tres. Retrocede a trompicones con la pierna que no le obedece."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 3
+          },
+          "notation": "+6PV - 3O"
+        },
+        "B": {
+          "text": {
+            "en": "Blow to the calf that leaves a major contusion. Your foe looks at the wound, forgetting about you.",
+            "es": "Golpe en la pantorrilla que deja una contusión importante. Tu enemigo se mira la herida, olvidándose de ti."
+          },
+          "textGore": {
+            "es": "Pantorrilla magullada en feo. Diez puntos, aturdido dos, sin poder parar, -8 permanente. Se mira la pierna en vez de mirarte a ti. Mal momento."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 1,
+            "penalty": {
+              "value": -8
+            }
+          },
+          "notation": "+10PV - 2O - ⊗"
+        },
+        "C": {
+          "text": {
+            "en": "Light punch that unbalances your foe. A kick to his leg sends him falling forward beneath you.",
+            "es": "Puñetazo ligero que desequilibra a tu enemigo. Una patada en su pierna lo hace caer hacia delante bajo ti."
+          },
+          "textGore": {
+            "es": "Puñetazo, patada, caída. Diez puntos, aturdido dos, sin poder parar dos, +5 para ti. Cae bajo ti, indefenso un instante."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "attackerBonus": 5
+          },
+          "notation": "+10PV - 2O⊗ - (+5)"
+        },
+        "D": {
+          "text": {
+            "en": "Leg blow that drops him. You shove him to hinder his landing — he twists his ankle.",
+            "es": "Golpe en la pierna que le hace caer. Le empujas para dificultar su buen aterrizaje por lo que se tuerce el tobillo."
+          },
+          "textGore": {
+            "es": "Pierna golpeada, cae mal, tobillo torcido. Doce puntos, aturdido tres, -20 permanente. El tobillo nunca volverá a ser el mismo."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 3,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "+12PV - 3O - (-20)"
+        },
+        "E": {
+          "text": {
+            "en": "Sudden slap against the knee. Cartilage and tendon damage. Your foe has difficulty remaining standing.",
+            "es": "Palmada repentina contra la rodilla. Daño en los cartílagos y tendones. Tu enemigo tiene dificultades para permanecer en pie."
+          },
+          "textGore": {
+            "es": "Palmada brutal contra la rodilla. Quince puntos, aturdido cinco, -50 permanente. Los tendones se le sueltan como cuerdas viejas. No volverá a correr así."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 5,
+            "penalty": {
+              "value": -50
+            }
+          },
+          "notation": "+15PV - 5O - (-50)"
+        }
+      }
+    },
+    {
+      "min": 76,
+      "max": 80,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Impact to the shield arm. If your foe has anything resembling a shield, it shatters.",
+            "es": "Impacto en el brazo del escudo. Tu enemigo tiene algo que se parezca a un escudo se le romperá."
+          },
+          "textGore": {
+            "es": "Brazo del escudo machacado. Ocho puntos, aturdido dos, sin poder parar dos. Si llevaba escudo, ya no lo lleva."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          },
+          "notation": "+6PV - 2O⊗"
+        },
+        "B": {
+          "text": {
+            "en": "You shake your foe's arm like a noodle. His wrist dislocates from the impact.",
+            "es": "Sacudes el brazo de tu enemigo como si fuese un tallarín. Su muñeca se desencaja con el impacto."
+          },
+          "textGore": {
+            "es": "Muñeca dislocada. Diez puntos, aturdido dos, sin poder parar dos, +5 para ti. El brazo le cuelga como un trapo."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": 5
+            }
+          },
+          "notation": "+10PV - 2O⊗ - (+5)"
+        },
+        "C": {
+          "text": {
+            "en": "You grab your foe's weapon arm and smash his fist against a hard surface, fracturing his hand. He is disarmed.",
+            "es": "Agarras el brazo del arma de tu enemigo y arges su puño contra una superficie dura, fracturándole la mano. Queda desarmado."
+          },
+          "textGore": {
+            "es": "Mano fracturada contra una superficie dura. Diez puntos, aturdido tres, -30 permanente. Desarmado. Los dedos le apuntan en direcciones nuevas."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 3,
+            "penalty": {
+              "value": -30
+            }
+          },
+          "notation": "+10PV - 3O - (-30)"
+        },
+        "D": {
+          "text": {
+            "en": "Powerful blow to the weapon arm that disables your foe's wrist. The pain renders his hand useless.",
+            "es": "Potente golpe en brazo del arma que inutiliza la muñeca de tu enemigo. El dolor deja inútil su mano."
+          },
+          "textGore": {
+            "es": "Muñeca destrozada. Quince puntos, aturdido tres, -30 permanente. La mano cuelga sin función. Solo carne y dolor."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 3,
+            "penalty": {
+              "value": -30
+            }
+          },
+          "notation": "+15PV - 3O - (-30)"
+        },
+        "E": {
+          "text": {
+            "en": "Fierce impact to the weapon arm that breaks the bone, rendering the arm useless. You use his arm as leverage to flip your foe onto his stomach.",
+            "es": "Fiero impacto en el brazo del arma que rompe el hueso, dejando inútil el brazo. Usas su brazo como palanca para voltear a tu enemigo sobre su estómago."
+          },
+          "textGore": {
+            "es": "Hueso del brazo partido. Lo usas como palanca y lo volteas boca abajo. Dieciocho puntos, aturdido dos, sangra. El brazo apunta hacia atrás. No debería."
+          },
+          "effects": {
+            "hits": 18,
+            "stunnedRounds": 2,
+            "bleedPerRound": 1
+          },
+          "notation": "+18PV - 5O - (-50)"
+        }
+      }
+    },
+    {
+      "min": 81,
+      "max": 85,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Precise strike to your foe's arm that disarms him. His hand is fractured and he is wracked with pain.",
+            "es": "Ataque preciso en el brazo de tu enemigo que lo desarma. La mano queda fracturada y tu enemigo envuelto en dolor."
+          },
+          "textGore": {
+            "es": "Mano fracturada, lo desarmas. Ocho puntos, aturdido dos, sin poder parar dos, -25 permanente. El dolor le mete los ojos en blanco."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -25
+            }
+          },
+          "notation": "+8PV - 2O⊗ - (-25)"
+        },
+        "B": {
+          "text": {
+            "en": "Blow to your foe's hand that sends a jolt through him. He drops everything he was holding.",
+            "es": "Golpe en la mano de tu enemigo que le produce una descarga. Deja caer todo lo que tuviese en las manos."
+          },
+          "textGore": {
+            "es": "Mano electrificada de dolor. Diez puntos, aturdido tres, -15 permanente. Suelta cuanto llevaba en las manos."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 3,
+            "penalty": {
+              "value": -15
+            }
+          },
+          "notation": "+10PV - 3O - (-15)"
+        },
+        "C": {
+          "text": {
+            "en": "Powerful arm impact that fractures his shoulder. You strike the shoulder once more to make sure.",
+            "es": "Impacto poderoso en el brazo que le fractura el hombro. Vuelves a golpearle el hombro una vez más para asegurarte."
+          },
+          "textGore": {
+            "es": "Hombro fracturado. Diez puntos, aturdido tres, sin poder parar tres, -30 permanente. Le golpeas otra vez por si acaso. Crujido confirmando."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": -30
+            }
+          },
+          "notation": "+10PV - 3O⊗ - (-30)"
+        },
+        "D": {
+          "text": {
+            "en": "You seize the enemy's weapon and throw him down. A kick to the ribs finishes the job.",
+            "es": "Agarras el arma del enemigo y lo derribas. La patada a las costillas termina el trabajo."
+          },
+          "textGore": {
+            "es": "Le arrancas el arma y lo tumbas. Patada en las costillas para cerrar. Quince puntos, aturdido tres, sin poder parar tres. La costilla cede al pisotón."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 3,
+            "noParryRounds": 3
+          },
+          "notation": "+15PV - 3O⊗"
+        },
+        "E": {
+          "text": {
+            "en": "Shoulder blow that breaks your foe's collarbone. Several organs are damaged.",
+            "es": "Golpe en el hombro que rompe la clavícula de tu enemigo. Varios órganos resultan dañados."
+          },
+          "textGore": {
+            "es": "Clavícula rota, órganos dañados. Dieciocho puntos, aturdido seis, sin poder parar seis, sangra, -30 permanente. La hemorragia interna ya está en marcha."
+          },
+          "effects": {
+            "hits": 18,
+            "stunnedRounds": 6,
+            "noParryRounds": 6,
+            "bleedPerRound": 1,
+            "penalty": {
+              "value": -30
+            }
+          },
+          "notation": "+18PV - 4d - 6O⊗ - (-30)"
+        }
+      }
+    },
+    {
+      "min": 86,
+      "max": 90,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Two brutal punches to your foe's face. This barrage leaves him confused and flailing in the wrong direction.",
+            "es": "Dos puñetazos brutales en la cara de tu enemigo. Este bombardeo lo deja confundido y braceando en la dirección equivocada."
+          },
+          "textGore": {
+            "es": "Dos puñetazos en plena cara. Ocho puntos, aturdido tres, sin poder parar tres, +20 cuatro asaltos. Tira manotazos hacia donde ya no estás."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": 20
+            }
+          },
+          "notation": "+8PV - 3O⊗ - (+20)"
+        },
+        "B": {
+          "text": {
+            "en": "You grab your foe's weapon arm and beat on it relentlessly. He is disarmed due to torn tendons and muscles.",
+            "es": "Agarras el brazo del arma de tu enemigo y lo golpeas sin preocuparte por el resto. Queda desarmado debido al desgarro de tendones y músculos."
+          },
+          "textGore": {
+            "es": "Tendones del brazo del arma desgarrados. Diez puntos, aturdido cuatro, -25 permanente. Desarmado, sin agarre y sin futuro inmediato."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 4,
+            "penalty": {
+              "value": -25
+            }
+          },
+          "notation": "+10PV - 4O - (-25)"
+        },
+        "C": {
+          "text": {
+            "en": "Precise chest blow that drives the air from your foe. He collapses onto you, but you shove him off, sending him two meters back.",
+            "es": "Golpe preciso al pecho que deja al enemigo sin aire. Cae sobre ti, pero lo apartas de tu pecho, enviándolo dos metros hacia atrás."
+          },
+          "textGore": {
+            "es": "Sin aire. Doce puntos, aturdido tres, sin poder parar tres, -30 permanente. Lo apartas dos metros con un empujón seco."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": -30
+            }
+          },
+          "notation": "+12PV - 3O⊗ - (-30)"
+        },
+        "D": {
+          "text": {
+            "en": "Impact to the throat. His head snaps back, but you don't quite break his neck. He cannot speak for 2-20 hours. He screams in silent agony.",
+            "es": "Impacto en la garganta. Su cabeza se echa hacia atrás, pero no llegas a romper su cuello. No podrá hablar durante 2-20 horas. Chilla de dolor en silencio."
+          },
+          "textGore": {
+            "es": "Garganta golpeada. Dieciocho puntos, aturdido seis. Cuello entero, pero sin voz dos días. Chilla en silencio."
+          },
+          "effects": {
+            "hits": 18,
+            "stunnedRounds": 6
+          },
+          "notation": "+18PV - 6O"
+        },
+        "E": {
+          "text": {
+            "en": "Cruel blow that ruptures the stomach. He falls. The internal hemorrhage is fatal. Your foe will die in 20 rounds, though he is still active.",
+            "es": "Golpe cruel que revienta el estómago. Cae. La hemorragia interna es mortal. Tu enemigo morirá en 20 asaltos, aunque aún está activo."
+          },
+          "textGore": {
+            "es": "Estómago reventado. Veinte puntos, aturdido, sangra diez por asalto, -50 permanente. Muere en veinte asaltos, pero aún se mueve. La hemorragia interna ya es definitiva."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 1,
+            "bleedPerRound": 10,
+            "penalty": {
+              "value": -50
+            },
+            "outcome": "death"
+          },
+          "notation": "+20PV - O - 10d - (-50)"
+        }
+      }
+    },
+    {
+      "min": 91,
+      "max": 95,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Blow to the face that breaks your foe's nose. Reduces appearance by 5 due to black eyes.",
+            "es": "Golpe en la cara que rompe la nariz de tu enemigo. Reduce la apariencia en 5 debido a los ojos a la funerala."
+          },
+          "textGore": {
+            "es": "Nariz rota. Diez puntos, aturdido tres, sin poder parar tres, -25 permanente. Los ojos ya se le ponen morados a la vista."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": -25
+            }
+          },
+          "notation": "+10PV - 3O⊗ - (-25)"
+        },
+        "B": {
+          "text": {
+            "en": "You plant a forceful blow on his head. Your foe is definitely impressed. He leans into you to avoid falling.",
+            "es": "Plantas un golpe con fuerza en la cabeza. Tu enemigo está definitivamente impresionado. Se acerca a ti para no caer al suelo."
+          },
+          "textGore": {
+            "es": "Golpe en la cabeza, agarrón para no caer. Diez puntos, aturdido ocho, sin poder parar ocho, -40 permanente. Te abraza por instinto. Es lo último que le funciona."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 8,
+            "noParryRounds": 8,
+            "penalty": {
+              "value": -40
+            }
+          },
+          "notation": "+18PV - 8O⊗ - (-40)"
+        },
+        "C": {
+          "text": {
+            "en": "Precise blow to the head that sends your foe to the ground. You can almost see stars circling his head.",
+            "es": "Golpe preciso en la cabeza que envía a tu enemigo al suelo. Casi logras ver las estrellas girando alrededor de su cabeza."
+          },
+          "textGore": {
+            "es": "Cabeza al suelo. Diez puntos, aturdido nueve, sin poder parar nueve, -35 permanente. Incapacitado. Las estrellas le bailan dentro del cráneo."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 9,
+            "noParryRounds": 9,
+            "penalty": {
+              "value": -35
+            },
+            "outcome": "incapacitation"
+          },
+          "notation": "+10PV - 9O⊗ - (-35)"
+        },
+        "D": {
+          "text": {
+            "en": "Blow to the face that fractures the jaw. Wow! The jaw hangs open — your foe will look permanently surprised by something.",
+            "es": "IGolpe en la cara que fractura la mandíbula ¡Guau! La mandíbula queda abierta por lo que tu enemigo parecerá como si estuviese permanentemente sorprendido por algo"
+          },
+          "textGore": {
+            "es": "Mandíbula fracturada, queda abierta. Veinte puntos, aturdido nueve, +30 permanente, +10 para ti. Para siempre tendrá cara de asombro."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 9,
+            "penalty": {
+              "value": 30
+            },
+            "attackerBonus": 10
+          },
+          "notation": "+20PV - 9O - (-30) - (+10)"
+        },
+        "E": {
+          "text": {
+            "en": "Impact to the side. You bruise ribs, a kidney, and a lung. Your foe struggles to remain standing. That hurts!",
+            "es": "Impacto en el costado. Magullas las costillas, un riñón y un pulmón. Tu enemigo intenta permanecer en pie. ¡Eso duele!"
+          },
+          "textGore": {
+            "es": "Costado destrozado, costillas, riñón, pulmón. Veinticinco puntos, aturdido seis, sin poder parar seis, -75 permanente. Intenta seguir de pie. No durará."
+          },
+          "effects": {
+            "hits": 25,
+            "stunnedRounds": 6,
+            "noParryRounds": 6,
+            "penalty": {
+              "value": -75
+            }
+          },
+          "notation": "+25PV - 6O⊗ - (-75)"
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 99,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Impact to the solar plexus that makes your foe vomit and collapse to his knees. He is unable to do anything except retch. Have you no compassion?",
+            "es": "Impacto en el plexo solar que hace vomitar a tu enemigo, que cae sobre sus rodillas. Es incapaz de hacer nada excepto tener arcadas. ¿No sientes compasión?"
+          },
+          "textGore": {
+            "es": "Plexo solar reventado. Diez puntos. Cae de rodillas vomitando y con arcadas. Incapacitado. Patético y absoluto."
+          },
+          "effects": {
+            "hits": 10,
+            "outcome": "incapacitation"
+          },
+          "notation": "+10PV"
+        },
+        "B": {
+          "text": {
+            "en": "Powerful impact to the groin. You kick him again. Your attack leaves your foe utterly helpless. That was truly a low blow.",
+            "es": "Impacto poderoso en la ingle. Le vuelves a patear. Tu ataque lo deja a tu enemigo indefenso. Realmente ha sido un golpe bajo."
+          },
+          "textGore": {
+            "es": "Ingle destrozada, segunda patada para asegurar. Dieciocho puntos, aturdido doce, sin poder parar doce. Incapacitado. Bajo todos los conceptos posibles."
+          },
+          "effects": {
+            "hits": 18,
+            "stunnedRounds": 12,
+            "noParryRounds": 12,
+            "outcome": "incapacitation"
+          },
+          "notation": "+18PV - 12O⊗"
+        },
+        "C": {
+          "text": {
+            "en": "You strike his head. If helmeted, you rip off his helm and beat him with it. Falls unconscious for 4 hours. If unhelmeted, you knock him out for 5 rounds.",
+            "es": "Le golpeas en la cabeza. Si tiene yelmo se lo sacas y le golpeas con él. Cae inconsciente durante 4 horas. Si no tenía yelmo, lo dejas inconsciente durante 5 asaltos."
+          },
+          "textGore": {
+            "es": "Le golpeas con su propio yelmo si lo lleva, o con el puño si no. Veinte puntos. Inconsciente cuatro horas con yelmo, cinco asaltos sin él. Incapacitado."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "incapacitation"
+          },
+          "notation": "+20PV"
+        },
+        "D": {
+          "text": {
+            "en": "Powerful abdominal impact that causes damage and internal hemorrhage. Your foe will make a habit of spitting blood.",
+            "es": "Impacto poderoso en el abdomen que provoca daño y hemorragia interna. Tu enemigo hará un hábito de escupir sangre."
+          },
+          "textGore": {
+            "es": "Abdomen reventado, hemorragia interna. Veinticinco puntos, sangra. Va a escupir sangre el resto de su corta vida. Muere."
+          },
+          "effects": {
+            "hits": 25,
+            "bleedPerRound": 1,
+            "outcome": "death"
+          },
+          "notation": "+25PV - 4d"
+        },
+        "E": {
+          "text": {
+            "en": "You seize him by the neck. You shake him violently while trying to strangle him. He passes out. You may finish him at your leisure.",
+            "es": "Le agarrasl del cuello. Le sacudes violentamente, mientras intentas estrangularlo. Se desvanece. Ya puedes acabaar con él si lo deseas"
+          },
+          "textGore": {
+            "es": "Lo agarras del cuello y lo estrangulas mientras lo sacudes. Treinta puntos, sangra. Se desvanece. Termínalo si te apetece. O no."
+          },
+          "effects": {
+            "hits": 30,
+            "bleedPerRound": 1,
+            "outcome": "incapacitation"
+          },
+          "notation": "+30PV - 4d - (+20)"
+        }
+      }
+    },
+    {
+      "min": 100,
+      "max": 100,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You drive your elbow into your foe's face and then strike with full force. Paralyzed from the neck down for 2 days. Falls to the ground immediately.",
+            "es": "Encaras tu codo sobre la cara de tu enemigo y entonces golpeas con fuerza. Paralizado de cuello hacia abajo durante 2 días. Cae al suelo inmediatamente."
+          },
+          "textGore": {
+            "es": "Codo en plena cara. Trece puntos. Paralítico del cuello para abajo dos días. Cae al instante. Incapacitado. Despertará llorando."
+          },
+          "effects": {
+            "hits": 13,
+            "outcome": "incapacitation"
+          },
+          "notation": "+13PV"
+        },
+        "B": {
+          "text": {
+            "en": "Blow to the head. If unhelmeted, he enters a coma for 10-100 days. If helmeted, you leave a nasty bruise on his skull — he falls unconscious.",
+            "es": "Golpe en la cabeza. Si no tiene yelmo entra en coma durante 10-100 días. Si tiene yelmo dejas una magulladura en su cabeza, cae y queda inconsciente."
+          },
+          "textGore": {
+            "es": "Cabeza machacada. Sin yelmo: coma de diez a cien días. Con yelmo: cae inconsciente. Veinte puntos. Incapacitado bajo cualquier interpretación."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "incapacitation"
+          },
+          "notation": "+20PV"
+        },
+        "C": {
+          "text": {
+            "en": "Powerful strike impacts your foe's head. If helmeted, falls unconscious for 1-10 days. If unhelmeted, you collapse the skull — brain death.",
+            "es": "Ataque poderoso que impacta en la cabeza de tu enemigo. Si tiene yelmo, cae inconsciente durante 1-10 días. Si no tiene yelmo, colapsas el cráneo y queda muerto cerebral."
+          },
+          "textGore": {
+            "es": "Cabeza aplastada. Con yelmo: inconsciente diez días. Sin yelmo: cráneo hundido y muerte cerebral. Veinticinco puntos, sangra. Muere."
+          },
+          "effects": {
+            "hits": 25,
+            "bleedPerRound": 1,
+            "outcome": "death"
+          },
+          "notation": "+25PV - 4d"
+        },
+        "D": {
+          "text": {
+            "en": "You grab your foe's arm and batter his head with it. One blow impacts with devastating force, caving in his temple. Dies instantly.",
+            "es": "Te agarras al brazo de tu enemigo y lo aporresas su cabeza. Uno de los golpes impacta con potencia, hundiéndole la sien. Muere en el acto."
+          },
+          "textGore": {
+            "es": "Le golpeas la cabeza contra el suelo con su propio brazo, una y otra vez. La sien le cede. Muere al instante. El brazo lo sueltas cuando deja de moverse."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Your blow is terrifying. Your foe's head snaps to one side with a sickening crunch. He cannot breathe. He gazes upon the world one last time and dies. You are horrified by his death.",
+            "es": "Tu golpe es terrorífico. La cabeza de tu enemigo cae con un crujido hacia un lado. No puede respirar. Mira por última vez el mundo y muere. Quedas horrorizado ante su muerte."
+          },
+          "textGore": {
+            "es": "Golpe terrible. El cuello cruje y la cabeza queda colgando hacia un lado. No respira. Te mira una última vez y muere. Tú quedas mirando lo que acabas de hacer."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        }
+      }
+    }
+  ]
+}

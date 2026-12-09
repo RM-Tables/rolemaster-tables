@@ -1,0 +1,1610 @@
+{
+  "$schema": "../../../schema/result-table.schema.json",
+  "id": "15.8.5",
+  "slug": "impact-critical",
+  "kind": "critical-table",
+  "category": "spell",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "15.8.5"
+  },
+  "name": {
+    "es": "Aciertos Críticos de Impacto",
+    "en": "Impact Criticals"
+  },
+  "columns": [
+    {
+      "id": "A",
+      "label": {
+        "en": "A",
+        "es": "A"
+      }
+    },
+    {
+      "id": "B",
+      "label": {
+        "en": "B",
+        "es": "B"
+      }
+    },
+    {
+      "id": "C",
+      "label": {
+        "en": "C",
+        "es": "C"
+      }
+    },
+    {
+      "id": "D",
+      "label": {
+        "en": "D",
+        "es": "D"
+      }
+    },
+    {
+      "id": "E",
+      "label": {
+        "en": "E",
+        "es": "E"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 1,
+      "max": 5,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The blow barely grazes the foe.",
+            "es": "El golpe apenas roza al adversario."
+          },
+          "textGore": {
+            "en": "The blow barely grazes the foe. A pillow hits harder. Was that an impact spell or an arcane caress? Because the difference is imperceptible. The foe hasn't even blinked. Pathetic apprentice.",
+            "es": "El golpe apenas roza al adversario. Una almohada golpea con más fuerza. ¿Eso es un conjuro de impacto o una caricia arcana? Porque la diferencia es imperceptible. El adversario ni siquiera ha parpadeado. Patético aprendiz."
+          },
+          "notation": "hp=0"
+        },
+        "B": {
+          "text": {
+            "en": "A dull impact that leaves no mark.",
+            "es": "Un impacto sordo que no deja marca."
+          },
+          "textGore": {
+            "en": "A dull impact that leaves no mark. Nothing. Absolutely nothing. You've channeled mystical energy to produce the equivalent of a friendly nudge. Your instructors would have demanded a refund had they seen this.",
+            "es": "Un impacto sordo que no deja marca. Nada. Absolutamente nada. Has canalizado energía mística para producir el equivalente a un empujoncito amistoso. Tus profesores habrían pedido un reembolso si te hubiesen visto."
+          },
+          "notation": "hp=0"
+        },
+        "C": {
+          "text": {
+            "en": "Sharp blow that makes him clench his teeth.",
+            "es": "Golpe seco que le hace apretar los dientes."
+          },
+          "textGore": {
+            "en": "Sharp blow that makes him clench his teeth. His teeth. That's all. You've mobilized arcane forces to achieve the same effect as biting into stale bread. The foe rubs his jaw with more annoyance than pain.",
+            "es": "Golpe seco que le hace apretar los dientes. Los dientes. Eso es todo. Has movilizado fuerzas arcanas para conseguir lo mismo que morder un trozo de pan duro. El adversario se frota la mandíbula con más fastidio que dolor."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "hp=1"
+        },
+        "D": {
+          "text": {
+            "en": "Clean impact that resonates through the armor.",
+            "es": "Impacto limpio que resuena en la armadura."
+          },
+          "textGore": {
+            "en": "Clean impact that resonates through the armor. Resonates. Like a decorative bell. The foe examines the point of impact looking for damage and finds nothing. Neither do you, you utter wretch.",
+            "es": "Impacto limpio que resuena en la armadura. Resuena. Como una campana decorativa. El adversario mira el punto de impacto buscando algún daño y no encuentra nada. Tú tampoco, pedazo de inepto."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "hp=2"
+        },
+        "E": {
+          "text": {
+            "en": "The blow shakes him from head to toe.",
+            "es": "El golpe le sacude de arriba a abajo."
+          },
+          "textGore": {
+            "en": "The blow shakes him from head to toe. 'Shakes' is generous. His jowls trembled, if anything. An autumn breeze would have been more impactful. Did your master teach you blindfolded with hands tied?",
+            "es": "El golpe le sacude de arriba a abajo. Sacudir es generoso. Le ha temblado la papada, si acaso. Una ráfaga de viento otoñal habría sido más impactante. ¿Tu maestro te enseñó con los ojos vendados y las manos atadas?"
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "hp=3"
+        }
+      }
+    },
+    {
+      "min": 6,
+      "max": 10,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Minor impact.",
+            "es": "Impacto menor."
+          },
+          "textGore": {
+            "en": "Minor impact. So minor the foe wonders if he was bitten by a particularly ambitious mosquito. A slight red mark on the skin that will vanish before you finish feeling embarrassed. If you're even capable of that.",
+            "es": "Impacto menor. Tan menor que el adversario se pregunta si le ha picado un mosquito particularmente ambicioso. Una ligera marca roja en la piel que desaparecerá antes de que termines de sentir vergüenza. Si es que eres capaz."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "hp=1"
+        },
+        "B": {
+          "text": {
+            "en": "The blow forces him back half a step.",
+            "es": "El golpe le hace retroceder medio paso."
+          },
+          "textGore": {
+            "en": "The blow forces him back half a step. Half. A step. You've invested arcane energy to displace someone the distance of a single foot. A drunkard stumbling would have more effect. At least the foe has acknowledged you exist.",
+            "es": "El golpe le hace retroceder medio paso. Medio. Paso. Has invertido energía arcana para desplazar a alguien la distancia de un pie. Un borracho tropezando tendría más efecto. Al menos el adversario ha reconocido que existes."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "hp=2"
+        },
+        "C": {
+          "text": {
+            "en": "Unpleasant cracking sound.",
+            "es": "Crujido desagradable."
+          },
+          "textGore": {
+            "en": "Unpleasant cracking sound. Not of bones, no. Of fabric wrinkling. The impact has produced a coin-sized bruise that will swell tomorrow. If he survives, which is likely given your level of incompetence.",
+            "es": "Crujido desagradable. No de huesos, no. De la ropa al arrugarse. El impacto le ha producido un moratón del tamaño de una moneda que se inflamará mañana. Si sobrevive, lo cual es probable dado tu nivel de incompetencia."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "hp=3"
+        },
+        "D": {
+          "text": {
+            "en": "The impact reverberates through his bones.",
+            "es": "El impacto le recorre los huesos."
+          },
+          "textGore": {
+            "en": "The impact reverberates through his bones. Whispers to them, really. An annoying vibration that makes him grind his teeth and feel a tingle in his joints. Minor burns from magical friction. A three-year-old with a stick would cause more trembling.",
+            "es": "El impacto le recorre los huesos. Les susurra, más bien. Una vibración molesta que le hace rechinar los dientes y sentir un cosquilleo en las articulaciones. Quemaduras leves por la fricción mágica. Una cría de tres años con un palo haría temblar más."
+          },
+          "effects": {
+            "hits": 4
+          },
+          "notation": "hp=4"
+        },
+        "E": {
+          "text": {
+            "en": "Well-placed blow.",
+            "es": "Golpe certero."
+          },
+          "textGore": {
+            "en": "Well-placed blow. Well-placed but useless. Like driving a pin into an oak. The impact is precise but lacks the force to do anything relevant. A dark bruise forms at the point of impact. Slow sarcastic applause.",
+            "es": "Golpe certero. Certero pero inútil. Como clavar un alfiler en un roble. El impacto es preciso pero carece de la fuerza para hacer algo relevante. Un cardenal oscuro se forma en el punto de impacto. Lento aplauso sarcástico."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=3 stunned=1"
+        }
+      }
+    },
+    {
+      "min": 11,
+      "max": 15,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Stumbles from the impact.",
+            "es": "Trastabilla por el impacto."
+          },
+          "textGore": {
+            "en": "Stumbles from the impact. His ankles buckle slightly and he takes a ridiculous stumble. The skin beneath the impact point reddens and swells. Was that supposed to be an impact spell? How adorable. My grandmother hits harder kneading bread.",
+            "es": "Trastabilla por el impacto. Los tobillos se le doblan levemente y da un traspiés ridículo. La piel bajo el punto de impacto se enrojece y empieza a hincharse. ¿Eso pretendía ser un hechizo de impacto? Qué adorable. Mi abuela golpea más fuerte al amasar pan."
+          },
+          "effects": {
+            "hits": 2,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=2 init_loss=1"
+        },
+        "B": {
+          "text": {
+            "en": "Spins around from the blow.",
+            "es": "Gira sobre sí mismo por el golpe."
+          },
+          "textGore": {
+            "en": "Spins from the blow. The muscles in his side contract from the impact and a thread of drool slides from the corner of his mouth. The skin has bruised instantly. At least you've made him dizzy, which is more than I expected from you.",
+            "es": "Gira sobre sí mismo por el golpe. Los músculos del costado se contraen por el impacto y un hilillo de baba le sale por la comisura. La piel se ha amoratado instantáneamente. Al menos has conseguido que se maree, que es más de lo que esperaba de ti."
+          },
+          "effects": {
+            "hits": 4,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=4 init_loss=1"
+        },
+        "C": {
+          "text": {
+            "en": "Loses his balance.",
+            "es": "Pierde el equilibrio."
+          },
+          "textGore": {
+            "en": "Loses his balance. His feet go in opposite directions and he drops to his knees with a dry crack. Kneepads crack against the ground. A trickle of blood runs down his shin. He's done more damage to himself falling than your spell ever did.",
+            "es": "Pierde el equilibrio. Los pies se le van en direcciones opuestas y cae de rodillas con un golpe seco. Las rodilleras se agrietan contra el suelo. Un hilillo de sangre le baja por la espinilla. Más daño se ha hecho él al caer que tú con tu hechizo."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=3 must_stop=1"
+        },
+        "D": {
+          "text": {
+            "en": "The impact destabilizes him.",
+            "es": "El impacto le desestabiliza."
+          },
+          "textGore": {
+            "en": "The impact destabilizes him. An invisible force pushes his chest and he stumbles backward. His lower lip splits as he bites it involuntarily. Blood stains his chin. A secondary effect more impressive than the primary one.",
+            "es": "El impacto le desestabiliza. Una fuerza invisible le empuja el pecho y tropieza hacia atrás. El labio inferior se le parte al mordérselo involuntariamente. La sangre le mancha la barbilla. Un efecto secundario más impresionante que el primario."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=4 must_stop=1"
+        },
+        "E": {
+          "text": {
+            "en": "Forceful blow.",
+            "es": "Golpe contundente."
+          },
+          "textGore": {
+            "en": "Forceful blow. The impacted muscles seize and the foe doubles over coughing. A thread of blood trickles from his nose. The ribs vibrate like strings on an out-of-tune lute. At least it sounds like something.",
+            "es": "Golpe contundente. Los músculos del impacto se agarrotan y el adversario se dobla sobre sí mismo tosiendo. Un hilo de sangre le sale por la nariz. Las costillas vibran como las cuerdas de un laúd desafinado. Al menos suena a algo."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=4 stunned=1"
+        }
+      }
+    },
+    {
+      "min": 16,
+      "max": 20,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Spins around.",
+            "es": "Gira sobre sí mismo."
+          },
+          "textGore": {
+            "en": "Spins like a pathetic top. The neck muscles tense and something cracks faintly. The shoulder skin bruises immediately, shifting from pink to purple in seconds. Blood beneath the surface that can't decide whether to emerge. Like your talent.",
+            "es": "Gira sobre sí mismo como una peonza patética. Los músculos del cuello se tensan y algo cruje levemente. La piel del hombro se amorata de inmediato, pasando de rosa a púrpura en segundos. Sangre bajo la superficie que no se decide a salir. Como tu talento."
+          },
+          "effects": {
+            "hits": 3,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=3 init_loss=1"
+        },
+        "B": {
+          "text": {
+            "en": "The blow makes him lose his balance.",
+            "es": "El golpe le hace perder el equilibrio."
+          },
+          "textGore": {
+            "en": "The blow makes him lose balance and he falls sideways. The elbow strikes the ground and the skin splits cleanly over the bone. Blood and dirt mix in the wound. The foe curses more from the fall than from your spell. Understandable.",
+            "es": "El golpe le hace perder el equilibrio y cae de costado. El codo impacta contra el suelo y la piel se abre limpiamente sobre el hueso. Sangre y tierra se mezclan en la herida. El adversario maldice más por la caída que por tu conjuro. Comprensible."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=2 must_stop=1"
+        },
+        "C": {
+          "text": {
+            "en": "Loses his balance spectacularly.",
+            "es": "Pierde el equilibrio de forma aparatosa."
+          },
+          "textGore": {
+            "en": "Loses balance spectacularly. His arms windmill as he tries to stay upright. Falls on his back and the ground impact drives the air from his lungs. He lies there gaping like a fish. At least gravity assisted you.",
+            "es": "Pierde el equilibrio de forma aparatosa. Los brazos giran como aspas de molino mientras intenta mantenerse en pie. Cae de espaldas y el impacto contra el suelo le arranca el aire de los pulmones. Se queda boqueando como un pez. Al menos te han ayudado la gravedad."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=4 must_stop=1"
+        },
+        "D": {
+          "text": {
+            "en": "The impact stops him dead.",
+            "es": "El impacto le frena en seco."
+          },
+          "textGore": {
+            "en": "The impact stops him dead. Every bone vibrates simultaneously and his teeth chatter. A spit of blood flies from his mouth as he bites his tongue involuntarily. The tip of his tongue dangles by a thread of flesh.",
+            "es": "El impacto le frena en seco. Todos los huesos vibran simultáneamente y los dientes le castañetean. Un escupitajo de sangre sale disparado de la boca mientras se muerde la lengua involuntariamente. La punta de la lengua cuelga por un hilo de carne."
+          },
+          "effects": {
+            "hits": 6,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=6 must_stop=1"
+        },
+        "E": {
+          "text": {
+            "en": "Thunderous forceful blow.",
+            "es": "Golpe contundente que resuena."
+          },
+          "textGore": {
+            "en": "Thunderous forceful blow that resounds like a war drum. His chest dips an inch and rebounds with a crack. The lower ribs protest and a plate-sized bruise spreads across his torso like ink in water.",
+            "es": "Golpe contundente que resuena como un tambor de guerra. El pecho se le hunde un centímetro y vuelve a su sitio con un crujido. Las costillas inferiores protestan y un moratón del tamaño de un plato se extiende por el torso como tinta en agua."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=9 stunned=1"
+        }
+      }
+    },
+    {
+      "min": 21,
+      "max": 35,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Loses his balance.",
+            "es": "Pierde el equilibrio."
+          },
+          "textGore": {
+            "en": "Loses his balance. The impact twists his ankle and he falls face-first. His chin cracks against the ground and the front teeth chip. Blood, dirt, and dental enamel fragments form a disgusting paste in his mouth. Progress, I suppose.",
+            "es": "Pierde el equilibrio. El impacto le tuerce el tobillo y cae de bruces. La barbilla se parte contra el suelo y los dientes delanteros se astillan. Sangre, tierra y fragmentos de esmalte dental forman una pasta asquerosa en su boca. Un avance, supongo."
+          },
+          "effects": {
+            "hits": 5,
+            "initiativeLossRounds": 2
+          },
+          "notation": "hp=5 init_loss=2"
+        },
+        "B": {
+          "text": {
+            "en": "The blow destabilizes him.",
+            "es": "El golpe le desestabiliza."
+          },
+          "textGore": {
+            "en": "The blow destabilizes him violently. He stumbles back three paces tripping over his own feet. His nose bleeds copiously from the impact vibration. Facial capillaries have burst, forming a map of red dots beneath the skin.",
+            "es": "El golpe le desestabiliza con violencia. Retrocede tres pasos tropezando con sus propios pies. La nariz le sangra copiosamente por la vibración del impacto. Los vasos capilares del rostro han reventado formando un mapa de puntos rojos bajo la piel."
+          },
+          "effects": {
+            "hits": 5,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=5 must_stop=1"
+        },
+        "C": {
+          "text": {
+            "en": "Powerful impact staggers him.",
+            "es": "Impacto fuerte que le tambalea."
+          },
+          "textGore": {
+            "en": "Powerful impact staggers him. His knees buckle and the thigh muscles partially tear from the strain. A wet sound accompanies each step as he tries to stay upright. The flesh dips where the blow landed.",
+            "es": "Impacto fuerte que le tambalea. Las rodillas se le doblan y los músculos de los muslos se desgarran parcialmente por la tensión. Un sonido húmedo acompaña cada paso mientras intenta mantenerse erguido. La carne se hunde donde el golpe ha impactado."
+          },
+          "effects": {
+            "hits": 8,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=8 must_stop=1"
+        },
+        "D": {
+          "text": {
+            "en": "The blow shakes him violently.",
+            "es": "El golpe le sacude con violencia."
+          },
+          "textGore": {
+            "en": "The blow shakes him violently. His head snaps back and forth like a ragdoll's. The cervical vertebrae crack and a jet of blood pours from his nose. His eyes become instantly bloodshot. A step in the right direction, dear.",
+            "es": "El golpe le sacude con violencia. La cabeza se le va hacia atrás y hacia delante como un muñeco de trapo. Las vértebras cervicales crujen y un chorro de sangre sale por la nariz. Los ojos se le inyectan en sangre al instante. Un paso en la dirección correcta, querido."
+          },
+          "effects": {
+            "hits": 10,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=10 must_stop=1"
+        },
+        "E": {
+          "text": {
+            "en": "The blow drives him back.",
+            "es": "El golpe le hace retroceder."
+          },
+          "textGore": {
+            "en": "The blow drives him back. His feet carve furrows in the earth as the force pushes him. The chest skin, beneath the clothes, has sunken and bruised into a visible concavity. The floating ribs have bent inward. At least this time it hurts.",
+            "es": "El golpe le hace retroceder. Los pies arrastran surcos en la tierra mientras la fuerza le empuja. La piel del pecho, bajo la ropa, se ha hundido y amoratado formando una concavidad visible. Las costillas flotantes se han doblado hacia dentro. Al menos esta vez duele."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=15 stunned=1"
+        }
+      }
+    },
+    {
+      "min": 36,
+      "max": 45,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Completely loses his balance.",
+            "es": "Pierde el equilibrio por completo."
+          },
+          "textGore": {
+            "en": "Loses balance completely. Falls sideways and the shoulder absorbs the full ground impact. The collarbone cracks audibly. The joint partially dislocates and the arm hangs at an awkward angle. The skin stretches over the displaced bone.",
+            "es": "Pierde el equilibrio por completo. Cae de lado y el hombro absorbe todo el impacto contra el suelo. El crujido de la clavícula es audible. La articulación se disloca parcialmente y el brazo queda en un ángulo incómodo. La piel se tensa sobre el hueso desplazado."
+          },
+          "effects": {
+            "hits": 8,
+            "initiativeLossRounds": 2
+          },
+          "notation": "hp=8 init_loss=2"
+        },
+        "B": {
+          "text": {
+            "en": "The impact forces him to cover up.",
+            "es": "El impacto le obliga a cubrirse."
+          },
+          "textGore": {
+            "en": "The impact forces him to cover up. His arms absorb part of the blow and the forearms bruise instantly. The muscles swell beneath the skin like sausages about to burst. Internal blood seeking escape without finding it.",
+            "es": "El impacto le obliga a cubrirse. Los brazos absorben parte del golpe y los antebrazos se amoratan al instante. Los músculos se hinchan bajo la piel como salchichas a punto de reventar. Sangre interna que busca salida sin encontrarla."
+          },
+          "effects": {
+            "hits": 9,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=9 must_stop=1"
+        },
+        "C": {
+          "text": {
+            "en": "The blow visibly staggers him.",
+            "es": "El golpe le tambalea de forma evidente."
+          },
+          "textGore": {
+            "en": "The blow visibly staggers him. The intercostal muscles tear and every breath becomes a stabbing pain. The skin on his side caves in, forming a shallow crater ringed by inflamed, purple flesh.",
+            "es": "El golpe le tambalea de forma evidente. Los músculos intercostales se desgarran y cada respiración se convierte en una puñalada de dolor. La piel del costado se hunde formando un cráter superficial rodeado de carne inflamada y morada."
+          },
+          "effects": {
+            "hits": 10,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=10 must_stop=1"
+        },
+        "D": {
+          "text": {
+            "en": "Heavy impact doubles him over.",
+            "es": "Impacto pesado que le dobla."
+          },
+          "textGore": {
+            "en": "Heavy impact doubles him over. The foe folds like a book and vomits a stream of bile and blood. The abdominal muscles have partially torn and the belly wall softens like bread dough.",
+            "es": "Impacto pesado que le dobla por la mitad. El adversario se pliega como un libro y vomita un chorro de bilis y sangre. Los músculos abdominales se han desgarrado parcialmente y la pared del vientre se ablanda como masa de pan."
+          },
+          "effects": {
+            "hits": 12,
+            "mustParryRounds": 2
+          },
+          "notation": "hp=12 must_stop=2"
+        },
+        "E": {
+          "text": {
+            "en": "Spins around and is driven back 3 meters.",
+            "es": "Gira sobre sí mismo y retrocede 3 metros."
+          },
+          "textGore": {
+            "en": "Spins around and is driven back 3 meters. The impact force displaces him like a leaf in a gale. When he stops, the skin at the impact point is sunken and black. Blood vessels have burst in a cascade forming a fan of subcutaneous hematomas.",
+            "es": "Gira sobre sí mismo y retrocede 3 metros. La fuerza del impacto le desplaza como una hoja en un vendaval. Al parar, la piel del punto de impacto está hundida y negra. Los vasos sanguíneos han reventado en cadena formando un abanico de hematomas subcutáneos."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 2
+          },
+          "notation": "hp=20 stunned=2"
+        }
+      }
+    },
+    {
+      "min": 46,
+      "max": 50,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Loses his balance. The impact is evident.",
+            "es": "Pierde el equilibrio. Se le nota el impacto."
+          },
+          "textGore": {
+            "en": "Loses balance. The impact shows: the skin has split above the eyebrow and blood blinds one eye. The frontal bone resonates and a ringing fills his head. Thick, dark blood streams down his face like paint. At least there's color.",
+            "es": "Pierde el equilibrio. Se le nota el impacto: la piel se ha rajado sobre la ceja y la sangre le ciega un ojo. El hueso frontal vibra y un zumbido le llena la cabeza. Sangre espesa y oscura baja por la cara como pintura. Al menos tiene color."
+          },
+          "effects": {
+            "hits": 10,
+            "initiativeLossRounds": 3
+          },
+          "notation": "hp=10 init_loss=3"
+        },
+        "B": {
+          "text": {
+            "en": "The blow knocks him completely off balance.",
+            "es": "El golpe le descoloca por completo."
+          },
+          "textGore": {
+            "en": "The blow knocks him completely off balance. His feet leave the ground and he falls on his back like a beetle. The ground impact empties his lungs and something crunches in the lumbar area. His mouth fills with blood of uncertain origin.",
+            "es": "El golpe le descoloca por completo. Los pies se levantan del suelo y cae de espaldas como un escarabajo. El impacto contra el suelo le vacía los pulmones y algo cruje en la zona lumbar. La boca se le llena de sangre de origen incierto."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=10 stunned=1"
+        },
+        "C": {
+          "text": {
+            "en": "Loses his balance. Considerable impact.",
+            "es": "Pierde el equilibrio. Impacto considerable."
+          },
+          "textGore": {
+            "en": "Loses balance. Considerable impact. The sternum groans under pressure and the ribs flex dangerously. The chest skin sinks and fills with subcutaneous blood, forming a dark pool beneath the epidermis. Every breath is torment.",
+            "es": "Pierde el equilibrio. Impacto considerable. El esternón cruje bajo la presión y las costillas se flexionan peligrosamente. La piel del pecho se hunde y se llena de sangre subcutánea formando un charco oscuro bajo la epidermis. Cada respiración es un suplicio."
+          },
+          "effects": {
+            "hits": 12,
+            "mustParryRounds": 2,
+            "attackerBonus": 5
+          },
+          "notation": "hp=12 must_stop=2 bonus=5"
+        },
+        "D": {
+          "text": {
+            "en": "Spins around like a top.",
+            "es": "Gira sobre sí mismo como una peonza."
+          },
+          "textGore": {
+            "en": "Spins like a top. The centrifugal force sends nasal blood spattering in an arc. When he stops, his eyes won't focus and his pupils dance erratically. The eardrums have burst and a thread of blood trickles from each ear.",
+            "es": "Gira sobre sí mismo como una peonza. La fuerza centrífuga hace que la sangre de la nariz salpique en arco. Al detenerse, los ojos no enfocan y las pupilas danzan erráticamente. Los tímpanos han reventado y un hilo de sangre sale por cada oído."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 2
+          },
+          "notation": "hp=20 stunned=2"
+        },
+        "E": {
+          "text": {
+            "en": "Staggers dangerously.",
+            "es": "Se tambalea peligrosamente."
+          },
+          "textGore": {
+            "en": "Staggers dangerously. The leg muscles convulse from the impact and the knees buckle inward. The menisci crunch like dry twigs. The foe's face is a poem of agony while his body debates whether to fall or remain standing.",
+            "es": "Se tambalea peligrosamente. Los músculos de las piernas se convulsionan por el impacto y las rodillas se doblan hacia dentro. Los meniscos crujen como ramitas secas. La cara del adversario es un poema de agonía mientras su cuerpo decide si caer o seguir de pie."
+          },
+          "effects": {
+            "hits": 20,
+            "noParryRounds": 1
+          },
+          "notation": "hp=20 cant_stop=1"
+        }
+      }
+    },
+    {
+      "min": 51,
+      "max": 55,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Loses his balance. The impact resounds.",
+            "es": "Pierde el equilibrio. El impacto resuena."
+          },
+          "textGore": {
+            "en": "Loses balance. The impact resounds like a hammer on an anvil. The left-side ribs crack with a dry snap. The skin sinks over the damaged bone and every breath produces a wet gurgling that bodes ill.",
+            "es": "Pierde el equilibrio. El impacto resuena como un martillo en un yunque. Las costillas del lado izquierdo se fisuran con un crujido seco. La piel se hunde sobre el hueso dañado y cada respiración produce un burbujeo húmedo que no augura nada bueno."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=10 stunned=1"
+        },
+        "B": {
+          "text": {
+            "en": "The blow forces him to retreat.",
+            "es": "El golpe le obliga a retroceder."
+          },
+          "textGore": {
+            "en": "The blow forces him to retreat. His feet slip in his own nasal blood which has already pooled. The jaw has partially dislocated and hangs crooked, giving him a grotesque look. Bloody drool soaks his chest.",
+            "es": "El golpe le obliga a retroceder. Los pies resbalan en su propia sangre nasal que ya forma un charco. La mandíbula se ha dislocado parcialmente y cuelga torcida dándole un aspecto grotesco. La baba sanguinolenta le empapa el pecho."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=12 stunned=1"
+        },
+        "C": {
+          "text": {
+            "en": "Driven back 1.5 meters by the force of the impact.",
+            "es": "Retrocede 1.5 metros por la fuerza del impacto."
+          },
+          "textGore": {
+            "en": "Driven back 1.5 meters by the force. His boots carve furrows in the earth. The shoulder has dislocated and the arm hangs like a flesh pendulum. The joint protrudes beneath taut skin, forming an obscene lump.",
+            "es": "Retrocede 1.5 metros por la fuerza del impacto. Las botas arrastran surcos en la tierra. El hombro se ha dislocado y el brazo cuelga como un péndulo de carne. La articulación protuye bajo la piel tensa formando un bulto obsceno."
+          },
+          "effects": {
+            "hits": 15,
+            "mustParryRounds": 2
+          },
+          "notation": "hp=15 must_stop=2"
+        },
+        "D": {
+          "text": {
+            "en": "Driven back 1.5 meters. Devastating impact.",
+            "es": "Retrocede 1.5 metros. Impacto devastador."
+          },
+          "textGore": {
+            "en": "Driven back 1.5 meters. Devastating impact. The rib cage visibly dents and three ribs snap with a crack like logs in a fireplace. A rib fragment pierces the intercostal muscle and pokes beneath the skin like a white, pointed finger.",
+            "es": "Retrocede 1.5 metros. Impacto devastador. La caja torácica se abolla visiblemente y tres costillas se parten con un crujido que suena a leña en la chimenea. Un trozo de costilla perfora el músculo intercostal y asoma bajo la piel como un dedo blanco y puntiagudo."
+          },
+          "effects": {
+            "mustParryRounds": 2,
+            "attackerBonus": 5
+          },
+          "notation": "must_stop=2 bonus=5"
+        },
+        "E": {
+          "text": {
+            "en": "Staggers. The impact is brutal.",
+            "es": "Se tambalea. El impacto es brutal."
+          },
+          "textGore": {
+            "en": "Staggers. The impact is brutal. The force rattles his internal organs like dice in a cup. He vomits dark blood as his innards protest the abuse. His eyes bulge from their sockets and the blood vessels in the whites burst, forming scarlet lakes.",
+            "es": "Se tambalea. El impacto es brutal. La fuerza le sacude los órganos internos como dados en un cubilete. Vomita sangre oscura mientras sus entrañas protestan por el maltrato. Los ojos se le salen de las órbitas y los vasos del blanco de los ojos estallan formando lagos escarlata."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 2,
+            "noParryRounds": 1
+          },
+          "notation": "hp=20 stunned=2 cant_stop=1"
+        }
+      }
+    },
+    {
+      "min": 56,
+      "max": 60,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Loses his balance. Considerable impact.",
+            "es": "Pierde el equilibrio. Impacto considerable."
+          },
+          "textGore": {
+            "en": "Loses balance. Considerable impact. The pelvis groans under pressure and the hip joint protests with a nauseating click. The foe falls clutching his hip as the leg loses all strength. The thigh skin fills with bruises like a map of purple islands.",
+            "es": "Pierde el equilibrio. Impacto considerable. La pelvis cruje bajo la presión y la articulación de la cadera protesta con un chasquido nauseabundo. El adversario cae agarrándose la cadera mientras la pierna pierde toda fuerza. La piel del muslo se llena de hematomas como un mapa de islas púrpuras."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=10 stunned=1"
+        },
+        "B": {
+          "text": {
+            "en": "Spins around from the blow.",
+            "es": "Gira sobre sí mismo por el golpe."
+          },
+          "textGore": {
+            "en": "Spins from the blow. The impact strikes the side and the floating ribs snap like twigs. One of them pierces the oblique muscle and the tip of bone peeks through the torn flesh. Dark blood gushes in spurts.",
+            "es": "Gira sobre sí mismo por el golpe. El impacto le alcanza en el costado y las costillas flotantes se parten como ramitas. Una de ellas perfora el músculo oblicuo y la punta del hueso asoma entre la carne desgarrada. Sangre oscura brota a borbotones."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2
+          },
+          "notation": "hp=10 stunned=2"
+        },
+        "C": {
+          "text": {
+            "en": "Spins around. The blow resounds.",
+            "es": "Gira sobre sí mismo. El golpe resuena."
+          },
+          "textGore": {
+            "en": "Spins around. The blow echoes with a disturbing resonance. The scapula fractures and the bone fragments tear the back muscles from within. Clothing soaks with blood that wells between the torn muscle fibers.",
+            "es": "Gira sobre sí mismo. El golpe resuena con un eco perturbador. El omóplato se fractura y los fragmentos de hueso rasgan los músculos de la espalda desde dentro. La ropa se empapa de sangre que brota entre las fibras musculares desgarradas."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 2
+          },
+          "notation": "hp=12 stunned=2"
+        },
+        "D": {
+          "text": {
+            "en": "Staggers. The impact is serious.",
+            "es": "Se tambalea. El impacto es serio."
+          },
+          "textGore": {
+            "en": "Staggers. The impact is serious. The concussive force rattles his brain inside the skull. His eyes cross, blood pours from his nose, and a clear fluid seeps from his left ear. Cerebrospinal fluid. That should not be outside.",
+            "es": "Se tambalea. El impacto es serio. La fuerza concusiva le sacude el cerebro dentro del cráneo. Los ojos se le cruzan, la nariz sangra a borbotones y un líquido claro sale por el oído izquierdo. Líquido cefalorraquídeo. Eso no debería estar fuera."
+          },
+          "effects": {
+            "hits": 10,
+            "noParryRounds": 1
+          },
+          "notation": "hp=10 cant_stop=1"
+        },
+        "E": {
+          "text": {
+            "en": "Falls to the ground unconscious.",
+            "es": "Cae al suelo inconsciente."
+          },
+          "textGore": {
+            "en": "Falls to the ground unconscious. The impact snuffs him out like a candle in a gale. His head bounces off the ground with a wet thud and the forehead skin splits like ripe fruit. Blood and clear fluid form a pool around his motionless head.",
+            "es": "Cae al suelo inconsciente. El impacto le apaga como una vela en un vendaval. La cabeza rebota contra el suelo con un golpe húmedo y la piel de la frente se abre como una fruta madura. Sangre y líquido claro forman un charco alrededor de su cabeza inmóvil."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 2
+          },
+          "notation": "hp=20 stunned=2"
+        }
+      }
+    },
+    {
+      "min": 61,
+      "max": 65,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Loses his balance. Bones crack audibly.",
+            "es": "Pierde el equilibrio. Crujido de huesos."
+          },
+          "textGore": {
+            "en": "Loses balance. Bones crack unmistakably. The wrist bends backward and the carpal bones fracture in a cascade. Each little bone crunches individually like popping corn. The hand rests at an impossible angle, fingers twisted and grotesque.",
+            "es": "Pierde el equilibrio. Crujido de huesos inequívoco. La muñeca se dobla hacia atrás y los huesos del carpo se fracturan en cascada. Cada huesecillo cruje individualmente como palomitas de maíz. La mano queda en un ángulo imposible, los dedos retorcidos y grotescos."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=12 stunned=1"
+        },
+        "B": {
+          "text": {
+            "en": "Staggers dangerously.",
+            "es": "Se tambalea de forma peligrosa."
+          },
+          "textGore": {
+            "en": "Staggers dangerously. The blow strikes the kidney area and the foe spits blood instantly. The kidney, compressed against the spine, has been severely bruised. Urine will run red for weeks, if he survives the next few hours.",
+            "es": "Se tambalea de forma peligrosa. El golpe impacta en la zona renal y el adversario escupe sangre al instante. El riñón, comprimido contra la columna vertebral, se ha magullado severamente. La orina será roja durante semanas, si sobrevive las próximas horas."
+          },
+          "effects": {
+            "hits": 10,
+            "noParryRounds": 1
+          },
+          "notation": "hp=10 cant_stop=1"
+        },
+        "C": {
+          "text": {
+            "en": "Devastating impact.",
+            "es": "Impacto demoledor."
+          },
+          "textGore": {
+            "en": "Devastating impact. The magical force compresses his chest as if an invisible hand were squeezing. Ribs groan in protest, lungs flatten momentarily, and the heart skips three beats. The chest skin sinks, bearing the spell's imprint.",
+            "es": "Impacto demoledor. La fuerza mágica comprime el pecho como si una mano invisible le estrujase. Las costillas crujen en protesta, los pulmones se aplastan momentáneamente y el corazón se salta tres latidos. La piel del pecho se hunde formando la huella del conjuro."
+          },
+          "effects": {
+            "hits": 10,
+            "noParryRounds": 1,
+            "attackerBonus": 5
+          },
+          "notation": "hp=10 cant_stop=1 bonus=5"
+        },
+        "D": {
+          "text": {
+            "en": "Staggers and nearly falls.",
+            "es": "Se tambalea y casi cae."
+          },
+          "textGore": {
+            "en": "Staggers and nearly falls. The knee absorbs an impact not meant for it. The patella cracks with a crystalline snap and synovial fluid mixes with blood, forming a bubble beneath the taut skin. Every movement produces a wet crunch.",
+            "es": "Se tambalea y casi cae. La rodilla absorbe un impacto que no estaba destinado a ella. La rótula se fisura con un chasquido cristalino y el líquido sinovial se mezcla con sangre formando una burbuja bajo la piel tensa. Cada movimiento produce un crujido húmedo."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 1
+          },
+          "notation": "hp=10 stunned=2 cant_stop=1"
+        },
+        "E": {
+          "text": {
+            "en": "Falls to the ground unconscious. Terrible impact.",
+            "es": "Cae al suelo inconsciente. Impacto terrible."
+          },
+          "textGore": {
+            "en": "Falls to the ground unconscious. The impact is terrible. The skull bounces off the ground and the scalp tears open. Blood gushes profusely, soaking the hair and forming a dark pool. The temporal bones have absorbed so much impact they've cracked.",
+            "es": "Cae al suelo inconsciente. El impacto es terrible. El cráneo rebota contra el suelo y la piel del cuero cabelludo se rasga. La sangre brota copiosa empapando el pelo y formando un charco oscuro. Los huesos temporales han absorbido tanto impacto que se han fisurado."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 3
+          },
+          "notation": "hp=20 stunned=3"
+        }
+      }
+    },
+    {
+      "min": 66,
+      "max": 66,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to the back. Shatters shield arm shoulder. Arm useless.",
+            "es": "Golpe en espalda. Rompe el hombro del brazo del escudo. Brazo inutilizado."
+          },
+          "textGore": {
+            "en": "Strike to the back. The shield arm shoulder explodes. The joint dislocates with a nauseating POP and the tendons tear like old hemp cords. The arm hangs from a mess of torn flesh and exposed cartilage. The humerus bone protrudes white and obscene between the red meat. Arm useless.",
+            "es": "Golpe en espalda. El hombro del brazo del escudo explota. La articulación se disloca con un POP nauseabundo y los tendones se desgarran como cuerdas de cáñamo viejo. El brazo cuelga de un amasijo de carne desgarrada y cartílago expuesto. El hueso del húmero asoma blanco y obsceno entre la carne roja. Brazo inutilizado."
+          },
+          "effects": {
+            "hits": 7,
+            "noParryRounds": 1
+          },
+          "notation": "hp=7 cant_stop=1"
+        },
+        "B": {
+          "text": {
+            "en": "Smashes shield arm shoulder to pieces. Arm useless.",
+            "es": "Rompe en pedazos el hombro del brazo del escudo. Brazo inutilizado."
+          },
+          "textGore": {
+            "en": "Smashes the shield arm shoulder to pieces. Collarbone fragments pierce the deltoid muscle from within. Each bone shard is a splinter that rips the surrounding flesh. Blood jets from three separate points. The arm swings connected only by skin and one stubborn tendon.",
+            "es": "Rompe en pedazos el hombro del brazo del escudo. Los fragmentos de clavícula perforan el músculo deltoides desde dentro. Cada trozo de hueso es una esquirla que desgarra la carne circundante. La sangre sale a presión por tres puntos distintos. El brazo se balancea conectado solo por la piel y un tendón que se niega a ceder."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=15 stunned=1"
+        },
+        "C": {
+          "text": {
+            "en": "Breaks both arms. Falls to the ground. Both arms useless.",
+            "es": "Rompe los dos brazos. Cae al suelo. Ambos brazos inutilizados."
+          },
+          "textGore": {
+            "en": "Breaks both arms simultaneously. The symmetrical double crunch is repulsive. The forearm bones snap like dry branches and the fractured ends pierce the skin from within. Falls to the ground with four bone tips protruding from bloody flesh. Both arms useless. A grotesquely perfect symmetry.",
+            "es": "Rompe los dos brazos simultáneamente. El crujido doble es simétrico y repugnante. Los huesos del antebrazo se parten como ramas secas y los extremos fracturados perforan la piel desde dentro. Cae al suelo con cuatro puntas de hueso asomando por la carne ensangrentada. Ambos brazos inutilizados. Una simetría grotescamente perfecta."
+          },
+          "effects": {
+            "stunnedRounds": 3,
+            "penalty": {
+              "value": -90
+            }
+          },
+          "notation": "hp=0 stunned=3 penalty=-90/perm"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to the head. Without helm: death. With helm: unconscious 3 hours.",
+            "es": "Golpe en la cabeza. Sin yelmo: muerte. Con yelmo: inconsciente 3 horas."
+          },
+          "textGore": {
+            "en": "Strike to the head. Without helm: the skull caves in like a stepped-on egg. Brain matter peeks through the cracks in the bone. Dead before hitting the ground. With helm: the impact rattles his brain inside the skull like a clapper in a bell. Unconscious 3 hours, if he wakes intact.",
+            "es": "Golpe en la cabeza. Sin yelmo: el cráneo se hunde como un huevo pisado. La masa encefálica asoma entre las grietas del hueso. Muerte antes de tocar el suelo. Con yelmo: el impacto le sacude el cerebro dentro del cráneo como un badajo en una campana. Inconsciente 3 horas, si es que despierta entero."
+          },
+          "effects": {
+            "outcome": "death"
+          },
+          "notation": "Con yelmo: outcome=incapacitation (3h). Sin yelmo: outcome=death."
+        },
+        "E": {
+          "text": {
+            "en": "Skull shatters into countless fragments. Direct impact. Instant death.",
+            "es": "El cráneo se rompe en multitud de fragmentos. Impacto directo. Muerte instantánea."
+          },
+          "textGore": {
+            "en": "Where there was once a head there is now a shapeless mass of bone, hair, and grey matter. The helm, if there was one, is now part of the puree. Bone fragments, grey-pink brain matter, arterial blood under pressure — all spray out in a fan of anatomical destruction. Instant death. NOW we're talking about proper impact magic.",
+            "es": "El cráneo se rompe en multitud de fragmentos. El impacto directo convierte la cabeza en un recipiente roto del que se derrama su contenido. Fragmentos de hueso, masa cerebral gris y rosada, sangre arterial a presión... todo sale disparado en un abanico de destrucción anatómica. Muerte instantánea. Ahora SÍ empezamos a hablar de magia de impacto con criterio."
+          },
+          "effects": {
+            "outcome": "death"
+          },
+          "notation": "outcome=death"
+        }
+      }
+    },
+    {
+      "min": 67,
+      "max": 70,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to the back.",
+            "es": "Golpe en la espalda."
+          },
+          "textGore": {
+            "en": "Strike to the back. The thoracic vertebrae absorb the force and protest with a deep crunch. The paravertebral muscles swell instantly. A plate-sized bruise forms beneath the skin in seconds. The foe arches in pain and spits a thread of blood.",
+            "es": "Golpe en la espalda. Las vértebras torácicas absorben la fuerza y protestan con un crujido profundo. Los músculos paravertebrales se hinchan instantáneamente. Un hematoma del tamaño de un plato se forma bajo la piel en segundos. El adversario se arquea de dolor y escupe un hilo de sangre."
+          },
+          "effects": {
+            "hits": 7,
+            "noParryRounds": 1
+          },
+          "notation": "hp=7 cant_stop=1"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the back. The impact travels down the spine.",
+            "es": "Golpe en la espalda. El impacto le recorre la columna."
+          },
+          "textGore": {
+            "en": "Strike to the back. The impact travels down the spine like a shockwave. Each intervertebral disc compresses and expands. Something shifts inside that shouldn't shift. His legs fail for a moment and blood jets from his nose. The spine was not designed for this.",
+            "es": "Golpe en la espalda. El impacto le recorre la columna como una onda de choque. Cada disco intervertebral se comprime y expande. Algo se mueve dentro que no debería moverse. Las piernas le fallan un instante y un chorro de sangre sale por la nariz. La columna no estaba diseñada para esto."
+          },
+          "effects": {
+            "hits": 12,
+            "noParryRounds": 1
+          },
+          "notation": "hp=12 cant_stop=1"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to the back. Devastating impact.",
+            "es": "Golpe en la espalda. Impacto devastador."
+          },
+          "textGore": {
+            "en": "Strike to the back. Devastating impact that drives in the muscles and fractures three ribs from behind. The rib fragments embed themselves in the lungs like pins in a pincushion. The foe coughs frothy, pink blood while his back bruises to black.",
+            "es": "Golpe en la espalda. Impacto devastador que hunde los músculos y fractura tres costillas por detrás. Los fragmentos de costilla se clavan en los pulmones como alfileres en un acerico. El adversario tose sangre espumosa y rosa mientras su espalda se amorata hasta adquirir un tono negro."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "noParryRounds": 1,
+            "attackerBonus": 5
+          },
+          "notation": "hp=0 stunned=2 cant_stop=1 bonus=5"
+        },
+        "D": {
+          "text": {
+            "en": "Falls to the ground unconscious.",
+            "es": "Cae al suelo inconsciente."
+          },
+          "textGore": {
+            "en": "Falls to the ground unconscious. The impact to the skull base shuts him down like a snuffed candle. Eyes roll back, sphincters release, and a puddle forms beneath his motionless body. A thread of thick blood trickles from his right ear. If he wakes, he won't remember his own name.",
+            "es": "Cae al suelo inconsciente. El impacto en la base del cráneo le apaga como un candil. Los ojos se le ponen en blanco, los esfínteres ceden y un charco se forma bajo su cuerpo inmóvil. Un hilo de sangre espesa sale por el oído derecho. Si despierta, no recordará ni su nombre."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 2,
+            "attackerBonus": 5
+          },
+          "notation": "hp=15 stunned=2 bonus=5"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to shield arm. With shield: shield shatters. Without shield: shoulder smashed to pieces.",
+            "es": "Golpe en brazo del escudo. Con escudo: escudo se rompe. Sin escudo: hombro se rompe en pedazos."
+          },
+          "textGore": {
+            "en": "Strike to shield arm. With shield: the shield explodes into fragments that embed in the forearm like shrapnel. Wood splinters and metal shards perforate the flesh. Without shield: the shoulder is pulverized. Scapula fragments scatter through the muscles like broken glass in gelatin. Every movement produces a grinding of bone on bone.",
+            "es": "Golpe en brazo del escudo. Con escudo: el escudo explota en fragmentos que se clavan en el antebrazo como metralla. Astillas de madera y metal perforan la carne. Sin escudo: el hombro se pulveriza. Los fragmentos de omóplato se esparcen entre los músculos como cristales rotos en gelatina. Cada movimiento produce un crujido de hueso contra hueso."
+          },
+          "effects": {
+            "stunnedRounds": 1
+          },
+          "notation": "Con escudo: escudo roto, stunned=1. Sin escudo: hombro roto, brazo inútil."
+        }
+      }
+    },
+    {
+      "min": 71,
+      "max": 75,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Loses his balance from the impact to the back.",
+            "es": "Pierde el equilibrio por el impacto en la espalda."
+          },
+          "textGore": {
+            "en": "Loses balance from the back impact. The kidneys receive the full force and compress against the spine. Dark blood begins seeping through the waistband. Urine will run red for days. The lumbar muscles have torn and every movement produces a spasm.",
+            "es": "Pierde el equilibrio por el impacto en la espalda. Los riñones reciben toda la fuerza y se comprimen contra la columna. Sangre oscura comienza a filtrarse por la cintura de los pantalones. La orina será roja durante días. Los músculos lumbares se han desgarrado y cada movimiento produce un espasmo."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2
+          },
+          "notation": "hp=10 stunned=2"
+        },
+        "B": {
+          "text": {
+            "en": "Tremendous impact.",
+            "es": "Impacto tremendo."
+          },
+          "textGore": {
+            "en": "Tremendous impact. The shockwave courses through his entire body and every joint cracks simultaneously. Facial capillaries burst, painting his face red. His eyes become so bloodshot that the whites vanish completely. He looks possessed by a demon.",
+            "es": "Impacto tremendo. La onda de choque le recorre el cuerpo entero y cada articulación cruje simultáneamente. Los capilares de la cara explotan pintándole el rostro de rojo. Los ojos se inyectan en sangre hasta que el blanco desaparece por completo. Parece poseído por un demonio."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 2,
+            "noParryRounds": 1
+          },
+          "notation": "hp=20 stunned=2 cant_stop=1"
+        },
+        "C": {
+          "text": {
+            "en": "Falls to the ground unconscious.",
+            "es": "Cae al suelo inconsciente."
+          },
+          "textGore": {
+            "en": "Falls to the ground unconscious. The blow strikes the temple and the skull reverberates like a bell. Eyes cross, pupils dilate asymmetrically, and a thread of clear fluid seeps from the nose. That's cerebrospinal fluid. The brain is leaking.",
+            "es": "Cae al suelo inconsciente. El golpe le alcanza en la sien y el cráneo reverbera como una campana. Los ojos se cruzan, las pupilas se dilatan asimétricamente y un hilillo de líquido claro sale por la nariz. Eso es líquido cefalorraquídeo. El cerebro se está filtrando."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "attackerBonus": 5
+          },
+          "notation": "hp=10 stunned=2 bonus=5"
+        },
+        "D": {
+          "text": {
+            "en": "Shield arm breaks. Arm useless.",
+            "es": "El brazo del escudo se rompe. Brazo inutilizado."
+          },
+          "textGore": {
+            "en": "Shield arm breaks. The humerus snaps diagonally and the bone ends pierce the bicep. Blood jets under pressure between the torn muscle fibers. The arm dangles at a nauseating angle, held together only by skin and a tendon stretched taut as a guitar string.",
+            "es": "El brazo del escudo se rompe. El húmero se parte en diagonal y los extremos del hueso perforan el bíceps. La sangre brota a presión entre las fibras musculares desgarradas. El brazo queda colgando en un ángulo nauseabundo, sostenido solo por la piel y un tendón que se estira como una cuerda de guitarra."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=10 stunned=1"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to the chest. Several ribs broken.",
+            "es": "Golpe en el pecho. Varias costillas rotas."
+          },
+          "textGore": {
+            "en": "Strike to the chest. Several ribs broken. The fragments drive inward, piercing the pleura. A lung collapses with the sound of a deflating bellows. The foe falls clutching his chest as pink foam bubbles from his mouth with each death rattle. The flesh between the broken ribs is so torn you can see inside the thoracic cavity.",
+            "es": "Golpe en el pecho. Varias costillas rotas. Los fragmentos se clavan hacia dentro perforando la pleura. Un pulmón se colapsa con un sonido de fuelle desinflándose. El adversario cae agarrándose el pecho mientras una espuma rosada le sale por la boca con cada estertor. La carne entre las costillas rotas está tan desgarrada que se ve el interior de la cavidad torácica."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 6,
+            "penalty": {
+              "value": -25
+            }
+          },
+          "notation": "hp=20 stunned=6 penalty=-25/perm"
+        }
+      }
+    },
+    {
+      "min": 76,
+      "max": 80,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The impact shakes his entire body.",
+            "es": "El impacto le sacude entero."
+          },
+          "textGore": {
+            "en": "The impact shakes his entire body. Internal organs shift inside the abdominal cavity like fruit in a sack. The liver slams against the ribs, the spleen compresses against the spine. A vomit of dark blood erupts from his mouth as every organ protests its new position.",
+            "es": "El impacto le sacude entero. Los órganos internos se desplazan dentro de la cavidad abdominal como fruta en un saco. El hígado choca contra las costillas, el bazo se comprime contra la columna. Un vómito de sangre oscura erupciona de su boca mientras cada víscera protesta por su nueva posición."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 2,
+            "noParryRounds": 1
+          },
+          "notation": "hp=15 stunned=2 cant_stop=1"
+        },
+        "B": {
+          "text": {
+            "en": "Falls to the ground unconscious from the impact.",
+            "es": "Cae al suelo inconsciente por el impacto."
+          },
+          "textGore": {
+            "en": "Falls to the ground unconscious from the impact. The force lifts him off the ground and drops him like a sack. On impact, his face absorbs the blow. The nose flattens against the ground and the cartilage drives inward. Blood, teeth, and dirt mix in a repulsive stew.",
+            "es": "Cae al suelo inconsciente por el impacto. La fuerza le arranca del suelo y le deja caer como un saco. Al impactar, la cara absorbe el golpe. La nariz se aplasta contra el suelo y el cartílago se hunde hacia dentro. Sangre, dientes y tierra se mezclan en un potaje repugnante."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "attackerBonus": 5
+          },
+          "notation": "hp=10 stunned=2 bonus=5"
+        },
+        "C": {
+          "text": {
+            "en": "Blow breaks the collarbone. The fracture is minor.",
+            "es": "Golpe que rompe la clavícula. La fractura no es importante."
+          },
+          "textGore": {
+            "en": "Blow breaks the collarbone. The bone snaps into three fragments and one pierces the trapezius muscle. The fracture is minor, they say. The three bone pieces grinding against each other with every breath disagree. The skin over the fracture tents into an unnatural peak.",
+            "es": "Golpe que rompe la clavícula. El hueso se parte en tres fragmentos y uno de ellos perfora el músculo trapecio. La fractura no es importante, dicen. Los tres trozos de hueso frotándose entre sí con cada respiración discrepan. La piel sobre la fractura se tensa formando un pico antinatural."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 1,
+            "penalty": {
+              "value": -25
+            }
+          },
+          "notation": "hp=15 stunned=1 penalty=-25/perm"
+        },
+        "D": {
+          "text": {
+            "en": "Blow breaks the weapon arm. Arm useless.",
+            "es": "Golpe que rompe el brazo del arma. Brazo inutilizado."
+          },
+          "textGore": {
+            "en": "Blow breaks the weapon arm. The radius and ulna snap simultaneously with a blood-chilling double crunch. The fractured ends pierce the forearm skin like stakes. Two points of white, glistening bone protrude from the wet, red flesh. Arm useless. You could hang a hat on those splinters.",
+            "es": "Golpe que rompe el brazo del arma. El radio y el cúbito se parten simultáneamente con un crujido doble que hiela la sangre. Los extremos fracturados perforan la piel del antebrazo como estacas. Dos puntas de hueso blanco y brillante sobresalen entre la carne roja y húmeda. Brazo inutilizado. Se podría colgar un sombrero de esas esquirlas."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=10 stunned=1"
+        },
+        "E": {
+          "text": {
+            "en": "Terrible blow to the shoulder area. Breaks collarbone and both shoulders. Both arms useless.",
+            "es": "Terrible golpe en la zona del hombro. Rompe clavícula y ambos hombros. Ambos brazos inutilizados."
+          },
+          "textGore": {
+            "en": "Terrible blow to the shoulder area. The collarbone pulverizes and both shoulders dislocate with a double POP that sounds like uncorking bottles of macabre wine. The arms dangle like wet ropes while bone fragments shred the internal muscles. Both arms useless. A stringless puppet would have more mobility.",
+            "es": "Terrible golpe en la zona del hombro. La clavícula se pulveriza y ambos hombros se dislocan con un doble POP que suena a descorchar botellas de vino macabro. Los brazos cuelgan como cuerdas mojadas mientras los fragmentos de hueso desgarran los músculos internos. Ambos brazos inutilizados. Una marioneta sin hilos tendría más movilidad."
+          },
+          "effects": {
+            "hits": 25
+          },
+          "notation": "hp=25"
+        }
+      }
+    },
+    {
+      "min": 81,
+      "max": 85,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to the back. Several ribs and cartilage broken.",
+            "es": "Golpe en la espalda. Varias costillas y cartílagos rotos."
+          },
+          "textGore": {
+            "en": "Strike to the back. Several ribs and cartilage broken. The rib fragments embed in the intercostal muscles and every breath shifts the splinters inside the flesh. Dark blood soaks the clothing from within. The back skin has turned black and yields to the touch like rotten fruit.",
+            "es": "Golpe en la espalda. Varias costillas y cartílagos rotos. Los fragmentos de costilla se incrustan en los músculos intercostales y cada respiración mueve las esquirlas dentro de la carne. Sangre oscura empapa la ropa por dentro. La piel de la espalda se ha tornado negra y se hunde al tacto como fruta podrida."
+          },
+          "effects": {
+            "hits": 10,
+            "penalty": {
+              "value": -25
+            }
+          },
+          "notation": "hp=10 penalty=-25/perm"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the back. Tears cartilage and breaks ribs.",
+            "es": "Golpe en espalda. Desgarra cartílagos y rompe costillas."
+          },
+          "textGore": {
+            "en": "Strike to the back. The impact tears cartilage and snaps ribs like breadsticks. The floating ribs break and their ends pierce the diaphragm. Every breath is a losing battle: air enters, but blood enters with it. The foe coughs blood droplets with each death rattle.",
+            "es": "Golpe en espalda. El impacto desgarra cartílagos y rompe costillas como si fuesen palitos de pan. Las costillas flotantes se parten y los extremos perforan el diafragma. Cada respiración es una batalla perdida: el aire entra, pero la sangre entra con él. El adversario tose gotas de sangre con cada estertor."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "penalty": {
+              "value": -25
+            }
+          },
+          "notation": "hp=10 stunned=2 penalty=-25/perm"
+        },
+        "C": {
+          "text": {
+            "en": "One thigh snaps. The bone cracks horribly.",
+            "es": "Uno de los muslos se rompe. El hueso crujo de forma espantosa."
+          },
+          "textGore": {
+            "en": "One thigh snaps. The femur, the strongest bone in the human body, breaks with a horrifying crack audible from twenty meters. The leg bends where legs shouldn't bend and the bone end pierces the quadriceps. Blood gushes in torrents, pooling beneath the ruined leg.",
+            "es": "Uno de los muslos se rompe. El fémur, el hueso más fuerte del cuerpo humano, se parte con un crujido espantoso que se oye a veinte metros. La pierna se dobla por donde no debería doblarse y el extremo del hueso perfora el cuádriceps. La sangre brota a borbotones formando un charco bajo la pierna destrozada."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 3,
+            "penalty": {
+              "value": -40
+            }
+          },
+          "notation": "hp=15 stunned=3 penalty=-40/perm"
+        },
+        "D": {
+          "text": {
+            "en": "Breaks both arms and knocks him down. Unconscious. Both arms useless.",
+            "es": "Rompe los dos brazos y le derriba. Inconsciente. Ambos brazos inutilizados."
+          },
+          "textGore": {
+            "en": "Breaks both arms and knocks him down. The impact is so devastating both humeri snap at once. The arms fold at impossible angles as the foe drops to his knees then face-first. Unconscious before hitting the ground. Four bone tips protrude from the flesh of both arms. Both arms useless.",
+            "es": "Rompe los dos brazos y le derriba. El impacto es tan devastador que ambos húmeros se parten a la vez. Los brazos se doblan en ángulos imposibles mientras el adversario cae de rodillas y luego de cara. Inconsciente antes de tocar el suelo. Cuatro puntas de hueso asoman por la carne de ambos brazos. Ambos brazos inutilizados."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 3
+          },
+          "notation": "hp=20 stunned=3"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to the side crushes vital organs. Massive internal hemorrhage.",
+            "es": "Golpe en costado que aplasta órganos vitales. Hemorragia interna masiva."
+          },
+          "textGore": {
+            "en": "Strike to the side crushes vital organs. The spleen bursts under pressure like a stomped grape. The liver cracks and internal blood spills into the abdominal cavity. Massive internal hemorrhage. The belly visibly distends as it fills with blood. The foe clutches his side as his skin turns a waxy grey.",
+            "es": "Golpe en costado que aplasta órganos vitales. El bazo explota bajo la presión como una uva pisada. El hígado se fisura y la sangre interna se derrama en la cavidad abdominal. Hemorragia interna masiva. El vientre se hincha visiblemente mientras se llena de sangre. El adversario se agarra el costado mientras su piel adquiere un tono ceroso y gris."
+          },
+          "effects": {
+            "hits": 30,
+            "outcome": "death"
+          },
+          "notation": "hp=30 outcome=death"
+        }
+      }
+    },
+    {
+      "min": 86,
+      "max": 90,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The blow knocks him down. Unconscious.",
+            "es": "El golpe le derriba. Inconsciente."
+          },
+          "textGore": {
+            "en": "The blow knocks him down. Unconscious before hitting the ground. The impact to the jaw unhinges the mandible, which hangs open grotesquely. Several blood-soaked teeth fly free. The tongue protrudes between split lips like a slab of raw meat.",
+            "es": "El golpe le derriba. Inconsciente antes de tocar el suelo. El impacto en la mandíbula le desencaja el maxilar inferior que cuelga abierto de forma grotesca. Varios dientes salen disparados ensangrentados. La lengua asoma entre labios partidos como un trozo de carne cruda."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 3,
+            "noParryRounds": 3
+          },
+          "notation": "hp=10 stunned=3 cant_stop=3"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the calf. Bones broken and tendons torn.",
+            "es": "Golpe en la pantorrilla. Huesos rotos y tendones desgarrados."
+          },
+          "textGore": {
+            "en": "Strike to the calf. The tibia and fibula snap like dry sticks. The Achilles tendon tears with a snap that sounds like a crossbow string breaking. The foot dangles by the skin alone while blood soaks the boot from within. Competent anatomical demolition.",
+            "es": "Golpe en la pantorrilla. Los huesos de la tibia y el peroné se parten como ramas secas. Los tendones de Aquiles se desgarran con un chasquido que suena a cuerda de ballesta al romperse. El pie queda colgando conectado por la piel mientras la sangre empapa la bota desde dentro. Una demolición anatómica competente."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 3,
+            "penalty": {
+              "value": -50
+            }
+          },
+          "notation": "hp=20 stunned=3 penalty=-50/perm"
+        },
+        "C": {
+          "text": {
+            "en": "Blow shatters the hip.",
+            "es": "Golpe que rompe la cadera."
+          },
+          "textGore": {
+            "en": "Blow shatters the hip. The femoral head shoots out of the acetabulum with a nauseating POP. The bone pierces the gluteus and protrudes from the flesh like a white fist. The leg shortens by three centimeters and rotates outward grotesquely.",
+            "es": "Golpe que rompe la cadera. La cabeza del fémur sale disparada de la cavidad acetabular con un POP nauseabundo. El hueso perfora el glúteo y asoma entre la carne como un puño blanco. La pierna se acorta tres centímetros y gira hacia fuera de forma grotesca."
+          },
+          "effects": {
+            "hits": 20,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -60
+            }
+          },
+          "notation": "hp=20 cant_stop=2 penalty=-60/perm"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to the abdomen. Without armor: dies in 6 rounds (vital organs).",
+            "es": "Golpe en abdomen. Sin armadura: muere en 6 asaltos (órganos vitales)."
+          },
+          "textGore": {
+            "en": "Strike to the abdomen. Without armor: the abdominal wall gives way and the intestines compress until they burst. Peritonitis will prove fatal in 6 rounds as feces mix with blood in the abdominal cavity. With armor: the impact rattles his insides without breaking skin, but internal organs protest with multiple hemorrhages. stunned=12.",
+            "es": "Golpe en abdomen. Sin armadura: la pared abdominal cede y los intestinos se comprimen hasta reventar. La peritonitis será mortal en 6 asaltos mientras las heces se mezclan con la sangre en la cavidad abdominal. Con armadura: el impacto le sacude las entrañas sin romper la piel pero los órganos internos protestan con hemorragias múltiples. stunned=12."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 12
+          },
+          "notation": "hp=20. Con armadura: stunned=12. Sin armadura: outcome=death (6 asaltos)."
+        },
+        "E": {
+          "text": {
+            "en": "Crushes the bones of the lower half of the body.",
+            "es": "Aplasta los huesos de la mitad inferior del cuerpo."
+          },
+          "textGore": {
+            "en": "Crushes the bones of the lower body. The pelvis fragments like ceramics. The legs splay at impossible angles as the crushed bones lose all structure. The sacrum pulverizes and the spine loses its lower anchor. What remains below the waist is a shapeless sack of flesh held together by skin. Magnificent in its brutality.",
+            "es": "Aplasta los huesos de la mitad inferior del cuerpo. La pelvis se fragmenta como cerámica. Las piernas se abren en ángulos imposibles mientras los huesos triturados pierden toda estructura. El sacro se pulveriza y la columna vertebral pierde su anclaje inferior. Lo que queda de cintura para abajo es un saco de carne sin forma sostenido por la piel. Magnífico en su brutalidad."
+          },
+          "effects": {
+            "hits": 50,
+            "outcome": "death"
+          },
+          "notation": "hp=50 outcome=death"
+        }
+      }
+    },
+    {
+      "min": 91,
+      "max": 95,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Blow shatters the hip. Permanent limp from now on.",
+            "es": "Golpe que rompe la cadera. A partir de ahora cojea permanentemente."
+          },
+          "textGore": {
+            "en": "Blow shatters the hip. The joint pulverizes and bone fragments embed in surrounding muscles like shrapnel. Every future movement will grind bone on bone. Permanent limp is an understatement: he'll drag that leg like a deadweight of flesh for the rest of his days. The classic texts would need updating.",
+            "es": "Golpe que rompe la cadera. La articulación se pulveriza y los fragmentos de hueso se incrustan en los músculos circundantes como metralla. Cada movimiento futuro molerá hueso contra hueso. Cojera permanente es un eufemismo: arrastrará esa pierna como un lastre de carne hasta el fin de sus días. Los textos clásicos tendrían que actualizarse."
+          },
+          "effects": {
+            "hits": 20,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": -50
+            }
+          },
+          "notation": "hp=20 cant_stop=3 penalty=-50/perm"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the top of the head. Without helm: death. With helm: coma 2 weeks.",
+            "es": "Golpe en la parte superior de la cabeza. Sin yelmo: muerte. Con yelmo: coma 2 semanas."
+          },
+          "textGore": {
+            "en": "Strike to the top of the head. Without helm: the skull caves like a clay bowl. Brain matter compresses and overflows through eyes, nose, and ears like paste from a squeezed tube. Instant death with a wet crack. With helm: coma 2 weeks as the brain swells inside a skull with no room left. If he wakes, he won't be the same.",
+            "es": "Golpe en la parte superior de la cabeza. Sin yelmo: el cráneo se hunde como un cuenco de barro. La masa cerebral se comprime y desborda por los ojos, nariz y oídos como pasta de un tubo exprimido. Muerte instantánea con un estampido húmedo. Con yelmo: coma 2 semanas mientras el cerebro se hincha dentro de un cráneo que ya no tiene espacio. Si despierta, no será el mismo."
+          },
+          "effects": {
+            "hits": 25,
+            "outcome": "death"
+          },
+          "notation": "hp=25. Con yelmo: coma 2 semanas. Sin yelmo: outcome=death."
+        },
+        "C": {
+          "text": {
+            "en": "Destroys the knee. Permanent limp from now on.",
+            "es": "Destroza la rodilla. A partir de ahora cojea permanentemente."
+          },
+          "textGore": {
+            "en": "Destroys the knee. The patella shatters into fragments that scatter inside the joint like broken glass. The cruciate ligaments tear and the menisci flatten like bloody pancakes. The leg bends laterally at 45 degrees. Permanent limp. The bards will remember that crunch.",
+            "es": "Destroza la rodilla. La rótula estalla en fragmentos que se esparcen por el interior de la articulación como cristales rotos. Los ligamentos cruzados se desgarran y los meniscos se aplanan como tortitas ensangrentadas. La pierna se dobla lateralmente formando un ángulo de 45 grados. Cojera permanente. Los bardos recordarán ese crujido."
+          },
+          "effects": {
+            "hits": 20,
+            "noParryRounds": 9,
+            "penalty": {
+              "value": -75
+            }
+          },
+          "notation": "hp=20 cant_stop=9 penalty=-75/perm"
+        },
+        "D": {
+          "text": {
+            "en": "Smashes the jaw to pieces and destroys the brain.",
+            "es": "Rompe en pedazos la mandíbula y destruye el cerebro."
+          },
+          "textGore": {
+            "en": "Smashes the jaw to pieces and destroys the brain. The mandible fragments into a dozen pieces that pierce the tongue and cheeks from within. The force continues upward through the palate directly into the brain. The brain matter becomes mush inside a skull that's still intact on the outside. The eyes burst from intracranial pressure.",
+            "es": "Rompe en pedazos la mandíbula y destruye el cerebro. El maxilar inferior se fragmenta en una docena de trozos que perforan la lengua y las mejillas desde dentro. La fuerza continúa hacia arriba, a través del paladar, directamente al cerebro. La masa encefálica se convierte en puré dentro de un cráneo que aún está intacto por fuera. Los ojos revientan por la presión intracraneal."
+          },
+          "effects": {
+            "hits": 50,
+            "outcome": "death"
+          },
+          "notation": "hp=50 outcome=death"
+        },
+        "E": {
+          "text": {
+            "en": "Bone fragments pierce the lungs. Falls to the ground. Intense agony.",
+            "es": "Trozos de hueso perforan los pulmones. Cae al suelo. Intensa agonía."
+          },
+          "textGore": {
+            "en": "Bone fragments pierce the lungs. The broken ribs become internal blades that shred pulmonary tissue like wet paper. Falls to the ground drowning in his own blood. Each death rattle produces pink bubbles that pop on his lips. The agony is intense, prolonged, and exquisitely descriptive for anatomy textbooks. Well done.",
+            "es": "Trozos de hueso perforan los pulmones. Las costillas rotas se convierten en cuchillos internos que desgarran el tejido pulmonar como papel mojado. Cae al suelo ahogándose en su propia sangre. Cada estertor produce burbujas rosadas que explotan en sus labios. La agonía es intensa, prolongada y exquisitamente descriptiva para los manuales de anatomía. Bien hecho."
+          },
+          "effects": {
+            "hits": 30,
+            "outcome": "death"
+          },
+          "notation": "hp=30 outcome=death"
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 99,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to the head. Without helm: coma 1 month. With helm: unconscious 1 day.",
+            "es": "Golpe en la cabeza. Sin yelmo: coma 1 mes. Con yelmo: inconsciente 1 día."
+          },
+          "textGore": {
+            "en": "Strike to the head. Without helm: the skull fractures along its suture lines like a roadmap of death. The brain swells and tries to escape through every crack. Coma 1 month if healers arrive in time — which they probably won't. With helm: the impact extinguishes him like a candle. Unconscious a full day with the brain inflamed inside its bone prison.",
+            "es": "Golpe en la cabeza. Sin yelmo: el cráneo se fractura siguiendo las líneas de sutura como un mapa de carreteras de la muerte. El cerebro se hincha e intenta salir por cada grieta. Coma 1 mes si los sanadores llegan a tiempo, que probablemente no. Con yelmo: el impacto le apaga como un candil. Inconsciente 1 día entero con el cerebro inflamado dentro de su prisión de hueso."
+          },
+          "effects": {
+            "hits": 20
+          },
+          "notation": "hp=20. Con yelmo: outcome=incapacitation (1 día). Sin yelmo: coma 1 mes."
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the collarbone area. Crushes the trachea. Unable to breathe or fight.",
+            "es": "Golpe en zona de la clavícula. Rompe la tráquea. Incapaz de respirar ni luchar."
+          },
+          "textGore": {
+            "en": "Strike to the collarbone area. The trachea crushes like an old parchment tube. The tracheal cartilage fragments and the rings embed in the throat from within. Unable to breathe: air whistles through the fragments but doesn't reach the lungs. Unable to fight. Unable to scream. Only the wet sound of someone drowning on dry land.",
+            "es": "Golpe en zona de la clavícula. La tráquea se aplasta como un tubo de pergamino viejo. El cartílago traqueal se fragmenta y los anillos se clavan en la garganta desde dentro. Incapaz de respirar: el aire silba entre los fragmentos pero no llega a los pulmones. Incapaz de luchar. Incapaz de gritar. Solo el sonido húmedo de alguien ahogándose en seco."
+          },
+          "effects": {
+            "hits": 25,
+            "outcome": "death"
+          },
+          "notation": "hp=25 outcome=death"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to the chest. Instant death from cerebral shock.",
+            "es": "Golpe en el pecho. Muerte instantánea por shock cerebral."
+          },
+          "textGore": {
+            "en": "Strike to the chest. The shockwave passes through ribs, lungs, heart, and continues to the brain. The brainstem disconnects like a switch. Instant death from cerebral shock. The body crumples with eyes open and an expression of absolute nothing. Clean. Surgical. Lethal.",
+            "es": "Golpe en el pecho. La onda de choque atraviesa las costillas, los pulmones, el corazón, y continúa hasta el cerebro. El tronco encefálico se desconecta como un interruptor. Muerte instantánea por shock cerebral. El cuerpo se desploma con los ojos abiertos y una expresión de absoluta nada. Limpio. Quirúrgico. Letal."
+          },
+          "effects": {
+            "hits": 50,
+            "outcome": "death"
+          },
+          "notation": "hp=50 outcome=death"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to the side. Bone fragments pierce the kidneys.",
+            "es": "Golpe en costado. Fragmentos de hueso atraviesan los riñones."
+          },
+          "textGore": {
+            "en": "Strike to the side. The ribs fragment and the shards pierce the kidneys like a volley of bone arrows. Renal arterial blood jets in spurts, soaking the entire lumbar area. The foe collapses clutching his side as blood escapes between his fingers like water through cupped hands. Renal pain is, the texts say, among the worst that exists. The texts are correct.",
+            "es": "Golpe en costado. Las costillas se fragmentan y los trozos perforan los riñones como una andanada de flechas óseas. La sangre arterial renal brota a chorros empapando toda la zona lumbar. El adversario se desploma agarrándose el costado mientras la sangre se le escapa entre los dedos como agua entre las manos. El dolor renal es, dicen los textos, de los peores que existen. Los textos tienen razón."
+          },
+          "effects": {
+            "hits": 25,
+            "outcome": "death"
+          },
+          "notation": "hp=25 outcome=death"
+        },
+        "E": {
+          "text": {
+            "en": "Crushes the skull. Instant death.",
+            "es": "Aplasta el cráneo. Muerte instantánea."
+          },
+          "textGore": {
+            "en": "Crushes the skull. The bone yields like a nutshell and brain matter scatters in a half-meter radius. Bone fragments, bloody hair, and grey matter decorate the ground like the worst mosaic ever created. Instant death. Not even the worms will find anything recognizable. Exquisite. The ancient texts did not do justice to this level of devastation.",
+            "es": "Aplasta el cráneo. El hueso cede como una cáscara de nuez y la masa cerebral se desparrama en un radio de medio metro. Fragmentos de hueso, pelo ensangrentado y materia gris decoran el suelo como el peor mosaico jamás creado. Muerte instantánea. Ni los gusanos encontrarán algo que reconocer. Exquisito. Los textos antiguos no hacían justicia a este nivel de devastación."
+          },
+          "effects": {
+            "attackerBonus": 20,
+            "outcome": "death"
+          },
+          "notation": "outcome=death bonus=20"
+        }
+      }
+    },
+    {
+      "min": 100,
+      "max": 100,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to the head. With helm: helm destroyed, unconscious 1 day. Without helm: dies in 3 rounds (skull fracture).",
+            "es": "Golpe en cabeza. Con yelmo: yelmo roto, inconsciente 1 día. Sin yelmo: muere en 3 asaltos (fractura craneal)."
+          },
+          "textGore": {
+            "en": "Strike to the head. With helm: the metal dents inward, embedding in the skull. The helm must be surgically extracted because it has become part of the bone. Unconscious 1 day with helm fragments lodged in the brain. Without helm: open skull fracture. The brain visibly pulses through the crack in the bone as blood spurts under pressure. Dies in 3 rounds with eyes open, staring at infinity.",
+            "es": "Golpe en cabeza. Con yelmo: el metal se abolla hacia dentro clavándose en el cráneo. El yelmo hay que extraerlo quirúrgicamente porque ya forma parte del hueso. Inconsciente 1 día, con fragmentos de yelmo incrustados en el cerebro. Sin yelmo: fractura craneal abierta. El cerebro pulsa visible a través de la grieta del hueso mientras la sangre brota a presión. Muere en 3 asaltos con los ojos abiertos mirando al infinito."
+          },
+          "effects": {
+            "hits": 25
+          },
+          "notation": "hp=25. Con yelmo: yelmo roto, outcome=incapacitation (1 día). Sin yelmo: outcome=death (3 asaltos)."
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the back of the neck. Paralysis from shoulders down. Permanent.",
+            "es": "Golpe en la parte posterior del cuello. Parálisis de hombros para abajo. Permanente."
+          },
+          "textGore": {
+            "en": "Strike to the back of the neck. The cervical vertebrae compress and the spinal cord is cleanly severed. The foe collapses as if his strings were cut. Paralysis from shoulders down. Permanent. The eyes blink, the mouth moves, but the body is an inert sack of flesh. Healers can keep him alive. No one can restore what you have destroyed.",
+            "es": "Golpe en la parte posterior del cuello. Las vértebras cervicales se comprimen y la médula espinal se secciona limpiamente. El adversario se desploma como si le hubiesen cortado los hilos. Parálisis de hombros para abajo. Permanente. Los ojos parpadean, la boca se mueve, pero el cuerpo es un saco de carne inerte. Los sanadores pueden mantenerle vivo. Nadie puede devolverle lo que has destruido."
+          },
+          "effects": {
+            "hits": 30,
+            "outcome": "incapacitation"
+          },
+          "notation": "hp=30 outcome=incapacitation"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to the head crushes the skull. Instant death.",
+            "es": "Golpe en la cabeza que aplasta el cráneo. Muerte instantánea."
+          },
+          "textGore": {
+            "en": "Strike to the head that crushes the skull. The bone disintegrates and brain matter becomes a pulp that spatters in a two-meter radius. The body stands for an instant with a neck stump gushing like a geyser. Then it collapses. Instant death. Well done. The bards will sing of this... if anyone has the stomach to remember it.",
+            "es": "Golpe en la cabeza que aplasta el cráneo. El hueso se desintegra y la masa cerebral se convierte en una pulpa que salpica en un radio de dos metros. El cuerpo permanece de pie un instante con un muñón de cuello que sangra como un géiser. Luego se desploma. Muerte instantánea. Bien hecho. Los bardos cantarán sobre esto... si queda alguien con estómago para recordarlo."
+          },
+          "effects": {
+            "attackerBonus": 10,
+            "outcome": "death"
+          },
+          "notation": "outcome=death bonus=10"
+        },
+        "D": {
+          "text": {
+            "en": "Massive chest trauma. Lungs and heart explode.",
+            "es": "Traumatismo en el pecho. Pulmones y corazón explotan."
+          },
+          "textGore": {
+            "en": "Massive chest trauma. The concussive force is so immense the lungs explode inside the rib cage like burst bladders. The heart, crushed between spine and sternum, detonates, spraying arterial blood under pressure through the broken ribs. The chest simultaneously caves in and splits open in an anatomical contradiction the textbooks never anticipated.",
+            "es": "Traumatismo en el pecho. La fuerza concusiva es tan inmensa que los pulmones explotan dentro de la caja torácica como vejigas reventadas. El corazón, comprimido entre la columna y el esternón, estalla salpicando sangre arterial a presión a través de las costillas rotas. El pecho se hunde y se abre simultáneamente en una contradicción anatómica que los libros no contemplaban."
+          },
+          "effects": {
+            "attackerBonus": 25,
+            "outcome": "death"
+          },
+          "notation": "outcome=death bonus=25"
+        },
+        "E": {
+          "text": {
+            "en": "Foe's skeleton vanishes entirely. What remains is a gelatinous pulp.",
+            "es": "El esqueleto del adversario desaparece por completo. Lo que queda es una pulpa gelatinosa."
+          },
+          "textGore": {
+            "en": "The foe's skeleton vanishes entirely. Every bone pulverizes simultaneously under the magical impact force. What remains is a gelatinous pulp wrapped in skin that collapses like a burst wineskin. The muscles, with no structure to support them, slide over one another forming a mound of flesh and viscera. No bones to collect. No shape to recognize. Only a trembling mass that still faintly pulses before going still. An absolute masterpiece of concussive art.",
+            "es": "El esqueleto del adversario desaparece por completo. Cada hueso se pulveriza simultáneamente bajo la fuerza del impacto mágico. Lo que queda es una pulpa gelatinosa envuelta en piel que se desploma como un odre de vino reventado. Los músculos, sin estructura que los sostenga, se deslizan unos sobre otros formando un montículo de carne y vísceras. No hay huesos que recoger. No hay forma que reconocer. Solo una masa temblorosa que aún late débilmente antes de detenerse. Obra maestra absoluta del arte concusivo."
+          },
+          "effects": {
+            "outcome": "death"
+          },
+          "notation": "outcome=death"
+        }
+      }
+    }
+  ]
+}

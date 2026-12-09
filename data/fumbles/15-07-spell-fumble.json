@@ -1,0 +1,659 @@
+{
+  "$schema": "../../schema/result-table.schema.json",
+  "id": "15.7",
+  "slug": "spell-fumble",
+  "kind": "fumble-table",
+  "category": "spell",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "15.7"
+  },
+  "name": {
+    "es": "Tabla de Fallos de los Hechizos",
+    "en": "Spell Fumble Table"
+  },
+  "affects": "caster",
+  "columns": [
+    {
+      "id": "non-offensive",
+      "label": {
+        "en": "Non-Offensive Spells",
+        "es": "Hechizos No Ofensivos"
+      }
+    },
+    {
+      "id": "offensive",
+      "label": {
+        "en": "Offensive Spells",
+        "es": "Hechizos Ofensivos"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 1,
+      "max": 20,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "A momentary lapse in concentration delays the spell by 1 round.",
+            "es": "Un fallo momentáneo de la concentración hace que la utilización del hechizo se retrase 1 asalto."
+          },
+          "textGore": {
+            "en": "A momentary lapse in concentration delays the spell by 1 round. Relax, even first-year children have bad days. Though they usually have fewer.",
+            "es": "Un fallo momentáneo de concentración retrasa el hechizo 1 asalto. Tranquilo, hasta los niños de primer año tienen días malos. Aunque ellos suelen tener menos."
+          },
+          "effects": {
+            "spellLost": false,
+            "powerPointsLost": false
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "The strain causes the caster to lose concentration. The spell is lost (but not the power points).",
+            "es": "El esfuerzo hace que el usuario pierda la concentración. El hechizo se pierde (pero no así los puntos de poder)."
+          },
+          "textGore": {
+            "en": "The strain causes you to lose concentration. The spell is lost (but not the power points). Somewhere, your master just felt a shiver of shame and doesn't know why.",
+            "es": "El esfuerzo hace que pierdas la concentración. El hechizo se pierde (pero no los puntos de poder). En algún lugar, tu maestro acaba de sentir un escalofrío de vergüenza y no sabe por qué."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": false
+          }
+        }
+      }
+    },
+    {
+      "min": 21,
+      "max": 30,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "Subconscious doubts cause the caster to lose the spell (but not the power points).",
+            "es": "Dudas subconscientes hacen que el usuario pierda el hechizo (pero no los puntos de poder)."
+          },
+          "textGore": {
+            "en": "Subconscious doubts cause you to lose the spell (but not the power points). Doubts? SERIOUSLY? If you don't even trust yourself, why should the fabric of reality trust you?",
+            "es": "Dudas subconscientes hacen que pierdas el hechizo (pero no los puntos de poder). ¿Dudas? ¿EN SERIO? Si no confías ni en ti mismo, ¿por qué debería confiar el tejido de la realidad?"
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": false
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "A brief mental lapse causes the caster to lose the spell (but not the power points). The caster has a -50 to all actions for 1 round.",
+            "es": "Un breve lapsus mental hace que el usuario pierda el hechizo (pero no los puntos de poder). El usuario tendrá un -50 a todas las acciones durante 1 asalto."
+          },
+          "textGore": {
+            "en": "A brief mental lapse causes you to lose the spell (but not the power points). -50 to all actions for 1 round. Brief lapse. That's what we're calling it now. In my day we called it 'flagrant incompetence'.",
+            "es": "Un breve lapsus mental hace que pierdas el hechizo (pero no los puntos de poder). -50 a todas las acciones durante 1 asalto. Breve lapsus. Así se llama ahora. En mis tiempos lo llamábamos 'incompetencia flagrante'."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": false,
+            "penaltyValue": -50,
+            "penaltyRounds": 1
+          }
+        }
+      }
+    },
+    {
+      "min": 31,
+      "max": 40,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "The strain causes the caster to lose the spell (but not the power points).",
+            "es": "El esfuerzo hace que el usuario pierda el hechizo (pero no los puntos de poder)."
+          },
+          "textGore": {
+            "en": "The strain causes you to lose the spell (but not the power points). The strain. THE STRAIN. It's a first-level spell. How much strain do you need exactly to fail at something this basic?",
+            "es": "El esfuerzo hace que pierdas el hechizo (pero no los puntos de poder). El esfuerzo. EL ESFUERZO. Es un hechizo de primer nivel. ¿Cuánto esfuerzo necesitas exactamente para fracasar en algo tan básico?"
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": false
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "The strain (moderate but significant) causes the caster to lose the spell (but not the power points). Stunned for 1 round.",
+            "es": "El esfuerzo (moderado, pero importante) hace que el usuario pierda el hechizo (pero no los puntos de poder). Está aturdido durante 1 asalto."
+          },
+          "textGore": {
+            "en": "The moderate but significant strain causes you to lose the spell (but not the power points). Stunned for 1 round. You stunned yourself with your own spell attempt. Say that again. Out loud. Slowly.",
+            "es": "El esfuerzo moderado pero importante hace que pierdas el hechizo (pero no los puntos de poder). Aturdido durante 1 asalto. Te has aturdido a ti mismo con tu propio intento de hechizo. Repítelo. En voz alta. Despacio."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": false,
+            "stunnedRounds": 1
+          }
+        }
+      }
+    },
+    {
+      "min": 41,
+      "max": 60,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "A moderate mental lapse causes the caster to cast an ineffective spell (power points are not lost).",
+            "es": "Un lapsus mental moderado hace que el usuario lance un hechizo no efectivo (aunque no pierde los puntos de poder)."
+          },
+          "textGore": {
+            "en": "A moderate mental lapse causes you to cast an ineffective spell (power points not lost). Technically you cast something. Technically a monkey randomly typing could also produce a sentence. Not the right one, but a sentence.",
+            "es": "Un lapsus mental moderado hace que lances un hechizo no efectivo (no pierdes los puntos de poder). Técnicamente has lanzado algo. Técnicamente un mono tecleando al azar también podría escribir una frase. No la correcta, pero una frase."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": false
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "A significant mental lapse causes the caster to cast an ineffective spell. Stunned for 1 round.",
+            "es": "Un lapsus mental importante hace que el usuario lance un hechizo no efectivo. Está aturdido durante 1 asalto."
+          },
+          "textGore": {
+            "en": "A significant mental lapse causes you to cast an ineffective spell. Stunned for 1 round. TWELVE years of academy for THIS? Your master should refund the tuition fees. With interest.",
+            "es": "Un lapsus mental importante hace que lances un hechizo no efectivo. Aturdido durante 1 asalto. ¿Doce años de academia para ESTO? Tu maestro debería devolver el dinero de la matrícula. Con intereses."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "stunnedRounds": 1
+          }
+        }
+      }
+    },
+    {
+      "min": 61,
+      "max": 80,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "A distraction causes the caster to cast a useless spell (power points are not lost). Stunned for 1 round.",
+            "es": "Una distracción hace que el usuario lance un hechizo inútil (aunque no pierde los puntos de poder). Está aturdido durante 1 asalto."
+          },
+          "textGore": {
+            "en": "A distraction causes you to cast a useless spell (power points not lost). Stunned for 1 round. A distraction? What distracted you? A butterfly? Your own shadow? The crushing weight of your mediocrity?",
+            "es": "Una distracción hace que lances un hechizo inútil (no pierdes los puntos de poder). Aturdido durante 1 asalto. ¿Una distracción? ¿Qué te distrajo? ¿Una mariposa? ¿Tu propia sombra? ¿El peso aplastante de tu mediocridad?"
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": false,
+            "stunnedRounds": 1
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "A subconscious fear causes the caster to cast an ineffective spell. Stunned for 1 round.",
+            "es": "Un miedo subconsciente hace que el usuario lance un hechizo no efectivo. Está aturdido durante 1 asalto."
+          },
+          "textGore": {
+            "en": "A subconscious fear causes you to cast an ineffective spell. Stunned for 1 round. Subconscious fear. Your subconscious knows something you don't: that you're not qualified for this. Listen to it.",
+            "es": "Un miedo subconsciente hace que lances un hechizo no efectivo. Aturdido durante 1 asalto. Miedo subconsciente. Tu subconsciente sabe algo que tú no: que no estás cualificado para esto. Escúchalo."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "stunnedRounds": 1
+          }
+        }
+      }
+    },
+    {
+      "min": 81,
+      "max": 95,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "The severe strain causes the caster to cast the spell completely incorrectly, though power points are not lost. Stunned for 2 rounds.",
+            "es": "El serio esfuerzo hace que el usuario lance el hechizo de forma totalmente incorrecta, aunque no pierde los puntos de poder. Está aturdido durante 2 asaltos."
+          },
+          "textGore": {
+            "en": "The severe strain causes you to cast the spell completely incorrectly (power points not lost). Stunned for 2 rounds. 'Completely incorrectly' is generous. What you just did resembles magic about as much as a cow resembles an eagle.",
+            "es": "El serio esfuerzo hace que lances el hechizo de forma totalmente incorrecta (no pierdes los puntos de poder). Aturdido durante 2 asaltos. 'Totalmente incorrecta' es generoso. Lo que has hecho no se parece a magia tanto como una vaca no se parece a un águila."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": false,
+            "stunnedRounds": 2
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "The extreme strain causes the caster to cast the spell completely incorrectly. The caster loses 5 hits and is stunned for 3 rounds.",
+            "es": "El importante esfuerzo hace que el usuario lance el hechizo de forma totalmente incorrecta. El usuario pierde 5 puntos de vida y está aturdido durante 3 asaltos."
+          },
+          "textGore": {
+            "en": "The extreme strain causes you to cast the spell completely incorrectly. You lose 5 hits and are stunned for 3 rounds. The arcane energy just slapped you. Literally. Magic itself has rejected you. Getting the hint?",
+            "es": "El importante esfuerzo hace que lances el hechizo de forma totalmente incorrecta. Pierdes 5 puntos de vida y estás aturdido durante 3 asaltos. La energía arcana te ha dado una bofetada. Literalmente. La magia misma te ha rechazado. ¿Captas la indirecta?"
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "hits": 5,
+            "stunnedRounds": 3
+          }
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 100,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "The caster internalizes the spell and loses 10 hits. Stunned for 12 rounds.",
+            "es": "El usuario internaliza el hechizo y pierde 10 puntos de vida. Está aturdido durante 12 asaltos."
+          },
+          "textGore": {
+            "en": "You internalize the spell and lose 10 hits. Stunned for 12 rounds. The energy that was supposed to go out stays inside you, running through your organs like a furious cat in a box. Your veins glow briefly under the skin. It hurts as much as it looks. More.",
+            "es": "Internalizas el hechizo y pierdes 10 puntos de vida. Aturdido durante 12 asaltos. La energía que debía salir se queda dentro de ti, recorriendo tus órganos como un gato furioso en una caja. Tus venas brillan brevemente bajo la piel. Duele tanto como parece. Más."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "hits": 10,
+            "stunnedRounds": 12
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "The caster internalizes the spell, losing 20 hits. Unconscious for 12 hours.",
+            "es": "El usuario internaliza el hechizo, perdiendo 20 puntos de vida. Inconsciente durante 12 horas."
+          },
+          "textGore": {
+            "en": "You internalize the spell, losing 20 hits. Unconscious for 12 hours. The offensive energy you intended for your enemy decides the nearest target is you. Your eyes roll back, blood pours from your nose, and you drop like a sack. Your enemy didn't even have to move.",
+            "es": "Internalizas el hechizo, perdiendo 20 puntos de vida. Inconsciente durante 12 horas. La energía ofensiva que pretendías lanzar a tu enemigo decide que el objetivo más cercano eres tú. Tus ojos se ponen en blanco, te sale sangre por la nariz y caes como un saco. Tu enemigo ni siquiera tuvo que moverse."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "hits": 20,
+            "outcome": "incapacitation"
+          }
+        }
+      }
+    },
+    {
+      "min": 101,
+      "max": 125,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "The spell veers off and travels to an unknown point. It produces no effect whatsoever. The caster is stunned for 3 rounds.",
+            "es": "El hechizo se desvía y viaja hasta un punto desconocido. No surte ninguna clase de efecto. El usuario está aturdido durante 3 asaltos."
+          },
+          "textGore": {
+            "en": "The spell veers off and travels to an unknown point. No effect. Stunned for 3 rounds. You cast a spell into the void. To some random location on the continent. Some farmer is going to get a very confusing surprise. Hope you're proud.",
+            "es": "El hechizo se desvía y viaja hasta un punto desconocido. Ningún efecto. Aturdido durante 3 asaltos. Has lanzado un hechizo al vacío. A algún lugar aleatorio del continente. Algún granjero se va a llevar una sorpresa muy confusa. Espero que estés orgulloso."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "stunnedRounds": 3
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "The spell veers off and strikes a point 20 feet to the right of the original target. Determine the spell's effects on the appropriate table. The caster is stunned for 1 round and loses 10 hits.",
+            "es": "El hechizo se desvía y acaba por acertar en un punto situado a 6 metros a la derecha del blanco original. Determínense los efectos del hechizo en la tabla que corresponda. El usuario está aturdido durante 1 asalto y pierde 10 puntos de vida."
+          },
+          "textGore": {
+            "en": "The spell veers off and strikes a point 20 feet to the right of the original target. Determine effects on the appropriate table. Stunned for 1 round and you lose 10 hits. Twenty feet to the right. TWENTY. Know what's twenty feet to the right? EVERYTHING EXCEPT YOUR TARGET. The blood coming from your ears is a nice additional touch.",
+            "es": "El hechizo se desvía y acierta en un punto situado a 6 metros a la derecha del blanco original. Determínense los efectos en la tabla correspondiente. Aturdido 1 asalto y pierdes 10 puntos de vida. Seis metros a la derecha. SEIS. ¿Sabes lo que hay seis metros a la derecha? TODO MENOS TU OBJETIVO. La sangre que te sale por los oídos es un bonito toque adicional."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "hits": 10,
+            "stunnedRounds": 1,
+            "spellDeviated": "6m derecha"
+          }
+        }
+      }
+    },
+    {
+      "min": 126,
+      "max": 150,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "The spell produces no effect whatsoever. The caster is confused and stunned for 4 rounds.",
+            "es": "El hechizo no surte ninguna clase de efecto. El usuario está confundido y aturdido durante 4 asaltos."
+          },
+          "textGore": {
+            "en": "The spell produces no effect whatsoever. Confused and stunned for 4 rounds. Four rounds standing there, drooling, vacant stare, while your companions fight for their lives. You're furniture. Furniture that consumes the party's resources.",
+            "es": "El hechizo no surte ninguna clase de efecto. Confundido y aturdido durante 4 asaltos. Cuatro asaltos de pie, babeando, con la mirada perdida, mientras tus compañeros luchan por sus vidas. Eres un mueble. Un mueble que consume recursos del grupo."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "stunnedRounds": 4
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "The spell veers off and strikes a point 20 feet to the left of the original target. Determine the spell's effects on the appropriate table. The caster is stunned for 2 rounds and loses 5 hits.",
+            "es": "El hechizo se desvía y acaba por acertar en un punto situado a 6 metros a la izquierda del blanco original. Determínense los efectos del hechizo en la tabla que corresponda. El usuario está aturdido durante 2 asaltos y pierde 5 puntos de vida."
+          },
+          "textGore": {
+            "en": "The spell veers 20 feet to the left of the original target. Determine effects on the appropriate table. Stunned for 2 rounds and you lose 5 hits. Left this time. You're not even consistent in your failures. Blood drips from your chin as you stare in confusion at where your professional dignity went.",
+            "es": "El hechizo se desvía 6 metros a la izquierda del blanco original. Determínense efectos en tabla correspondiente. Aturdido 2 asaltos y pierdes 5 puntos de vida. Izquierda esta vez. Ni siquiera eres consistente en tus fracasos. La sangre te gotea por la barbilla mientras miras confuso dónde ha ido a parar tu dignidad profesional."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "hits": 5,
+            "stunnedRounds": 2,
+            "spellDeviated": "6m izquierda"
+          }
+        }
+      }
+    },
+    {
+      "min": 151,
+      "max": 175,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "The extreme strain brings serious consequences upon the caster. The spell is cast completely incorrectly; the caster loses 5 hits and is stunned for 6 rounds.",
+            "es": "El importante esfuerzo acarrea consecuencias serias al usuario. El hechizo es realizado de forma totalmente incorrecta; el usuario pierde 5 puntos de vida y está aturdido durante 6 asaltos."
+          },
+          "textGore": {
+            "en": "The spell is cast completely incorrectly. You lose 5 hits and are stunned for 6 rounds. The poorly channeled energy splits the skin on your hands, which bleed copiously. Six rounds staring at your palms while blood drips and you wonder at exactly which point your life took this turn.",
+            "es": "El hechizo se lanza de forma totalmente incorrecta. Pierdes 5 puntos de vida y estás aturdido durante 6 asaltos. La energía mal canalizada te abre grietas en la piel de las manos, que sangran copiosamente. Seis asaltos mirándote las palmas mientras la sangre gotea y te preguntas en qué momento exacto tu vida tomó este rumbo."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "hits": 5,
+            "stunnedRounds": 6
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "The spell veers off and is sent in the opposite direction. The caster suffers a mental collapse, loses 25 hits, and can do nothing for 6 hours.",
+            "es": "El hechizo se desvía y es enviado en dirección contraria a la deseada. El usuario sufre un colapso mental, pierde 25 puntos de vida y no puede hacer nada durante 6 horas."
+          },
+          "textGore": {
+            "en": "The spell veers in the opposite direction. Mental collapse, you lose 25 hits and can do nothing for 6 hours. The OPPOSITE direction. You attacked the nothing behind you. The effort bursts capillaries across your face, which now resembles an eggplant. Blood comes from your eyes. Literally. Six hours on the ground, soaked in your own blood, being a liability.",
+            "es": "El hechizo se desvía en dirección contraria a la deseada. Colapso mental, pierdes 25 puntos de vida y no puedes hacer nada durante 6 horas. Dirección CONTRARIA. Has atacado la nada detrás de ti. Y el esfuerzo te ha reventado capilares por toda la cara, que ahora parece una berenjena. La sangre te sale por los ojos. Literal. Seis horas tirado en el suelo, empapado en tu propia sangre, siendo un estorbo."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "hits": 25,
+            "outcome": "incapacitation",
+            "spellDeviated": "dirección contraria"
+          }
+        }
+      }
+    },
+    {
+      "min": 176,
+      "max": 185,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "The caster internalizes the spell and loses 8 hits, falls to the ground, and can do nothing for 6 hours.",
+            "es": "El usuario internaliza el hechizo y pierde 8 puntos de vida, cae al suelo y no puede hacer nada durante 6 horas."
+          },
+          "textGore": {
+            "en": "You internalize the spell. You lose 8 hits, fall to the ground, and can do nothing for 6 hours. The magic stays inside and starts slow-cooking your organs. You vomit a blackish liquid that smells of burnt ozone. You soil yourself. Six hours in fetal position in a puddle of your own fluids. Memorable.",
+            "es": "Internalizas el hechizo. Pierdes 8 puntos de vida, caes al suelo y no puedes hacer nada durante 6 horas. La magia se queda dentro y empieza a cocinar tus órganos a fuego lento. Vomitas un líquido negruzco que huele a ozono quemado. Te orinas encima. Seis horas en posición fetal en un charco de tus propios fluidos. Memorable."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "hits": 8,
+            "outcome": "incapacitation"
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "The caster internalizes the spell, losing 30 hits and suffering severe nerve damage to the brain. Loses all spell casting abilities for 1 week and can only perform at 50% of normal activity for 3 months (or until nerves are healed, whichever comes first).",
+            "es": "El usuario internaliza el hechizo, perdiendo 30 puntos de vida y sufriendo lesiones nerviosas importantes en el cerebro. Pierde todas las capacidades de utilización de hechizos durante 1 semana y sólo puede realizar el 50% de su actividad normal durante 3 meses (o hasta que sus nervios sean curados, lo que ocurra antes)."
+          },
+          "textGore": {
+            "en": "You internalize the spell. You lose 30 hits and suffer severe brain nerve damage. You lose all spell casting abilities for 1 week and can only perform at 50% of normal activity for 3 months (or until nerves are healed). The offensive energy fries your synaptic connections. You literally smell burnt. The blood coming from your nose, eyes, and ears has bubbles. BUBBLES. Your brain is boiling. Three months slurring and drooling like a drunk. Your professional reputation, what was left of it, just died.",
+            "es": "Internalizas el hechizo. Pierdes 30 puntos de vida y sufres lesiones nerviosas graves en el cerebro. Pierdes toda capacidad de lanzar hechizos durante 1 semana y solo puedes realizar el 50% de actividad normal durante 3 meses (o hasta curación de nervios). La energía ofensiva te fríe las conexiones sinápticas. Literalmente hueles a quemado. La sangre que te sale por nariz, ojos y oídos tiene burbujas. BURBUJAS. Tu cerebro está hirviendo. Tres meses babeando y arrastrando las palabras como un borracho. Tu reputación profesional, la que te quedaba, acaba de morir."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "hits": 30
+          }
+        }
+      }
+    },
+    {
+      "min": 186,
+      "max": 191,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "The caster internalizes the spell and loses 10 hits, falls to the ground, and can do nothing for 6 hours.",
+            "es": "El usuario internaliza el hechizo y pierde 10 puntos de vida, cae al suelo y no puede hacer nada durante 6 horas."
+          },
+          "textGore": {
+            "en": "You internalize the spell. You lose 10 hits, fall to the ground, and can do nothing for 6 hours. The energy courses through your guts like broken glass. You vomit blood with fragments of something you hoped wasn't stomach tissue. It is. The veins in your arms visibly blacken under the skin. Six hours of agony.",
+            "es": "Internalizas el hechizo. Pierdes 10 puntos de vida, caes al suelo y no puedes hacer nada durante 6 horas. La energía te recorre las entrañas como cristales rotos. Vomitas sangre con fragmentos de algo que esperabas que no fuera tejido de estómago. Lo es. Las venas de tus brazos se ennegrecen visiblemente bajo la piel. Seis horas de agonía."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "hits": 10,
+            "outcome": "incapacitation"
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "The caster internalizes the spell, losing 35 hits and all spell casting abilities for 2 weeks; additionally, the caster is in a coma for 1 week.",
+            "es": "El usuario internaliza el hechizo, perdiendo 35 puntos de vida y todas las capacidades de utilización de los hechizos durante 2 semanas; además, estará en coma durante 1 semana."
+          },
+          "textGore": {
+            "en": "You internalize the spell. You lose 35 hits and all spell casting abilities for 2 weeks. Coma for 1 week. The offensive magic internalizes and DETONATES inside you. Your eyes go completely red as the vessels burst. Your skin cracks at the joints, oozing a fluid that glows with arcane residue. A week in a coma, tube-fed, body covered in internal burns nobody can see but everyone can smell. The stench of arcane-cooked flesh won't leave you for weeks.",
+            "es": "Internalizas el hechizo. Pierdes 35 puntos de vida y toda capacidad de lanzar hechizos durante 2 semanas. Coma durante 1 semana. La magia ofensiva se internaliza y DETONA dentro de ti. Tus ojos se ponen completamente rojos cuando los vasos explotan. La piel se te agrieta en las articulaciones, supurando un fluido que brilla con residuo arcano. Una semana en coma, alimentado por tubos, con el cuerpo cubierto de quemaduras internas que nadie puede ver pero todos pueden oler. El hedor a carne arcana cocida no se te quitará en semanas."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "hits": 35,
+            "spellCapacityLost": "2 semanas",
+            "outcome": "incapacitation"
+          }
+        }
+      }
+    },
+    {
+      "min": 192,
+      "max": 195,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "The caster's nervous system is disrupted; loses 25 hits and is unconscious for 12 hours. The caster loses all spell casting abilities for 4 weeks.",
+            "es": "El sistema nervioso del usuario se altera; pierde 25 puntos de vida y está inconsciente durante 12 horas. El usuario pierde todas sus capacidades de utilización de hechizos durante 4 semanas."
+          },
+          "textGore": {
+            "en": "Your nervous system is disrupted. You lose 25 hits and are unconscious for 12 hours. You lose all spell casting abilities for 4 weeks. Your nerves start firing randomly: limbs jerk in violent spasms, you break two teeth biting your tongue with convulsive force. Blood and foam mix in your mouth. Twelve hours of intermittent convulsions. Four weeks unable to touch magic. Your body learned a lesson. Let's hope your brain did too.",
+            "es": "Tu sistema nervioso se altera. Pierdes 25 puntos de vida e inconsciente durante 12 horas. Pierdes toda capacidad de lanzar hechizos durante 4 semanas. Los nervios empiezan a dispararse aleatoriamente: tus extremidades se sacuden en espasmos violentos, te rompes dos dientes al morderte la lengua con fuerza convulsiva. La sangre y la espuma se mezclan en tu boca. Doce horas de convulsiones intermitentes. Cuatro semanas sin poder tocar la magia. Tu cuerpo ha aprendido una lección. Ojalá tu cerebro también."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "hits": 25,
+            "outcome": "incapacitation"
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "The caster suffers a massive stroke, loses 50 hits, and is in a coma for one month, after which the caster regains consciousness but dies three hours later.",
+            "es": "El usuario sufre un ataque masivo de apoplejía, pierde 50 puntos de vida y está en coma durante un mes, transcurrido el cual el usuario recupera la consciencia pero muere tres horas después."
+          },
+          "textGore": {
+            "en": "You suffer a massive stroke. You lose 50 hits and fall into a coma for one month, after which you regain consciousness but die three hours later. Fifty hits. FIFTY. The cerebral hemorrhage is so severe that blood comes from every orifice in your face simultaneously. A month in a coma while your brain slowly rots. And when you wake, you only have time to see the horrified faces around you before the second stroke finishes the job. Three hours of lucidity to contemplate your final failure.",
+            "es": "Sufres un ataque masivo de apoplejía. Pierdes 50 puntos de vida y entras en coma durante un mes, tras el cual recuperas la consciencia pero mueres tres horas después. Cincuenta puntos. CINCUENTA. El derrame cerebral es tan severo que la sangre te sale por todos los orificios de la cara simultáneamente. Un mes en coma mientras tu cerebro se pudre lentamente. Y cuando despiertas, solo tienes tiempo para ver las caras horrorizadas de quienes te rodean antes de que el segundo derrame termine el trabajo. Tres horas de lucidez para contemplar tu fracaso final."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "hits": 50,
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 196,
+      "max": 200,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "The caster suffers a minor stroke. Loses all spell casting abilities for 2 weeks, loses 20 hits, and can only perform at 50% of normal activity for 3 days.",
+            "es": "El usuario sufre un ataque leve de apoplejía. Pierde todas las capacidades de utilización de hechizos durante 2 semanas, pierde 20 puntos de vida y durante 3 días sólo puede realizar el 50% de su actividad normal."
+          },
+          "textGore": {
+            "en": "You suffer a minor stroke. You lose all spell casting abilities for 2 weeks, 20 hits, and can only perform at 50% of normal activity for 3 days. 'Minor,' they say. Half your face goes slack, the left eye stares at nothing, and you drool from the corner of your mouth. The coagulated blood from your nose forms a crust you'll spend days picking off. Minor. Sure.",
+            "es": "Sufres un ataque leve de apoplejía. Pierdes toda capacidad de lanzar hechizos durante 2 semanas, 20 puntos de vida, y durante 3 días solo puedes realizar el 50% de actividad normal. 'Leve', dicen. La mitad de tu cara se paraliza, el ojo izquierdo se queda fijo mirando a la nada, y babeas por la comisura. La sangre coagulada que te sale por la nariz forma una costra que tardarás días en quitarte. Leve. Claro."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "hits": 20
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "The caster suffers a severe stroke and is paralyzed from the waist down.",
+            "es": "El usuario sufre un ataque grave de apoplejía y queda paralizado de cintura para abajo."
+          },
+          "textGore": {
+            "en": "You suffer a severe stroke and are paralyzed from the waist down. Permanently. The magic you intended to destroy your enemy with destroys your own spinal cord. You feel control abandon your legs forever, like water emptying from a vessel. The incontinence is immediate. The puddle forming beneath you is the period at the end of your adventuring career. The entire academy watches. No one says a word. There's nothing to say.",
+            "es": "Sufres un ataque grave de apoplejía y quedas paralizado de cintura para abajo. Permanentemente. La magia que pretendías usar para destruir a tu enemigo destroza tu propia médula espinal. Sientes cómo el control abandona tus piernas para siempre, como agua vaciándose de un recipiente. La incontinencia es inmediata. El charco que se forma bajo ti es el punto final de tu carrera como aventurero. Toda la academia observa. Nadie dice nada. No hay nada que decir."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "outcome": "incapacitation"
+          }
+        }
+      }
+    },
+    {
+      "min": 201,
+      "max": 250,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "The caster internalizes the spell, loses all spell casting abilities for 3 weeks, loses 20 hits, and is unconscious for 9 hours.",
+            "es": "El usuario internaliza el hechizo, pierde todas las capacidades de utilización de hechizos durante 3 semanas, pierde 20 puntos de vida y está inconsciente durante 9 horas."
+          },
+          "textGore": {
+            "en": "You internalize the spell. You lose all spell casting abilities for 3 weeks, 20 hits, and are unconscious for 9 hours. The magic stays inside and starts looking for exits wherever it can. Your fingernails turn black and several fall off. Your skin peels off in plates where energy accumulates. Nine hours unconscious while your body tries to expel the magic through your pores: you sweat an iridescent, foul-smelling fluid. Three weeks unable to cast even a pathetic card trick.",
+            "es": "Internalizas el hechizo. Pierdes toda capacidad de lanzar hechizos durante 3 semanas, 20 puntos de vida e inconsciente durante 9 horas. La magia se queda dentro y empieza a buscar salida por donde puede. Las uñas se te ponen negras y varias se caen. La piel se te descama en placas en las zonas donde la energía se acumula. Nueve horas inconsciente mientras tu cuerpo intenta expulsar la magia a través de los poros: sudas un fluido iridiscente y apestoso. Tres semanas sin poder lanzar ni un triste truco de cartas."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "hits": 20,
+            "outcome": "incapacitation"
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "The caster internalizes the spell, loses all spell casting abilities for 3 weeks (plus 40 hits), and is in a coma for 3 weeks.",
+            "es": "El usuario internaliza el hechizo, pierde todas las capacidades de utilización de hechizos durante 3 semanas (además de 40 puntos de vida) y está en coma durante 3 semanas."
+          },
+          "textGore": {
+            "en": "You internalize the spell. You lose all spell casting abilities for 3 weeks, 40 hits, and fall into a coma for 3 weeks. Forty hits of INTERNAL damage. The offensive energy destroys you from within like a caged animal. You vomit black blood with tissue fragments no healer wants to identify. Three weeks in a coma, losing hair in clumps, with permanently blackened arm veins. When you wake, if you wake, you won't recognize your own reflection.",
+            "es": "Internalizas el hechizo. Pierdes toda capacidad de lanzar hechizos durante 3 semanas, 40 puntos de vida, y entras en coma durante 3 semanas. Cuarenta puntos de daño INTERNO. La energía ofensiva te destroza por dentro como un animal enjaulado. Vomitas sangre negra con fragmentos de tejido que ningún sanador quiere identificar. Tres semanas en coma, perdiendo pelo a mechones, con las venas de los brazos permanentemente ennegrecidas. Cuando despiertes, si despiertas, no reconocerás tu propio reflejo."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "hits": 40,
+            "outcome": "incapacitation"
+          }
+        }
+      }
+    },
+    {
+      "min": 251,
+      "max": 300,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "Disruption of the caster's nervous system. Stunned for 12 rounds and permanently loses the ability to cast that spell (may relearn it after 1 year has passed).",
+            "es": "Alteración del sistema nervioso del usuario. Está aturdido durante 12 asaltos y pierde toda la capacidad de utilización de ese hechizo (que lo podrá volver a aprender una vez haya transcurrido 1 año)."
+          },
+          "textGore": {
+            "en": "Nervous system disruption. Stunned for 12 rounds and you permanently lose the ability to cast that spell (may relearn it after 1 year). Your brain decides that specific spell is poison and excises it from your memory with the delicacy of a butcher. Convulsions, nosebleed, a scream you don't recognize as your own. When you stop trembling, the knowledge is gone. A year to relearn what an academy child takes weeks to master. If you have the dignity to try.",
+            "es": "Alteración del sistema nervioso. Aturdido durante 12 asaltos y pierdes permanentemente la capacidad de lanzar ese hechizo (podrás reaprenderlo tras 1 año). Tu cerebro decide que ese hechizo específico es veneno y lo elimina de tu memoria con la delicadeza de un carnicero. Convulsiones, sangrado nasal, un grito que no reconoces como tuyo. Cuando paras de temblar, ese conocimiento se ha ido. Un año para reaprender lo que un niño de academia tarda semanas. Si es que tienes la dignidad de intentarlo."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "stunnedRounds": 12
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "A severe disruption of the nervous system causes the caster to cast the spell completely incorrectly; loses all spell casting abilities for 3 months.",
+            "es": "Una alteración grave del sistema nervioso hace que el usuario lance el hechizo de forma totalmente incorrecta; pierde todas las capacidades de utilización de hechizos durante 3 meses."
+          },
+          "textGore": {
+            "en": "Severe nervous system disruption. You cast the spell completely incorrectly. You lose all spell casting abilities for 3 months. The arcane energy courses through your nervous system like liquid acid. Every nerve in your body fires simultaneously: the pain is indescribable. You collapse screaming as your muscles contract with such force that two joints dislocate. Three months. Three months unable to touch magic. Three months to reflect on every decision that brought you to this moment.",
+            "es": "Alteración grave del sistema nervioso. Lanzas el hechizo de forma totalmente incorrecta. Pierdes toda capacidad de lanzar hechizos durante 3 meses. La energía arcana te recorre el sistema nervioso como ácido líquido. Cada nervio de tu cuerpo se dispara simultáneamente: el dolor es indescriptible. Te desplomas gritando mientras tus músculos se contraen con tal fuerza que se te dislocan dos articulaciones. Tres meses. Tres meses sin poder tocar la magia. Tres meses para reflexionar sobre cada decisión que te trajo hasta este momento."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true
+          }
+        }
+      }
+    },
+    {
+      "min": 301,
+      "max": null,
+      "results": {
+        "non-offensive": {
+          "text": {
+            "en": "The caster suffers a severe stroke and is in a coma for 3 months.",
+            "es": "El usuario sufre un ataque grave de apoplejía y está en coma durante 3 meses."
+          },
+          "textGore": {
+            "en": "You suffer a severe stroke. Coma for 3 months. The cerebral hemorrhage is so massive that blood comes from your eyes like red tears. Your body convulses one final time and goes still. Three months in a coma, tube-fed, cleaned by others, reduced to a breathing vegetable. If you wake, and that's a generous 'if,' there will be parts of you that never come back. But hey, at least you didn't lose the power points.",
+            "es": "Sufres un ataque grave de apoplejía. Coma durante 3 meses. El derrame cerebral es tan masivo que la sangre te sale por los ojos como lágrimas rojas. Tu cuerpo se convulsiona una última vez y luego queda inmóvil. Tres meses en coma, alimentado por tubos, limpiado por otros, convertido en un vegetal que respira. Si despiertas, y eso es un 'si' generoso, habrá partes de ti que nunca volverán. Pero oye, al menos no perdiste los puntos de poder."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "outcome": "incapacitation"
+          }
+        },
+        "offensive": {
+          "text": {
+            "en": "Massive internalization of power. Brain death. The caster dies instantly.",
+            "es": "Internalización masiva de poder. Muerte cerebral. El usuario muere en el acto."
+          },
+          "textGore": {
+            "en": "Massive internalization of power. Brain death. You die instantly. All the offensive energy you intended to channel against your enemy stays inside your skull and DETONATES. Your head doesn't explode — that would be merciful. Instead, your eyes melt in their sockets, the blood boils in your neck veins, and you collapse with an expression of surprise permanently frozen on your charred face. Your body smokes. It smells of burnt hair and misdirected ambition. Somewhere, a registrar writes your name on the 'terminal failures of the year' list. You're not the first. You won't be the last. But you'll make an excellent example in the first-year lectures.",
+            "es": "Internalización masiva de poder. Muerte cerebral. Mueres en el acto. Toda la energía ofensiva que pretendías canalizar contra tu enemigo se queda dentro de tu cráneo y DETONA. Tu cabeza no explota, eso sería misericordioso. En su lugar, tus ojos se derriten en sus cuencas, la sangre te hierve en las venas del cuello, y te desplomas con una expresión de sorpresa congelada permanentemente en tu rostro chamuscado. Tu cuerpo humea. Huele a pelo quemado y ambición mal dirigida. En algún lugar, un registrador anota tu nombre en la lista de 'fracasos terminales del año'. No eres el primero. No serás el último. Pero serás un ejemplo excelente en las clases de primer año."
+          },
+          "effects": {
+            "spellLost": true,
+            "powerPointsLost": true,
+            "outcome": "death"
+          }
+        }
+      }
+    }
+  ]
+}

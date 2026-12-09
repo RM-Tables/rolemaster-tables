@@ -1,0 +1,1500 @@
+{
+  "$schema": "../../../schema/result-table.schema.json",
+  "id": "4.8",
+  "slug": "grapple",
+  "kind": "critical-table",
+  "category": "physical",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "4.8"
+  },
+  "name": {
+    "es": "Presa",
+    "en": "Grapple"
+  },
+  "columns": [
+    {
+      "id": "A",
+      "label": {
+        "en": "A",
+        "es": "A"
+      }
+    },
+    {
+      "id": "B",
+      "label": {
+        "en": "B",
+        "es": "B"
+      }
+    },
+    {
+      "id": "C",
+      "label": {
+        "en": "C",
+        "es": "C"
+      }
+    },
+    {
+      "id": "D",
+      "label": {
+        "en": "D",
+        "es": "D"
+      }
+    },
+    {
+      "id": "E",
+      "label": {
+        "en": "E",
+        "es": "E"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 1,
+      "max": 5,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe slips away like the wind.",
+            "es": "Tu enemigo se escabulle como el viento."
+          },
+          "textGore": {
+            "es": "Se escabulle como el viento. Tú te quedas abrazando el aire. Patético no es suficiente palabra."
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Your attack falls short.",
+            "es": "Tu ataque se queda corto."
+          },
+          "textGore": {
+            "es": "Corto. Te has quedado corto. Como en todo lo demás."
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Your fingers leave an ugly scratch.",
+            "es": "Tus dedos dejan una fea herida."
+          },
+          "textGore": {
+            "es": "Tus dedos araña dejan una herida. Pequeña. Insignificante. Igual que tú."
+          },
+          "effects": {
+            "hits": 1
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You jab him with your elbow before losing your grip.",
+            "es": "Le metes un poco el codo antes de que pierdas el agarre."
+          },
+          "textGore": {
+            "es": "Le clavas el codo antes de perder el agarre. Dos puntos de daño. Es algo."
+          },
+          "effects": {
+            "hits": 2
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You grab a lock of your foe's hair. It breaks off.",
+            "es": "Agarras un mechón de pelo de tu enemigo. Se rompe."
+          },
+          "textGore": {
+            "es": "Le arrancas un mechón de pelo. Se rompe. Tres puntos de daño y un mechón de pelo. Glorioso."
+          },
+          "effects": {
+            "hits": 3
+          }
+        }
+      }
+    },
+    {
+      "min": 6,
+      "max": 10,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You grab your foe's arm. Oops. Try again.",
+            "es": "Agarras el brazo de tu enemigo. Oops. Inténtalo de nuevo."
+          },
+          "textGore": {
+            "es": "Agarras el brazo. Lo sueltas. El brazo sigue donde estaba. Tú también."
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Your grip fails.",
+            "es": "Tu agarre falla."
+          },
+          "textGore": {
+            "es": "El agarre falla. Como tú. Consistentemente."
+          },
+          "effects": {
+            "hits": 2
+          }
+        },
+        "C": {
+          "text": {
+            "en": "You seize your foe but he escapes. You have initiative.",
+            "es": "Apresas a tu enemigo pero se escapa. Tienes la iniciativa."
+          },
+          "textGore": {
+            "es": "Lo apressas un momento pero se escapa. Al menos tienes la iniciativa. Es todo lo que tienes."
+          },
+          "effects": {
+            "hits": 3
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You are not at your best.",
+            "es": "No estás en tu mejor momento."
+          },
+          "textGore": {
+            "es": "No estás en tu mejor momento. Cuatro puntos de daño de un día malo."
+          },
+          "effects": {
+            "hits": 4
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You have initiative next round.",
+            "es": "Tienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "es": "La iniciativa es tuya. Y cinco puntos de daño. Para ser un agarre fallido, no está mal."
+          },
+          "effects": {
+            "hits": 5
+          }
+        }
+      }
+    },
+    {
+      "min": 11,
+      "max": 15,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You prevent your foe from assuming a combat stance. You have initiative.",
+            "es": "Impides que tu enemigo coja posición de combate. Tienes la iniciativa."
+          },
+          "textGore": {
+            "es": "Le impides posicionarse. Sin daño pero sin posición. La mitad de la batalla es el control."
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Your foe bumps into you before you can grab him. Minor bruise.",
+            "es": "Tu enemigo choca contra ti antes de que puedas cogerlo. Pequeña magulladura."
+          },
+          "textGore": {
+            "es": "Choca contra ti antes de que puedas cogerlo. La magulladura es suya pero el error fue tuyo."
+          },
+          "effects": {
+            "hits": 2
+          }
+        },
+        "C": {
+          "text": {
+            "en": "You get a good hold on your foe, but he slips free easily. You have initiative.",
+            "es": "Tu puedes coger bien a tu enemigo, que se escabulle con facilidad. Tienes la iniciativa."
+          },
+          "textGore": {
+            "es": "Lo coges, se escabulle. Cuatro puntos y la iniciativa. La serpiente se escapa pero herida."
+          },
+          "effects": {
+            "hits": 4
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You grab your foe's head. If he has a helm, you spin it around. If not, you gain initiative.",
+            "es": "Agarras la cabeza de tu enemigo. Si tiene yelmo, le das la vuelta. Si no, ganas la iniciativa."
+          },
+          "textGore": {
+            "es": "Sin yelmo: solo iniciativa. Con yelmo: aturdido un momento. La cabeza girada nunca es buena noticia."
+          },
+          "effects": {
+            "ifArmored": {
+              "stunnedRounds": 1
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Unconvincing attack but your foe grows worried. He falls back.",
+            "es": "Ataque poco convincente pero tu enemigo se preocupa. Retrocede."
+          },
+          "textGore": {
+            "es": "Se preocupa y retrocede. Seis puntos y debe parar. El miedo es también un arma."
+          },
+          "effects": {
+            "hits": 6,
+            "mustParryRounds": 1
+          }
+        }
+      }
+    },
+    {
+      "min": 16,
+      "max": 20,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe breaks free of a weak hold. You have initiative next round.",
+            "es": "Tu enemigo se libera de un agarre débil. Tienes la iniciativa del próximo asalto."
+          },
+          "textGore": {
+            "es": "Se libera de tu agarre débil. La iniciativa es tuya como consuelo."
+          }
+        },
+        "B": {
+          "text": {
+            "en": "You grab your foe and land a light punch. He thinks you are dangerous.",
+            "es": "Agarras a tu enemigo y le das un leve puñetazo. Piensa que eres peligroso."
+          },
+          "textGore": {
+            "es": "Un puñetazo leve junto al agarre. Debe parar. Piensa que eres peligroso. Por ahora solo lo pareces."
+          },
+          "effects": {
+            "mustParryRounds": 1
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Your foe recovers and continues defending, thrusting at your feet.",
+            "es": "Tu enemigo se recupera y continúa defendiéndose lanzando una estocada a tus pies."
+          },
+          "textGore": {
+            "es": "Lanza una estocada a tus pies mientras se libera. Debe parar un momento. El intercambio es tuyo."
+          },
+          "effects": {
+            "mustParryRounds": 1
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You shove your foe, throwing him off balance. You have initiative for the next 2 rounds.",
+            "es": "Empujas a tu enemigo, desequilibrándolo. Tienes la iniciativa de los 2 asaltos siguientes."
+          },
+          "textGore": {
+            "es": "Lo desequilibras. La iniciativa dos asaltos. Sin daño pero sin equilibrio tampoco."
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Hard strike that passes close to the head. His attempt to evade proves fruitless.",
+            "es": "Impacto fuerte que pasa cerca de la cabeza. Su intento de evitarlo no tiene fruto."
+          },
+          "textGore": {
+            "es": "El impacto roza la cabeza. Aturdido un momento. El cráneo ha estado a centímetros."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1
+          }
+        }
+      }
+    },
+    {
+      "min": 21,
+      "max": 35,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You nearly grab your foe's arm, but he avoids the mistake. You gain initiative next round.",
+            "es": "Casi logras agarrar el brazo de tu enemigo, pero evita su error. Obtienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "es": "Casi le agarras el brazo. La iniciativa como premio de consolación."
+          },
+          "effects": {
+            "hits": 3
+          }
+        },
+        "B": {
+          "text": {
+            "en": "You grab the shield arm. A strike at your head forces you away from him. Your foe keeps his distance.",
+            "es": "Agarras el brazo del escudo. Un ataque contra tu cabeza hace que te alejes de él. Tu enemigo mantiene las distancias."
+          },
+          "textGore": {
+            "es": "Le agarras el brazo del escudo. Un contraataque en la cabeza te hace retroceder. Must_stop con -20."
+          },
+          "effects": {
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -20,
+              "rounds": "mustParry"
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "You collide with your foe. You send him stumbling back 5 feet. Better than you expected.",
+            "es": "Colisionas con tu enemigo. Lo envías a 1,5 metros tropezando. Ha sido mejor de lo que esperabas."
+          },
+          "textGore": {
+            "es": "La colisión lo envía 1,5 metros tropezando. Aturdido. El cuerpo contra el cuerpo tiene sus ventajas."
+          },
+          "effects": {
+            "hits": 2,
+            "stunnedRounds": 1
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Forceful but poorly positioned. Your foe bounces off your hold. He seems not to recognize you.",
+            "es": "Con fuerza pero mal situado. Tu enemigo rebota de tu presa. Parece como si no te reconociese."
+          },
+          "textGore": {
+            "es": "Mal situado pero con fuerza. Aturdido un momento. Rebota como si no te reconociese. Porque no puede verlo venir."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1
+          }
+        },
+        "E": {
+          "text": {
+            "en": "An uncoordinated and unlucky attack allows your foe to escape the hold. You have initiative for the next 2 rounds.",
+            "es": "Un ataque sin coordinación y con poca fortuna permite que tu enemigo escape de la presa. Tienes la iniciativa de los 2 asaltos siguientes."
+          },
+          "textGore": {
+            "es": "La presa se escapa pero la iniciativa dos asaltos es tuya. Mal coordinado pero útil."
+          },
+          "effects": {
+            "stunnedRounds": 1
+          }
+        }
+      }
+    },
+    {
+      "min": 36,
+      "max": 45,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Hold on the lower back. Your foe sees your attack and braces for your next move.",
+            "es": "Presa en la parte baja de la espalda. Tu enemigo ve tu ataque y se prepara para tu próximo movimiento."
+          },
+          "textGore": {
+            "es": "Presa baja en la espalda. Ve el ataque venir. Debe parar. El elemento sorpresa se ha evaporado."
+          },
+          "effects": {
+            "mustParryRounds": 1
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Your hold fails but you manage to shove him off balance. You have initiative.",
+            "es": "Tu presa falla pero logras empujarle y desequilibrarle. Tienes la iniciativa."
+          },
+          "textGore": {
+            "es": "La presa falla pero el empujón desequilibra. Must_stop. La iniciativa también."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 1
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Your attack is quite comical as you desperately claw for a grip before finally getting one. The scratches take their toll.",
+            "es": "Tu ataque es muy cómico ya que intentas agarrarte a toda costa al fin conseguirlo. Al final los arañazos tienen su efecto."
+          },
+          "textGore": {
+            "es": "Los arañazos son cómicos pero funcionan. Aturdido y sin poder parar. La vergüenza no duele pero los arañazos sí."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Strike to the shield arm. If he has no shield, you immobilize it for 6 rounds.",
+            "es": "Golpe en el brazo del escudo. Si no tiene escudo, se lo inmovilizas durante 6 asaltos."
+          },
+          "textGore": {
+            "es": "Sin escudo: brazo inmovilizado. Con escudo: cinco puntos. El brazo inmovilizado no agarra bien."
+          },
+          "effects": {
+            "ifArmored": {
+              "hits": 5
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Attack to the upper leg. Your foe twists to break free, disorienting himself in the attempt. It takes him a while to locate you.",
+            "es": "Ataque en la parte superior de la pierna. Tu enemigo gira para liberarse, desorientándose en el intento. Tarda un rato en localizarte."
+          },
+          "textGore": {
+            "es": "Gira para liberarse de la pierna. Aturdido y sin poder parar. La desorientación del giro es tuya."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          }
+        }
+      }
+    },
+    {
+      "min": 46,
+      "max": 50,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You pin your foe's weapon arm. He wrenches violently free and assumes a defensive stance.",
+            "es": "Inmovilizas el brazo del arma de tu enemigo. Tu enemigo se separa violentamente de ti y adopta una posición defensiva."
+          },
+          "textGore": {
+            "es": "Brazo del arma inmovilizado. Se separa violentamente. Must_stop. La violencia del escape le cuesta."
+          },
+          "effects": {
+            "mustParryRounds": 1
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Your foe breaks free of your hold, though he struggles to recover. What a pity.",
+            "es": "Tu enemigo se libera de tu presa, aunque tiene problemas para recuperarse. Que lástima."
+          },
+          "textGore": {
+            "es": "Se libera con problemas. Aturdido. Los problemas para recuperarse son tuyos también."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Waist hold that seems strong but ultimately loses its effectiveness. Your foe is breaking free.",
+            "es": "Presa en la cintura aparentemente fuerte pero que al final pierde su eficacia. Tu enemigo se está liberando."
+          },
+          "textGore": {
+            "es": "Cintura agarrada que se escapa. -25 tres asaltos. La cintura apretada deja marca aunque se libere."
+          },
+          "effects": {
+            "penalty": {
+              "value": -25,
+              "rounds": 3
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Painful hold on the hand. You cannot break it but he thinks you have. You have initiative for 4 rounds.",
+            "es": "Presa dolorosa en la mano. No se la puedes romper pero él piensa que lo has hecho. Tienes la iniciativa durante 4 asaltos."
+          },
+          "textGore": {
+            "es": "Mano apretada. Piensa que está rota. -30 tres asaltos. La mente puede hacer daño real."
+          },
+          "effects": {
+            "penalty": {
+              "value": -30,
+              "rounds": 3
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You slam into your foe. He breaks your hold and staggers back. You bounce backward and lose a fine opportunity.",
+            "es": "Chocas contra tu enemigo. Se deshace de tu presa y retrocede a trompicones. Rebotas hacia atrás y pierdes una buena oportunidad."
+          },
+          "textGore": {
+            "es": "Brazo del escudo agarrado. Suelta todo. Aturdido dos, sin poder parar dos. Las manos abiertas no sostienen nada."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          }
+        }
+      }
+    },
+    {
+      "min": 51,
+      "max": 55,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You close in and grab your foe by the hair. He is caught and retreats to escape your reach.",
+            "es": "Te acercas y agarras del pelo a tu enemigo. Está cogido por lo que retrocede para escapar de tu alcance."
+          },
+          "textGore": {
+            "es": "Del pelo. Retrocede para escapar. Must_stop con -20. El cuero cabelludo tensado duele de una manera particular."
+          },
+          "effects": {
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -20,
+              "rounds": "mustParry"
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "You grab your foe's clothing. He tears free and you lose your grip. Your foe falls back from the effort.",
+            "es": "Te agarras a los ropajes de tu enemigo. Se desase y pierdes el agarre. Tu enemigo retrocede debido a su acción."
+          },
+          "textGore": {
+            "es": "Los ropajes se desgarran. Retrocede. Aturdido un momento. La ropa hecha jirones y la dignidad también."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 1
+          }
+        },
+        "C": {
+          "text": {
+            "en": "You grab your foe's leg and try to lift it off the ground. He escapes but is off balance trying to recover.",
+            "es": "Agarras la pierna de tu enemigo e intentas levantarla del suelo. Escapa pero queda desequilibrado en el intento de recuperarse."
+          },
+          "textGore": {
+            "es": "Pierna levantada parcialmente. Aturdido y sin poder parar. La pierna en el aire no sostiene nada."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You seize your foe by the waist clothing and pull. He tries to strike your hand to break free.",
+            "es": "Coges a tu enemigo por la ropa de la cintura y tiras de él. Intenta golpear tu mano para liberarse."
+          },
+          "textGore": {
+            "es": "De la cintura. Intenta golpear tu mano. -50 tres asaltos. Cada intento de golpearte le cuesta más de lo que gana."
+          },
+          "effects": {
+            "penalty": {
+              "value": -50,
+              "rounds": 3
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Hold on the shield arm. He drops whatever he was carrying and groans in pain. Try not to laugh.",
+            "es": "Agarre en el brazo del escudo. Deja caer lo que tuviese asido y gime de dolor. Intenta no reírte."
+          },
+          "textGore": {
+            "es": "Brazo del escudo agarrado. Suelta todo. Aturdido dos, sin poder parar dos. Los dedos forzados no sostienen."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          }
+        }
+      }
+    },
+    {
+      "min": 56,
+      "max": 60,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe spins around, wheeling to face you. He is off balance.",
+            "es": "Tu enemigo da una vuelta, revolviéndose para encararte. Queda desequilibrado."
+          },
+          "textGore": {
+            "es": "Se revuelve y gira. Aturdido. La vuelta le cuesta el equilibrio que intenta recuperar."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Your foe breaks free of your hold. However, his spin costs him the chance to counter-attack.",
+            "es": "Tu enemigo se libera de tu presa. Sin embargo, al girar pierde la oportunidad de contraatacar."
+          },
+          "textGore": {
+            "es": "Se libera girando. Aturdido y sin poder parar. El giro para liberarse le deja mirando en la dirección equivocada."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Your stubby fingers make a poor hold on your foe's thigh. Try lower next time.",
+            "es": "Tus cortos dedos realizan un mal agarre en el muslo de tu enemigo. Intenta algo más abajo la próxima vez."
+          },
+          "textGore": {
+            "es": "Agarre en el muslo. Aturdido y sin poder parar. Tres puntos y el muslo apretado. El músculo recuerda la presión."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You grab your foe by the flank and shake him like a rattle. He is disoriented but manages to break free.",
+            "es": "Agarras a tu enemigo por el costado y lo sacudes como un sonajero. Está desorientado pero logra desasirse."
+          },
+          "textGore": {
+            "es": "Sacudido como un sonajero. Aturdido tres asaltos. Seis puntos. El cerebro choca contra el cráneo repetidamente."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 3
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Effective hold on your foe's leg. He is off balance for a moment.",
+            "es": "Presa efectiva en la pierna de tu enemigo. Queda desequilibrado durante un momento."
+          },
+          "textGore": {
+            "es": "Pierna agarrada. Aturdido y sin poder parar. -25 tres asaltos. La pierna inmovilizada no sostiene el peso."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "penalty": {
+              "value": -25,
+              "rounds": 3
+            }
+          }
+        }
+      }
+    },
+    {
+      "min": 61,
+      "max": 65,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Grip on your foe's arm leaves a bruise on the bicep. He breaks free and braces for your attack.",
+            "es": "Agarre en el brazo de tu enemigo que deja una magulladura en el bíceps. Se libera y se prepara para tu ataque."
+          },
+          "textGore": {
+            "es": "Bíceps agarrado y magullado. Must_stop con -20. El músculo aplastado tarda en responder."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -20,
+              "rounds": "mustParry"
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Your hold is weak and slips down your foe's waist; he staggers away from you.",
+            "es": "Tu presa es débil y resbala por la cintura de tu enemigo, que se aleja tambaleándose de ti."
+          },
+          "textGore": {
+            "es": "La presa resbala por la cintura. Aturdido dos asaltos. Se aleja tambaleando mientras recupera la compostura."
+          },
+          "effects": {
+            "stunnedRounds": 2
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Waist hold. Just when you think you are squeezing like a vise, he begins to break free. You can still win.",
+            "es": "Presa en la cintura. Justo cuando piensas que estás apretando como unas tenazas comienza a liberarse. Aún puedes ganar."
+          },
+          "textGore": {
+            "es": "Cintura apretada como tenazas. -50 tres asaltos. Las costillas presionadas no permiten respirar bien."
+          },
+          "effects": {
+            "hits": 3,
+            "penalty": {
+              "value": -50,
+              "rounds": 3
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Clumsy bear hug on your foe. For now he cannot do much to escape, as both arms are pinned.",
+            "es": "Torpe abrazo del oso contra tu enemigo. De momento no puede hacer mucho por escapar, ya que tiene ambos brazos inmovilizados."
+          },
+          "textGore": {
+            "es": "Abrazo del oso. Ambos brazos inmovilizados. Cant_stop dos, must_stop uno, -20 mientras dura. Los brazos aplastados contra el cuerpo no funcionan."
+          },
+          "effects": {
+            "mustParryRounds": 1,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -20,
+              "rounds": "mustParry"
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You position yourself on your foe's shield side. If he has a shield, you are hampered. Without a shield, he is pinned.",
+            "es": "Te posicionas en el costado del escudo de tu enemigo. Si tiene escudo, quedas obstaculizado. Sin escudo, queda inmovilizado."
+          },
+          "textGore": {
+            "es": "Sin escudo: aturdido tres, sin poder parar tres, siete puntos. Con escudo: obstaculizado. El costado del escudo es el punto débil."
+          },
+          "effects": {
+            "ifArmored": {
+              "hits": 7,
+              "stunnedRounds": 3,
+              "noParryRounds": 3
+            }
+          }
+        }
+      }
+    },
+    {
+      "min": 66,
+      "max": 66,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You strike your foe's weapon arm, disarming him. He cannot recover his weapon, leaving him in a dire predicament.",
+            "es": "Golpeas el brazo del arma de tu enemigo, desarmándolo. No consigue recuperar su arma, por lo que acaba de ponerse en una situación complicada."
+          },
+          "textGore": {
+            "es": "Brazo del arma golpeado. Desarmado. Aturdido dos. El arma cae y la situación empeora para él exponencialmente."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 2
+          }
+        },
+        "B": {
+          "text": {
+            "en": "You seize your foe's weapon arm and wrench the weapon free. He sprains his wrist trying to break loose.",
+            "es": "Te agarras al brazo del arma de tu enemigo y se la haces soltar de una sacudida. Se tuerce la muñeca intentando liberarse."
+          },
+          "textGore": {
+            "es": "Muñeca torcida. Suelta el arma. Aturdido dos, -25 permanente. La muñeca torcida más allá de su límite hace un sonido que no se olvida."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "penalty": {
+              "value": -25
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "You grab your foe; he falls and you follow. You pin him flat and lean against him. He is stunned for 1 round.",
+            "es": "Agarras a tu enemigo, cae y lo sigues. Lo dejas estirado y te apoyas contra él. Queda inconsciente durante 1 asalto."
+          },
+          "textGore": {
+            "es": "Lo sigues al suelo. Se apoya contra él. Inconsciente un asalto. El peso sobre el cuerpo caído termina el trabajo."
+          },
+          "effects": {
+            "hits": 5,
+            "outcome": "incapacitation"
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You seize your foe's leg and hurl him to the ground, pinning him. Down and immobile for 2 rounds. Perhaps he will yield.",
+            "es": "Agarras la pierna de tu enemigo y lo lanzas al suelo, inmovilizándolo. Caído e inmóvil durante 2 asaltos. Quizás se rinda."
+          },
+          "textGore": {
+            "es": "Pierna lanzada al suelo. Caído e inmóvil dos asaltos. Seis puntos. Incapacitado. El impacto contra el suelo resuena."
+          },
+          "effects": {
+            "hits": 6,
+            "outcome": "incapacitation"
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You grab your foe by the neck and throw him to the ground. Muscles and tendons tear. He is pinned and down for 3 rounds.",
+            "es": "Agarras a tu enemigo del cuello y lo tiras al suelo. Desgarro en músculos y tendones. Queda inmovilizado y caído durante 3 asaltos."
+          },
+          "textGore": {
+            "es": "Del cuello al suelo. Músculos y tendones desgarrados. Tres asaltos incapacitado. El cuello forzado hacia abajo con todo el peso."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1,
+            "outcome": "incapacitation"
+          }
+        }
+      }
+    },
+    {
+      "min": 67,
+      "max": 70,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Glancing blow to the chest. Your foe evades the hold, assuming a defensive stance.",
+            "es": "Golpe de refilón en el pecho. Tu enemigo elude la presa, asumiendo una posición defensiva."
+          },
+          "textGore": {
+            "es": "Refilón en el pecho. Elude la presa. Must_stop con -20. El pecho golpeado necesita un momento."
+          },
+          "effects": {
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -20,
+              "rounds": "mustParry"
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Neck hold. You force his chin up violently. He must do something soon or... (penalty increases by -10 for each round held)",
+            "es": "Presa en el cuello. Le haces levantar la barbilla con violencia. Deberá hacer algo pronto o... (la penalización se incrementará en -10 por cada asalto atrapado)"
+          },
+          "textGore": {
+            "es": "Cuello agarrado, barbilla forzada hacia arriba. -10 por cada asalto atrapado. La tráquea expuesta. El tiempo juega en tu contra si no actúas."
+          },
+          "effects": {
+            "penalty": {
+              "value": -10,
+              "rounds": 1
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "You grab the shield arm. If he has a shield you latch onto it. Until he drops it: (-50).",
+            "es": "Agarras el brazo del escudo. Si tiene escudo te agarras a él. Hasta que no lo suelte: (-50)."
+          },
+          "textGore": {
+            "es": "Sin escudo: -40 tres asaltos. Con escudo: -50 permanente mientras lo sostiene. El brazo del escudo atrapado inutiliza la defensa."
+          },
+          "effects": {
+            "penalty": {
+              "value": -40,
+              "rounds": 3
+            },
+            "ifArmored": {
+              "penalty": {
+                "value": -50
+              }
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Your foe barely escapes the pin; he will need to recover from the experience.",
+            "es": "Tu enemigo escapa a duras penas de la inmovilización; deberá recuperarse de la experiencia."
+          },
+          "textGore": {
+            "es": "Escapa de la inmovilización. Aturdido dos, sin poder parar dos. Siete puntos. La experiencia de estar atrapado deja marca."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You nearly disarm and down your foe, but he braces with his weapon arm to prevent it.",
+            "es": "Casi desarmas y haces caer a tu enemigo, pero logra apoyar el brazo del arma para evitarlo."
+          },
+          "textGore": {
+            "es": "Casi desarmado. Aturdido dos, sin poder parar dos. -75 un asalto. El brazo forzado hacia atrás casi suelta el arma."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -75,
+              "rounds": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "min": 71,
+      "max": 75,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You manage to grab his clothing. The awkward hold hinders your foe's actions.",
+            "es": "Logras agarrarlo de la ropa. La difícil presa impide las acciones de tu enemigo."
+          },
+          "textGore": {
+            "es": "Agarrado de la ropa. -50 dos asaltos. Las acciones bloqueadas mientras la tela se tensa."
+          },
+          "effects": {
+            "hits": 5,
+            "penalty": {
+              "value": -50,
+              "rounds": 2
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Weak hold around the waist. Your foe lifts a leg and you lose your grip, though he does not recover quickly.",
+            "es": "Presa débil alrededor de la cintura. Tu enemigo levanta la pierna y pierdes el agarre, aunque no se recupera rápidamente."
+          },
+          "textGore": {
+            "es": "Presa de cintura que se escapa. -50 tres asaltos. La cintura apretada tres asaltos deja los pulmones sin aire."
+          },
+          "effects": {
+            "hits": 4,
+            "penalty": {
+              "value": -50,
+              "rounds": 3
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Very powerful waist hold. Your foe is at a severe disadvantage. He will try to break free.",
+            "es": "Presa muy potente en la cintura. Tu enemigo tiene mucha desventaja. Intentará liberarse."
+          },
+          "textGore": {
+            "es": "Cintura apretada potente. Aturdido dos, sin poder parar dos, -50 permanente. Las costillas presionadas hacen crujidos preocupantes."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -50
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You grab your foe brutally. The hold is excellent. You have him. What comes next?",
+            "es": "Agarras a tu enemigo brutalmente. La presa resulta excelente. Ya lo tienes. ¿Qué será lo siguiente?"
+          },
+          "textGore": {
+            "es": "Presa brutal. Aturdido, sin poder parar, -70 tres asaltos. El cuerpo aplastado no puede moverse. No puede respirar bien."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "penalty": {
+              "value": -70,
+              "rounds": 3
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Your foe avoids your hold by throwing himself to the ground. Poorly done. Fortune smiles upon you.",
+            "es": "Tu enemigo evita tu presa lanzándose al suelo. Mal hecho. Tu buena estrella te sonríe."
+          },
+          "textGore": {
+            "es": "Se lanza al suelo para escapar. Nueve puntos. Aturdido dos, sin poder parar dos. El suelo también duele."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          }
+        }
+      }
+    },
+    {
+      "min": 76,
+      "max": 80,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Hold on your foe's shield arm. If he has a shield you knock it to the ground. If not, you pin both arms.",
+            "es": "Presa en el brazo del escudo de tu enemigo. Si tiene escudo se lo tiras al suelo. Si no tiene, le inmovilizas ambos brazos."
+          },
+          "textGore": {
+            "es": "Brazo del escudo. Sin escudo: ambos brazos inmovilizados. Con escudo: tirado al suelo. -50 cuatro asaltos. Cuatro asaltos con los brazos inútiles."
+          },
+          "effects": {
+            "hits": 2,
+            "penalty": {
+              "value": -50,
+              "rounds": 4
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "You lock the shield arm. If he has a shield, the hold prevents its use. Until he drops the shield he is at -30. If no shield, you pin his arm.",
+            "es": "Trabas el brazo del escudo. Si tienes escudo, presa le imposibilita su uso. Hasta que suelte el escudo está a -30. Si no tiene escudo le inmovilizas el brazo."
+          },
+          "textGore": {
+            "es": "Brazo del escudo trabado. -40 permanente. El brazo ya no levanta el escudo con la misma facilidad. Nunca más."
+          },
+          "effects": {
+            "penalty": {
+              "value": -40
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "You lock the weapon arm, immobilizing his weapon. He cannot use it but will not drop it. He tries to knee you free but fails.",
+            "es": "Trabas el brazo del arma, inmovilizando su arma. No puede usarla pero no la soltará. Intenta darte un rodillazo para liberarse pero falla."
+          },
+          "textGore": {
+            "es": "Brazo del arma trabado. Aturdido dos, sin poder parar dos, -50 permanente. El brazo inmovilizado. El arma inútil. El enemigo bloqueado."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -50
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You lock the weapon arm. Your foe tries to wield his weapon but his arm is pinned. You try to make him strike himself. You fail.",
+            "es": "Trabas el brazo del arma. Tu enemigo intenta manejar su arma pero tiene el brazo inmovilizado. Intentas que se golpee a sí mismo. Fallas."
+          },
+          "textGore": {
+            "es": "Brazo del arma trabado. Intenta golpearse a sí mismo. Falla. Cuatro puntos. Al menos el intento le costó atención."
+          },
+          "effects": {
+            "hits": 4
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You seize the weapon arm and beat him with his own weapon, heedless of what he may do to you. He is disarmed. Ligaments tear and muscles seize.",
+            "es": "Agarras el brazo del arma y lo golpeas con ella, sin preocuparte de lo que pueda hacerte. Queda desarmado. Desgarras ligamentos y agarrotas músculos."
+          },
+          "textGore": {
+            "es": "Golpeado con su propia arma. Desarmado. Aturdido tres, -40 permanente. Los ligamentos desgarrados no regeneran bien."
+          },
+          "effects": {
+            "stunnedRounds": 3,
+            "penalty": {
+              "value": -40
+            }
+          }
+        }
+      }
+    },
+    {
+      "min": 81,
+      "max": 85,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Useful neck hold. Your foe's face turns red as he cannot breathe easily. He slowly manages to break your pin.",
+            "es": "Presa útil en el cuello. La cara de tu enemigo se vuelve roja ya que no puede respirar con facilidad. Lentamente logra deshacerse de tu inmovilización."
+          },
+          "textGore": {
+            "es": "Cuello apretado. La cara se pone roja. Aturdido dos, -25 dos asaltos. La falta de oxígeno convierte la cara en un tomate."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 2,
+            "penalty": {
+              "value": -25,
+              "rounds": 2
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Waist hold that throws your foe off balance. You have initiative. He hurls colorful insults at you.",
+            "es": "Presa alrededor de la cintura que desequilibra a tu enemigo. Tienes la iniciativa. Te dedica unos floridos insultos."
+          },
+          "textGore": {
+            "es": "Cintura que desequilibra. -50 cinco asaltos. Cinco asaltos escuchando insultos floridos mientras no puede hacer nada."
+          },
+          "effects": {
+            "penalty": {
+              "value": -50,
+              "rounds": 5
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Brutal chest hold that leaves bruises everywhere. Your assault has caused great confusion.",
+            "es": "Presa brutal en el pecho que deja magulladuras en todas partes. Tu envite ha causado mucha confusión."
+          },
+          "textGore": {
+            "es": "Pecho apretado brutalmente. Aturdido tres, sin poder parar tres, -5 permanente. Las magulladuras en todas partes. La confusión también."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": -5
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Knee hold that brings your foe down. He breaks his fall by snapping his shield arm in the process. He is disarmed and down.",
+            "es": "Presa en la rodilla que hace caer a tu enemigo. Logra parar el impacto rompiéndose el brazo del escudo en el intento. Queda desarmado y caído."
+          },
+          "textGore": {
+            "es": "Rodilla forzada al suelo. Brazo del escudo roto al intentar parar. Desarmado y caído. Aturdido dos, sin poder parar dos, -10 permanente."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -10
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You lock both arms and press them against his body. Your foe cannot move and looks as though he wants to surrender.",
+            "es": "Trabas ambos brazos y los apretas contra su cuerpo. Tu enemigo no puede moverse y parece como si quisiera rendirse."
+          },
+          "textGore": {
+            "es": "Ambos brazos trabados contra el cuerpo. -75 diez asaltos. Diez asaltos completamente inmovilizado. Sin posibilidad de moverse."
+          },
+          "effects": {
+            "penalty": {
+              "value": -75,
+              "rounds": 10
+            }
+          }
+        }
+      }
+    },
+    {
+      "min": 86,
+      "max": 90,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You seize your foe's leg, lifting it for an instant. You have initiative for 6 rounds.",
+            "es": "Aferras la pierna del enemigo, levantándola un instante. Tienes la iniciativa durante 6 asaltos."
+          },
+          "textGore": {
+            "es": "Pierna levantada. Aturdido tres. Iniciativa seis asaltos. El desequilibrio en una pierna es total."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 3
+          }
+        },
+        "B": {
+          "text": {
+            "en": "You lock your foe's leg, bringing him down softly. One of his leg muscles is strained.",
+            "es": "Trabas la pierna de tu enemigo, haciéndole caer sin dureza. Uno de los músculos de la pierna queda dolorido."
+          },
+          "textGore": {
+            "es": "Pierna trabada, caída suave. Aturdido dos, sin poder parar dos, -10 permanente. El músculo dañado recuerda cada paso."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -10
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Your attack is strong and lucky. As you grab him you stomp his foot. He falls hard, breaking a shoulder.",
+            "es": "Tu ataque es fuerte y con suerte. Al agarrarlo pisoteas su pie. Cae con dureza rompiéndose un hombro."
+          },
+          "textGore": {
+            "es": "Pie pisoteado al agarrar. Hombro roto al caer. Aturdido seis, -40 permanente. El hombro que golpea el suelo hace un sonido definitivo."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 6,
+            "penalty": {
+              "value": -40
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You pin both arms. He stands rigid and cannot fight effectively. You have him.",
+            "es": "Inmovilizas ambos brazos. Queda estático y no puede luchar con efectividad. Ya lo tienes."
+          },
+          "textGore": {
+            "es": "Ambos brazos inmovilizados. Aturdido nueve, sin poder parar nueve. Estático. Completamente a tu merced."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 9,
+            "noParryRounds": 9
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Your foe trips, with your help, and falls. If he has no chest armor, he receives a D Crush critical.",
+            "es": "Tu enemigo tropieza, con tu ayuda, y cae. Si no tiene armadura pectoral, recibe un crítico D de Aplastamiento."
+          },
+          "textGore": {
+            "es": "Tropieza y cae. Sin armadura pectoral: crítico D de Aplastamiento adicional. Tres puntos y aturdido. El suelo hace el resto."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1
+          }
+        }
+      }
+    },
+    {
+      "min": 91,
+      "max": 95,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You latch onto a leg; your foe is thrown down, landing on his weapon arm. He kicks free.",
+            "es": "Te agarras a la pierna; tu enemigo es derribado, cayendo sobre el brazo del arma. Te da una patada y se libera."
+          },
+          "textGore": {
+            "es": "Pierna agarrada. Cae sobre el brazo del arma. Aturdido dos, sin poder parar dos. La patada de liberación llega pero el daño ya está hecho."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          }
+        },
+        "B": {
+          "text": {
+            "en": "You sweep both of your foe's legs. He falls, hitting hard and dropping his weapons. He feebly tries to crawl toward them.",
+            "es": "Empujas ambas piernas de tu enemigo. Cae, golpeándose con dureza y dejando caer sus armas. Intenta arrastrarse débilmente buscándolas."
+          },
+          "textGore": {
+            "es": "Ambas piernas empujadas. Cae soltando las armas. Aturdido dos, sin poder parar dos, -25 permanente. Se arrastra buscando armas que ya no alcanza."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -25
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Painful pin on the weapon arm. Your foe cannot surrender fast enough to avoid the damage.",
+            "es": "Inmovilización dolorosa del brazo del arma. Tu enemigo no puede rendirse lo suficientemente deprisa como para evitar el daño."
+          },
+          "textGore": {
+            "es": "Brazo del arma inmovilizado. -95 ocho asaltos. Quince puntos. El brazo aplastado no responde. Ocho asaltos de daño permanente."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 4,
+            "noParryRounds": 4,
+            "penalty": {
+              "value": -95,
+              "rounds": 8
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Leg hold. You bring him down, his head striking the ground. You meet little resistance after that.",
+            "es": "Presa en las piernas. Lo haces caer, golpeándose con la cabeza en el suelo. Obtienes poca resistencia después de eso."
+          },
+          "textGore": {
+            "es": "Piernas agarradas. Cabeza contra el suelo. Aturdido treinta, sin poder parar treinta. La cabeza contra el suelo hace un sonido húmedo."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 30,
+            "noParryRounds": 30
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You wrap your foe's legs. He plummets to the ground like a ragdoll, breaking both arms and fracturing an ankle. He falls unconscious.",
+            "es": "Envuelves las piernas de tu enemigo. Tu enemigo se precipita contra el suelo como un muñeco de trapo rompiéndose ambos brazos y fracturándose un tobillo. Cae inconsciente."
+          },
+          "textGore": {
+            "es": "Muñeco de trapo. Ambos brazos rotos. Tobillo fracturado. -95 permanente. El cuerpo aterriza en cinco puntos de rotura simultánea."
+          },
+          "effects": {
+            "hits": 20,
+            "penalty": {
+              "value": -95
+            }
+          }
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 99,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You mount your foe and pin him. He can do nothing for 12 rounds. You also fall as you take him down with you.",
+            "es": "Te montas sobre tu enemigo y lo inmovilizas. No puede hacer nada durante 12 asaltos. Tú también caes mientras lo llevas al suelo contigo."
+          },
+          "textGore": {
+            "es": "Inmovilización total doce asaltos. Incapacitado. Tú también caes. Doce asaltos juntos en el suelo."
+          },
+          "effects": {
+            "outcome": "incapacitation"
+          }
+        },
+        "B": {
+          "text": {
+            "en": "You lock your foe's arm and slam him to the ground, fracturing a leg. You pin him completely. He falls face-down but remains conscious.",
+            "es": "Trabas el brazo de tu enemigo y lo lanzas contra el suelo, fracturándole una pierna. Lo inmovilizas completamente. Cae, con la cara hacia el suelo pero consciente."
+          },
+          "textGore": {
+            "es": "Brazo lanzado al suelo. Pierna fracturada. -40 permanente. Incapacitado. La pierna que cruje al fracturarse no vuelve a doblar igual."
+          },
+          "effects": {
+            "penalty": {
+              "value": -40
+            },
+            "outcome": "incapacitation"
+          }
+        },
+        "C": {
+          "text": {
+            "en": "You lock your foe's legs and smash him against the nearest hard surface, sending him to the ground. He falls hard, knocked out of the fight.",
+            "es": "Trabas las piernas de tu enemigo y lo rompes contra la superficie dura más cercana, enviándolo al suelo. Cae con dureza, quedando fuera de combate."
+          },
+          "textGore": {
+            "es": "Piernas rotas contra superficie dura. Fuera de combate. Aturdido diez, sin poder parar diez, -30 permanente. Incapacitado. Veinte puntos de daño."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 10,
+            "noParryRounds": 10,
+            "penalty": {
+              "value": -30
+            },
+            "outcome": "incapacitation"
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Crushing hold on the neck. If he has no neck armor, he dies in 6 rounds from the death grip. He is disarmed.",
+            "es": "Presa aplastante en el cuello. Si no tiene armadura en el cuello, muere en 6 asaltos debido a la presa mortal. Queda desarmado."
+          },
+          "textGore": {
+            "es": "Sin armadura en el cuello: muere en seis asaltos asfixiado. Con armadura: aturdido tres, sin poder parar tres. La tráquea aplastada no permite el paso del aire."
+          },
+          "effects": {
+            "ifArmored": {
+              "stunnedRounds": 3,
+              "noParryRounds": 3
+            },
+            "outcome": "death"
+          }
+        },
+        "E": {
+          "text": {
+            "en": "The attack becomes a strangling hold. Your foe kicks his legs desperately. He is unable to break free and dies after 9 rounds of asphyxiation. Grotesque.",
+            "es": "El ataque resulta ser una presa estranguladora. Tu enemigo sacude las piernas desesperadamente. Es incapaz de liberarse y muere después de 9 asaltos de asfixia. Grotesco."
+          },
+          "textGore": {
+            "es": "Estrangulado. Nueve asaltos de asfixia. Las piernas sacudiéndose solas. Tres puntos y muerte. Grotesco es quedarse corto."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1,
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 100,
+      "max": 100,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe's legs tangle enough to bring him down. He is stunned for 5 rounds.",
+            "es": "Las piernas de tu enemigo se enredan lo suficiente como para hacerle caer. Queda inconsciente durante 5 asaltos."
+          },
+          "textGore": {
+            "es": "Piernas enredadas. Cae inconsciente cinco asaltos. Nueve puntos. +20 para ti. La caída controlada al suelo."
+          },
+          "effects": {
+            "hits": 9,
+            "attackerBonus": 20
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Cruel hold on the neck. If he cannot break free in 4 rounds, he will begin to expire from asphyxiation.",
+            "es": "Presa cruel en el cuello. Si no puede deshacerse de ti en 4 asaltos, comenzará a expirar debido a la asfixia."
+          },
+          "textGore": {
+            "es": "Cuello apretado. Cuatro asaltos para liberarse o muere asfixiado. -40 permanente. El aire que no llega es el peor enemigo."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1,
+            "penalty": {
+              "value": -40
+            },
+            "outcome": "death"
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Head lock and violent neck wrench. If he has no neck armor he dies. With neck armor he is severely damaged.",
+            "es": "Presa en la cabeza y estirón en el cuello. Si no tiene armadura en el cuello muere. Con armadura en el cuello queda gravemente dañado."
+          },
+          "textGore": {
+            "es": "Sin armadura en el cuello: muere. Con armadura: cinco puntos, aturdido cinco, sin poder parar cinco, -75 permanente. El cuello estirado más allá de su límite."
+          },
+          "effects": {
+            "ifArmored": {
+              "hits": 5,
+              "stunnedRounds": 5,
+              "noParryRounds": 5,
+              "penalty": {
+                "value": -75
+              }
+            },
+            "outcome": "death"
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Head lock. During the attack you fracture his skull. Without a helm he falls into a coma for 30 days. With a helm he is severely stunned.",
+            "es": "Presa en la cabeza. Durante el ataque fracturas el cráneo. Si no tiene yelmo queda en coma durante 30 días. Con yelmo queda gravemente aturdido."
+          },
+          "textGore": {
+            "es": "Cráneo fracturado. Sin yelmo: coma treinta días. Con yelmo: aturdido nueve, sin poder parar nueve. El cráneo fracturado resuena."
+          },
+          "effects": {
+            "ifArmored": {
+              "hits": 3,
+              "stunnedRounds": 9,
+              "noParryRounds": 9
+            },
+            "outcome": "incapacitation"
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You crush your foe's trachea and wrench his head from its socket. You are a mighty being.",
+            "es": "Machacas la tráquea de tu enemigo y le sacas la cabeza de su sitio. Eres un ser poderoso."
+          },
+          "textGore": {
+            "es": "Tráquea machacada. Cabeza sacada de su sitio. Muere. +20 para ti. Eres un ser poderoso. La cabeza que gira más de lo que debería hace un sonido final."
+          },
+          "effects": {
+            "attackerBonus": 20,
+            "outcome": "death"
+          }
+        }
+      }
+    }
+  ]
+}

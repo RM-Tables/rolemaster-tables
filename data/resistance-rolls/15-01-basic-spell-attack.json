@@ -1,0 +1,593 @@
+{
+  "$schema": "../../schema/lookup-table.schema.json",
+  "id": "15.1",
+  "slug": "basic-spell-attack",
+  "kind": "lookup-table",
+  "category": "resistance-roll-modifier",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "15.1"
+  },
+  "name": {
+    "es": "Tabla de Ataque de los Hechizos Básicos",
+    "en": "Basic Spell Attack Table"
+  },
+  "description": {
+    "es": "Determina el modificador a la Tirada de Resistencia (TR) del objetivo. El resultado se cruza con la protección relevante del blanco.",
+    "en": "Determines the modifier to the target Resistance Roll (RR). The result is cross-referenced with the target relevant protection."
+  },
+  "valueMeaning": {
+    "en": "Modifier to the target's resistance roll (RR). \"F\" = caster fumble.",
+    "es": "Modificador a la tirada de resistencia (TR) del blanco. \"F\" = pifia del lanzador."
+  },
+  "columns": [
+    {
+      "id": "general",
+      "label": {
+        "en": "General",
+        "es": "General"
+      }
+    },
+    {
+      "id": "essence-metal-armor",
+      "label": {
+        "en": "Essence - Metal Armor",
+        "es": "Esencia - Armadura de metal"
+      }
+    },
+    {
+      "id": "essence-leather-armor",
+      "label": {
+        "en": "Essence - Leather Armor",
+        "es": "Esencia - Armadura de cuero"
+      }
+    },
+    {
+      "id": "channeling-metal-armor",
+      "label": {
+        "en": "Channeling - Metal Armor",
+        "es": "Canalización - Armadura de metal"
+      }
+    },
+    {
+      "id": "channeling-metal-shield",
+      "label": {
+        "en": "Channeling - Metal Shield",
+        "es": "Canalización - Escudo de metal"
+      }
+    },
+    {
+      "id": "mentalism-metal-helm",
+      "label": {
+        "en": "Mentalism - Metal Helm",
+        "es": "Mentalismo - Yelmo de metal"
+      }
+    },
+    {
+      "id": "mentalism-leather-helm",
+      "label": {
+        "en": "Mentalism - Leather Helm",
+        "es": "Mentalismo - Yelmo de cuero"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 100,
+      "max": 100,
+      "unmodified": true,
+      "values": [
+        -125,
+        -110,
+        -115,
+        -105,
+        -110,
+        -105,
+        -115
+      ]
+    },
+    {
+      "min": 98,
+      "max": 99,
+      "unmodified": true,
+      "values": [
+        -100,
+        -85,
+        -90,
+        -80,
+        -85,
+        -80,
+        -90
+      ]
+    },
+    {
+      "min": 96,
+      "max": 97,
+      "unmodified": true,
+      "values": [
+        -75,
+        -60,
+        -65,
+        -55,
+        -60,
+        -55,
+        -65
+      ]
+    },
+    {
+      "min": 93,
+      "max": 95,
+      "values": [
+        -55,
+        -50,
+        -45,
+        -35,
+        -40,
+        -35,
+        -45
+      ]
+    },
+    {
+      "min": 89,
+      "max": 92,
+      "values": [
+        -50,
+        -45,
+        -40,
+        -30,
+        -35,
+        -30,
+        -40
+      ]
+    },
+    {
+      "min": 85,
+      "max": 88,
+      "values": [
+        -45,
+        -40,
+        -35,
+        -25,
+        -30,
+        -25,
+        -35
+      ]
+    },
+    {
+      "min": 81,
+      "max": 84,
+      "values": [
+        -40,
+        -35,
+        -30,
+        -20,
+        -25,
+        -20,
+        -30
+      ]
+    },
+    {
+      "min": 77,
+      "max": 80,
+      "values": [
+        -35,
+        -30,
+        -25,
+        -15,
+        -20,
+        -15,
+        -25
+      ]
+    },
+    {
+      "min": 73,
+      "max": 76,
+      "values": [
+        -30,
+        -25,
+        -20,
+        -10,
+        -15,
+        -10,
+        -20
+      ]
+    },
+    {
+      "min": 69,
+      "max": 72,
+      "values": [
+        -25,
+        -10,
+        -15,
+        -5,
+        -10,
+        -5,
+        -15
+      ]
+    },
+    {
+      "min": 65,
+      "max": 68,
+      "values": [
+        -20,
+        -5,
+        -10,
+        0,
+        -5,
+        -5,
+        -10
+      ]
+    },
+    {
+      "min": 61,
+      "max": 64,
+      "values": [
+        -15,
+        -5,
+        -5,
+        0,
+        -5,
+        0,
+        -5
+      ]
+    },
+    {
+      "min": 57,
+      "max": 60,
+      "values": [
+        -10,
+        0,
+        -5,
+        5,
+        0,
+        0,
+        -5
+      ]
+    },
+    {
+      "min": 53,
+      "max": 56,
+      "values": [
+        -5,
+        0,
+        0,
+        10,
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "min": 49,
+      "max": 52,
+      "values": [
+        0,
+        5,
+        0,
+        15,
+        5,
+        10,
+        0
+      ]
+    },
+    {
+      "min": 45,
+      "max": 48,
+      "values": [
+        0,
+        10,
+        5,
+        20,
+        10,
+        15,
+        5
+      ]
+    },
+    {
+      "min": 41,
+      "max": 44,
+      "values": [
+        5,
+        15,
+        10,
+        25,
+        15,
+        20,
+        10
+      ]
+    },
+    {
+      "min": 37,
+      "max": 40,
+      "values": [
+        15,
+        20,
+        15,
+        30,
+        20,
+        25,
+        15
+      ]
+    },
+    {
+      "min": 33,
+      "max": 36,
+      "values": [
+        20,
+        25,
+        20,
+        35,
+        25,
+        30,
+        20
+      ]
+    },
+    {
+      "min": 29,
+      "max": 32,
+      "values": [
+        30,
+        30,
+        25,
+        40,
+        30,
+        35,
+        25
+      ]
+    },
+    {
+      "min": 25,
+      "max": 28,
+      "values": [
+        35,
+        35,
+        30,
+        45,
+        35,
+        45,
+        30
+      ]
+    },
+    {
+      "min": 21,
+      "max": 24,
+      "values": [
+        45,
+        40,
+        35,
+        "F",
+        40,
+        "F",
+        35
+      ]
+    },
+    {
+      "min": 17,
+      "max": 20,
+      "values": [
+        50,
+        45,
+        40,
+        "F",
+        45,
+        "F",
+        40
+      ]
+    },
+    {
+      "min": 13,
+      "max": 16,
+      "values": [
+        60,
+        "F",
+        45,
+        "F",
+        "F",
+        "F",
+        45
+      ]
+    },
+    {
+      "min": 9,
+      "max": 12,
+      "values": [
+        65,
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F"
+      ]
+    },
+    {
+      "min": 5,
+      "max": 8,
+      "values": [
+        70,
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F"
+      ]
+    },
+    {
+      "min": 3,
+      "max": 4,
+      "values": [
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F"
+      ]
+    },
+    {
+      "min": 1,
+      "max": 2,
+      "values": [
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F"
+      ]
+    }
+  ],
+  "extras": {
+    "rangeModifiers": [
+      {
+        "range": {
+          "es": "Contacto",
+          "en": "Contact"
+        },
+        "modifier": 30
+      },
+      {
+        "range": {
+          "es": "0-3m",
+          "en": "0-3m"
+        },
+        "modifier": 10
+      },
+      {
+        "range": {
+          "es": "3-15m",
+          "en": "3-15m"
+        },
+        "modifier": 0
+      },
+      {
+        "range": {
+          "es": "15-30m",
+          "en": "15-30m"
+        },
+        "modifier": -10
+      },
+      {
+        "range": {
+          "es": "30-90m",
+          "en": "30-90m"
+        },
+        "modifier": -20
+      },
+      {
+        "range": {
+          "es": ">90m",
+          "en": ">90m"
+        },
+        "modifier": -30
+      }
+    ],
+    "attackModifiers": {
+      "table": "15.2",
+      "items": {
+        "es": [
+          {
+            "category": "Nivel del usuario del hechizo",
+            "effect": "+1 por cada nivel",
+            "notes": "Sólo para hechiceros puros o híbridos",
+            "applies": "A"
+          },
+          {
+            "category": "Hechizos",
+            "effect": "±variable",
+            "notes": "Depende de cada hechizo en concreto",
+            "applies": "A,D"
+          },
+          {
+            "category": "Objetos",
+            "effect": "±5 por bonificación",
+            "notes": "±1 si se está utilizando un sistema de valores de 3-18",
+            "applies": "A,D"
+          },
+          {
+            "category": "Raza",
+            "effect": "±variable",
+            "notes": "P. ej., demonios, enanos, dragones, etc.",
+            "applies": "D"
+          },
+          {
+            "category": "Cobertura total",
+            "effect": "-20",
+            "notes": "Detectado, pero no avistado",
+            "applies": "D"
+          },
+          {
+            "category": "Cobertura parcial",
+            "effect": "-10",
+            "notes": "Sólo se ha avistado menos de la mitad del blanco",
+            "applies": "D"
+          },
+          {
+            "category": "Blanco estático",
+            "effect": "+10",
+            "notes": "Sólo si no hay cobertura",
+            "applies": "D"
+          },
+          {
+            "category": "Alcance",
+            "effect": "-30 a +30",
+            "notes": "Ver tabla de distancia",
+            "applies": "A,D"
+          }
+        ]
+      }
+    },
+    "resistanceModifiers": {
+      "table": "15.6",
+      "items": {
+        "es": [
+          {
+            "category": "Modificadores por la TAB",
+            "effect": "-125 a +70",
+            "notes": "Se aplica el resultado de la tabla de ataque de los hechizos básicos del MH",
+            "applies": "A"
+          },
+          {
+            "category": "Hechizos",
+            "effect": "±variable",
+            "notes": "Depende de cada hechizo en concreto",
+            "applies": "A,D"
+          },
+          {
+            "category": "Objetos",
+            "effect": "±5 por bonificación",
+            "notes": "±1 si se está utilizando un sistema de valores de 3-18",
+            "applies": "A,D"
+          },
+          {
+            "category": "Raza",
+            "effect": "±variable",
+            "notes": "P. ej., demonios, enanos, dragones, etc.",
+            "applies": "D"
+          },
+          {
+            "category": "Blanco sumiso",
+            "effect": "-50",
+            "notes": "El blanco quiere que el hechizo se utilice sobre él",
+            "applies": "D"
+          },
+          {
+            "category": "Mismo reino",
+            "effect": "+15",
+            "notes": "El reino de poder del blanco es el mismo que el del hechizo",
+            "applies": "D"
+          },
+          {
+            "category": "Bonificación por características del blanco",
+            "effect": "-25 a +35",
+            "notes": "Esencia=Empatía(INT), Canalización=Intuición(SAB), Mentalismo=Presencia(CAR)",
+            "applies": "D"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/lookup-table.schema.json",
+  "id": "0.0",
+  "slug": "resistance-roll",
+  "kind": "lookup-table",
+  "category": "resistance-roll",
+  "source": { "book": "manual-de-combate", "table": "0.0" },
+  "name": { "en": "Resistance Roll Table", "es": "Tabla de tiradas de resistencia" },
+  "valueMeaning": { "en": "Minimum RR needed to resist.", "es": "TR mínima necesaria para resistir." },
+  "rowAxis": "attack-level",
+  "columns": [
+    { "id": "1", "label": { "en": "Target level 1", "es": "Nivel del blanco 1" } },
+    { "id": "2", "label": { "en": "Target level 2", "es": "Nivel del blanco 2" } }
+  ],
+  "rows": [
+    { "min": 1, "max": 1, "values": [50, 45] },
+    { "min": 2, "max": 2, "values": [55, 50] }
+  ]
+}

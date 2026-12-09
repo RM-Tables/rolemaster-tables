@@ -1,0 +1,1670 @@
+{
+  "$schema": "../../../schema/result-table.schema.json",
+  "id": "4.10",
+  "slug": "tiny",
+  "kind": "critical-table",
+  "category": "physical",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "4.10"
+  },
+  "name": {
+    "es": "Diminutos",
+    "en": "Tiny"
+  },
+  "columns": [
+    {
+      "id": "A",
+      "label": {
+        "en": "A",
+        "es": "A"
+      }
+    },
+    {
+      "id": "B",
+      "label": {
+        "en": "B",
+        "es": "B"
+      }
+    },
+    {
+      "id": "C",
+      "label": {
+        "en": "C",
+        "es": "C"
+      }
+    },
+    {
+      "id": "D",
+      "label": {
+        "en": "D",
+        "es": "D"
+      }
+    },
+    {
+      "id": "E",
+      "label": {
+        "en": "E",
+        "es": "E"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 1,
+      "max": 5,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Uncertain strike.",
+            "es": "Golpe inseguro."
+          },
+          "textGore": {
+            "en": "A vermin looks at you. You look at it. Nobody gets hurt. The vermin wonders if it's even worth trying.",
+            "es": "Una alimaña te mira. Tú la miras. Nadie sale herido. La alimaña se pregunta si merece la pena seguir intentándolo."
+          },
+          "notation": "+0PV"
+        },
+        "B": {
+          "text": {
+            "en": "You manage to raise some dust.",
+            "es": "Logras levantar algo de polvo."
+          },
+          "textGore": {
+            "en": "You kick up dust. A lot of dust for the garbage attack you just pulled, vermin.",
+            "es": "Levantas polvo. Mucho polvo para la basura de ataque que acabas de hacer, alimaña."
+          },
+          "notation": "+0PV"
+        },
+        "C": {
+          "text": {
+            "en": "You are rather bad at this, aren't you?",
+            "es": "Eres algo malo, ¿no?"
+          },
+          "textGore": {
+            "en": "Is that all, rodent? My grandmother has more venom in her glare than you have in your entire body.",
+            "es": "¿Eso es todo, roedor? Mi abuela tiene más veneno en la mirada que tú en todo el cuerpo."
+          },
+          "notation": "+0PV"
+        },
+        "D": {
+          "text": {
+            "en": "Pay attention next time!",
+            "es": "¡Estate atento la próxima vez!"
+          },
+          "textGore": {
+            "en": "You cut a piece of cloth. Congratulations, vermin. You are the terror of the tailor's shop.",
+            "es": "Cortas un trozo de tela. Enhorabuena, alimaña. Eres el terror de la sastrería baalimaña."
+          },
+          "notation": "+0PV"
+        },
+        "E": {
+          "text": {
+            "en": "Pitiful effort.",
+            "es": "Lo has hecho de pena."
+          },
+          "textGore": {
+            "en": "The blow lands wrong. Even for a damn vermin, that was pathetic.",
+            "es": "El golpe sale mal colocado. Hasta para ser una maldita alimaña, eso ha sido patético."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "+3PV"
+        }
+      }
+    },
+    {
+      "min": 6,
+      "max": 10,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Zip. No effect.",
+            "es": "Zip. Sin efecto."
+          },
+          "textGore": {
+            "en": "Zip. No effect. Like your existence, vermin. Completely irrelevant.",
+            "es": "Zip. Sin efecto. Como tu existencia, alimaña. Completamente irrelevante."
+          },
+          "notation": "+0PV"
+        },
+        "B": {
+          "text": {
+            "en": "You leap. Your foe moves. You land. You are in good shape.",
+            "es": "Saltas. Tu enemigo se mueve. Aterrizas. Estás en buena forma."
+          },
+          "textGore": {
+            "en": "You leap, you land, nothing happens. Was that really an attack? Seriously?",
+            "es": "Saltas, aterrizas, no pasa nada. ¿De verdad eso era un ataque? ¿En serio?"
+          },
+          "notation": "+0PV"
+        },
+        "C": {
+          "text": {
+            "en": "Watch out! Pigs flying!",
+            "es": "¡Vigila! ¡Cerdos volando!"
+          },
+          "textGore": {
+            "en": "Pigs flying! And here you are, vermin, failing even the simplest attack. Impressive failure.",
+            "es": "¡Cerdos volando! Y tú aquí, alimaña, fallando hasta el ataque más simple. Impresionante fracaso."
+          },
+          "notation": "+0PV"
+        },
+        "D": {
+          "text": {
+            "en": "You cut a piece of leather or cloth.",
+            "es": "Cortas un trozo de cuero o de ropa."
+          },
+          "textGore": {
+            "en": "You tear off a piece of leather. Brutal. Surely trembling in fear now, vermin. Or laughing.",
+            "es": "Arrancas un trozo de cuero. Brutal. Seguro que tiembla de miedo, alimaña. O de risa."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "E": {
+          "text": {
+            "en": "The blow is not solid or is poorly placed.",
+            "es": "El golpe no es sólido o está mal situado."
+          },
+          "textGore": {
+            "en": "The blow goes crooked. Like you, vermin. Completely crooked and without apparent purpose.",
+            "es": "El golpe sale torcido. Como tú, alimaña. Completamente torcido y sin utilidad aparente."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        }
+      }
+    },
+    {
+      "min": 11,
+      "max": 15,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Weak.",
+            "es": "Débil."
+          },
+          "textGore": {
+            "en": "Weak. So weak it's embarrassing to watch, vermin. Even a mosquito would do more damage.",
+            "es": "Débil. Tan débil que da vergüenza ajena, alimaña. Hasta un mosquito haría más daño."
+          },
+          "notation": "+0PV"
+        },
+        "B": {
+          "text": {
+            "en": "You almost manage to grab hold.",
+            "es": "Casi logras agarrarte."
+          },
+          "textGore": {
+            "en": "You try to latch on and fail. A vermin that can't even grip. Extraordinary.",
+            "es": "Intentas agarrarte y fallas. Una alimaña que ni siquiera sabe agarrarse. Extraordinario."
+          },
+          "notation": "+0PV"
+        },
+        "C": {
+          "text": {
+            "en": "You tear an ornament from your foe. Try his skin next time.",
+            "es": "Logras quitar un adorno a tu enemigo. Inténtalo la próxima vez con su piel."
+          },
+          "textGore": {
+            "en": "You rip off an ornament. You are the terror of fashion accessories, vermin. Terrifying.",
+            "es": "Le arrancas un adorno. Eres el terror de los complementos de moda, alimaña. Qué miedo."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "D": {
+          "text": {
+            "en": "Slash to the neck breaks any pendant your foe was wearing.",
+            "es": "Corte en cuello que rompe cualquier colgante que tuviese tu enemigo."
+          },
+          "textGore": {
+            "en": "You break a pendant. Brutal. Surely cries at night thinking about you.",
+            "es": "Le rompes un colgante. Brutal. Seguro que llora por las noches pensando en ti."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "E": {
+          "text": {
+            "en": "You sink your claws into your foe's clothing. You struggle to free yourself.",
+            "es": "Hincas tus garras en las ropas de tu enemigo. Luchas por liberarte."
+          },
+          "textGore": {
+            "en": "Your claws get tangled in their clothing. Now you're struggling to free yourself. What a dignified image.",
+            "es": "Tus garras quedan enganchadas en su ropa. Ahora forcejeas para liberarte. Qué imagen más digna."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        }
+      }
+    },
+    {
+      "min": 16,
+      "max": 20,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Victory for the oppressed!",
+            "es": "¡Victoria para los oprimidos!"
+          },
+          "textGore": {
+            "en": "One point of damage. For a vermin, almost impressive. Almost.",
+            "es": "Un punto de daño. Para ser una alimaña, casi impresionante. Casi."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "B": {
+          "text": {
+            "en": "Your attempt to latch onto your foe's neck is blocked by his arm.",
+            "es": "Tu intento de aferrarte al cuello de tu enemigo ha sido bloqueado por su brazo."
+          },
+          "textGore": {
+            "en": "Their arm blocks your attack, vermin. An arm that is a hundred times your size. Reflect on that.",
+            "es": "Su brazo bloquea tu ataque, alimaña. Un brazo que es cien veces tu tamaño. Reflexiona."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "C": {
+          "text": {
+            "en": "You glimpse your foe and strike the air. He has dodged your attack.",
+            "es": "Vislumbras a tu enemigo y golpeas el aire. Has esquivado tu ataque."
+          },
+          "textGore": {
+            "en": "You strike the air. The air is unharmed. You look ridiculous, vermin.",
+            "es": "Golpeas el aire. El aire queda ileso. Tú quedas en ridículo, alimaña."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "D": {
+          "text": {
+            "en": "Solid impact to the chest leaves a bruise.",
+            "es": "Impacto sólido en el pecho que deja una magulladura."
+          },
+          "textGore": {
+            "en": "Actual bruise. For a vermin, that's almost respectable. Almost.",
+            "es": "Magulladura real. Para ser una alimaña, eso es casi respetable. Casi."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        },
+        "E": {
+          "text": {
+            "en": "Light cut with little effect, though you get to taste his blood.",
+            "es": "Corte ligero que tiene poco efecto aunque logras probar su sangre."
+          },
+          "textGore": {
+            "en": "You taste their blood. First real blood today. For a vermin, that's a notable achievement.",
+            "es": "Pruebas su sangre. Primera sangre real hoy. Para una alimaña, eso es un logro notable."
+          },
+          "effects": {
+            "hits": 2,
+            "bleedPerRound": 1
+          },
+          "notation": "+2PV - d"
+        }
+      }
+    },
+    {
+      "min": 21,
+      "max": 35,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Laughably deadly attack.",
+            "es": "Ataque mortal de risa."
+          },
+          "textGore": {
+            "en": "One point of damage. For something calling itself a deadly attack, that fell considerably short of expectations, vermin.",
+            "es": "Un punto de daño. Para llamarse ataque mortal, ha quedado bastante por debajo de las expectativas, alimaña."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "B": {
+          "text": {
+            "en": "You are close, but your foe kicks you before your attack proves fatal.",
+            "es": "Estás cerca, pero tu enemigo te patea antes de que tu ataque sea mortal."
+          },
+          "textGore": {
+            "en": "Gets kicked before you can do real damage. A kicked vermin. Classic.",
+            "es": "Te patea antes de que puedas hacer daño real. Una alimaña pateada. Clásico."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        },
+        "C": {
+          "text": {
+            "en": "The attack strikes the hip. His gear blocks part of the impact.",
+            "es": "El ataque golpe en la cadera. Su equipo logra bloquear parte del impacto."
+          },
+          "textGore": {
+            "en": "Hip strike partially blocked. The vermin does something. Nothing to write home about either.",
+            "es": "Golpe en la cadera parcialmente bloqueado. La alimaña hace algo. Tampoco para tirar cohetes."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        },
+        "D": {
+          "text": {
+            "en": "The recoil of a failed attack lands on your foe's back. Leaves a slight scratch.",
+            "es": "Al retroceso de un ataque fallido aterriza en la espalda de tu enemigo. Deja un leve arañazo."
+          },
+          "textGore": {
+            "en": "You miss and on the rebound scratch their back. Not even your failures are dignified, vermin.",
+            "es": "Fallas y de rebote le arañas la espalda. Ni siquiera tus fracasos son dignos, alimaña."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "+3PV"
+        },
+        "E": {
+          "text": {
+            "en": "You scratch your foe's calf, which begins to bleed. You are pleased.",
+            "es": "Arañas a tu enemigo en la pantorrilla que comienza a sangrar. Estás complacido."
+          },
+          "textGore": {
+            "en": "You scratch their calf and it bleeds. A vermin just made someone bleed. Mark the date.",
+            "es": "Le arañas la pantorrilla y sangra. Una alimaña acaba de hacer sangrar a alguien. Apunta la fecha."
+          },
+          "effects": {
+            "hits": 2,
+            "bleedPerRound": 1
+          },
+          "notation": "+2PV - d"
+        }
+      }
+    },
+    {
+      "min": 36,
+      "max": 45,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Cruel strike by nature.",
+            "es": "Golpe cruel por naturaleza."
+          },
+          "textGore": {
+            "en": "Two points of damage. For a vermin, that's starting to be a real threat. Almost.",
+            "es": "Dos puntos de daño. Para ser una alimaña, eso ya empieza a ser una amenaza real. Casi."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        },
+        "B": {
+          "text": {
+            "en": "Your attempt to disembowel him barely fails. Your foe protected his stomach magnificently.",
+            "es": "Tu intento de destriparlo falla por poco. Tu enemigo ha protegido su estómago de manera magnífica."
+          },
+          "textGore": {
+            "en": "You try to gut them and fail. Their stomach actively rejects you, vermin.",
+            "es": "Intentas destriparlo y fallas. Su estómago te rechaza activamente, alimaña."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "+3PV"
+        },
+        "C": {
+          "text": {
+            "en": "Weak grip. Your foe breaks free, hurting himself in the process. You are pleased.",
+            "es": "Agarre débil. Tu enemigo se libera, haciéndose daño. Estás complacido."
+          },
+          "textGore": {
+            "en": "They free themselves by hurting themselves. They don't even need you to attack well to end up worse off.",
+            "es": "Se libera haciéndose daño solo. Ni siquiera necesita que ataques bien para salir perjudicado."
+          },
+          "effects": {
+            "hits": 2,
+            "bleedPerRound": 1
+          },
+          "notation": "+2PV - d"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to the lower leg. If unarmored there, you cause some damage.",
+            "es": "Golpe en la parte baja de la pierna. Si no tiene armadura allí le causas algo de daño."
+          },
+          "textGore": {
+            "en": "No greaves: slashes the calf and it bleeds. A vermin just wounded your leg. Meditate on that.",
+            "es": "Sin grebas te raja la pantorrilla y sangra. Una alimaña acaba de herirte en la pierna. Medita."
+          },
+          "effects": {
+            "ifArmored": {
+              "hits": 5,
+              "bleedPerRound": 1
+            }
+          },
+          "notation": "sin grebas: +5PV - d"
+        },
+        "E": {
+          "text": {
+            "en": "Forceful impact to the leg. Your foe watches as you pierce the skin of his thigh.",
+            "es": "Impacto con fuerza en la pierna. Tu enemigo observa como atraviesas la piel de su muslo."
+          },
+          "textGore": {
+            "en": "You pierce through the thigh. Blood flows. A vermin is starting to become genuinely dangerous. Bad news.",
+            "es": "Le atraviesas el muslo. La sangre cae. Una alimaña empieza a ser genuinamente peligrosa. Mal asunto."
+          },
+          "effects": {
+            "hits": 3,
+            "bleedPerRound": 1
+          },
+          "notation": "+3PV - d"
+        }
+      }
+    },
+    {
+      "min": 46,
+      "max": 50,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Poorly executed. You lose a nail. Your attack is uncertain.",
+            "es": "Pobremente ejecutado. Pierdes una uña. Tu ataque es inseguro."
+          },
+          "textGore": {
+            "en": "Four points of damage but you lose a claw in the process. Even your victories come at a ridiculous price, vermin.",
+            "es": "Cuatro puntos de daño pero pierdes una uña en el proceso. Hasta tus victorias tienen un precio ridículo, alimaña."
+          },
+          "effects": {
+            "hits": 4,
+            "penalty": {
+              "value": -5,
+              "rounds": 2
+            }
+          },
+          "notation": "+4PV - 2(-5)"
+        },
+        "B": {
+          "text": {
+            "en": "Shallow cut to your foe's flank. He dodges the worst of it.",
+            "es": "Corte poco profundo en un costado de tu enemigo. Logra esquivar lo peor."
+          },
+          "textGore": {
+            "en": "Manages to dodge the worst. From a vermin. The worst a vermin can do is dodgeable. Think about it.",
+            "es": "Logra esquivar lo peor. De una alimaña. Lo peor de una alimaña es esquivable. Piénsalo."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "+3PV"
+        },
+        "C": {
+          "text": {
+            "en": "Powerful strike to the flank that fails to break the skin. Your foe turns to get a better look at you.",
+            "es": "Golpe poderoso en el costado pero que no logra traspasar la piel. Tu enemigo se gira para verte mejor."
+          },
+          "textGore": {
+            "en": "You don't break the skin. A vermin with less strength than a sickly child. Disappointing.",
+            "es": "No traspasas la piel. Una alimaña con menos fuerza que un niño enfermo. Decepcionante."
+          },
+          "effects": {
+            "hits": 4
+          },
+          "notation": "+4PV"
+        },
+        "D": {
+          "text": {
+            "en": "Unexpected jab to the flank. You are pleased. Your foe clutches his side.",
+            "es": "Pinchazo inesperado en el costado. Estás contento. Tu enemigo se agarra el costado."
+          },
+          "textGore": {
+            "en": "Puncture in the side that bleeds. A vermin just made their side bleed. This is getting complicated.",
+            "es": "Pinchazo en el costado que sangra. Una alimaña acaba de hacerle sangrar el costado. Esto se complica."
+          },
+          "effects": {
+            "hits": 3,
+            "bleedPerRound": 1
+          },
+          "notation": "+3PV - d"
+        },
+        "E": {
+          "text": {
+            "en": "You twist around to deliver a strong impact to your foe's back. He leaps away.",
+            "es": "Te revuelves para asestar un impacto fuerte en la espalda del enemigo. Se aleja en un salto."
+          },
+          "textGore": {
+            "en": "You hit them hard in the back. Must stop for a moment. A vermin just interrupted combat. Note it down.",
+            "es": "Le golpeas fuerte en la espalda. Debe parar un momento. Una alimaña acaba de interrumpir el combate. Anótalo."
+          },
+          "effects": {
+            "hits": 5,
+            "mustParryRounds": 1,
+            "bleedPerRound": 1
+          },
+          "notation": "+5PV - X - d"
+        }
+      }
+    },
+    {
+      "min": 51,
+      "max": 55,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Impact to the chest that does some damage.",
+            "es": "Impacto en el pecho que hace algo de daño."
+          },
+          "textGore": {
+            "en": "Three points of real damage. For a vermin, that's already a serious blow. Involuntary respect.",
+            "es": "Tres puntos de daño real. Para ser una alimaña, eso ya es un golpe serio. Respeto involuntario."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "+3PV"
+        },
+        "B": {
+          "text": {
+            "en": "Deep cut that produces some damage.",
+            "es": "Corte profundo que produce algo de daño."
+          },
+          "textGore": {
+            "en": "Deep cut that bleeds well. A vermin just inflicted a serious wound. This shouldn't be happening.",
+            "es": "Corte profundo que sangra bien. Una alimaña acaba de hacer una herida seria. Esto no debería estar pasando."
+          },
+          "effects": {
+            "hits": 3,
+            "bleedPerRound": 1
+          },
+          "notation": "+3PV - d"
+        },
+        "C": {
+          "text": {
+            "en": "Weak strike to the chest catches him off guard. You are surprised it has so much effect.",
+            "es": "Golpe débil en el pecho que lo coge de improviso. Te sorprende que tenga tanto efecto."
+          },
+          "textGore": {
+            "en": "You stun them for two rounds. A vermin just stunned someone. Two rounds. Incredible.",
+            "es": "Le aturdes dos asaltos. Una alimaña acaba de aturdir a alguien. Dos asaltos. Increíble."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 2
+          },
+          "notation": "+4PV - 2O"
+        },
+        "D": {
+          "text": {
+            "en": "Slash to the stomach. If he has no metal armor, you leave a rather ugly open wound.",
+            "es": "Corte en el estómago. Si no tiene armadura metálica, le dejas un corte abierto bastante feo."
+          },
+          "textGore": {
+            "en": "No armor: you open their abdomen. A vermin just caused a bleeding abdominal wound. What a weird day.",
+            "es": "Sin armadura le abres el abdomen. Una alimaña acaba de hacer una herida abdominal sangrante. Qué día más raro."
+          },
+          "effects": {
+            "ifArmored": {
+              "hits": 5,
+              "bleedPerRound": 3
+            }
+          },
+          "notation": "sin armadura en el abdomen: +5PV - 3d"
+        },
+        "E": {
+          "text": {
+            "en": "You cling to the garments on the shield arm. Your foe cannot use that arm for 1 round.",
+            "es": "Te agarras a los ropajes del brazo del escudo. Tu enemigo no puede usar ese brazo durante 1 asalto."
+          },
+          "textGore": {
+            "en": "You immobilize their shield arm for a full round. A vermin just disabled an arm. Take a moment.",
+            "es": "Le inmovilizas el brazo del escudo un asalto entero. Una alimaña acaba de inutilizar un brazo. Tómatelo un momento."
+          },
+          "effects": {
+            "hits": 6
+          },
+          "notation": "+6PV - M"
+        }
+      }
+    },
+    {
+      "min": 56,
+      "max": 60,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Minor wound to the thigh. You break any ornaments there. You promise more of the same.",
+            "es": "Herida leve en el muslo. Rompes los adornos que tuviese. Prometes más de lo mismo."
+          },
+          "textGore": {
+            "en": "Minor wound that bleeds. A vermin just left you with a bleeding thigh. Starting to get concerning.",
+            "es": "Herida leve que sangra. Una alimaña acaba de dejarte con una hemorragia en el muslo. Empieza a ser preocupante."
+          },
+          "effects": {
+            "hits": 1,
+            "bleedPerRound": 1
+          },
+          "notation": "+1PV - d"
+        },
+        "B": {
+          "text": {
+            "en": "You scratch your foe's skin but fail to break it.",
+            "es": "Arañas la piel de tu enemigo, pero no logras hendirla."
+          },
+          "textGore": {
+            "en": "Six points of damage without breaking the skin. A vermin just dealt a serious blow without even cutting you. Fascinating.",
+            "es": "Seis puntos de daño pero no abres la piel. Una alimaña acaba de darte un golpe serio sin ni siquiera cortarte. Fascinante."
+          },
+          "effects": {
+            "hits": 6
+          },
+          "notation": "+6PV"
+        },
+        "C": {
+          "text": {
+            "en": "Your original attack fails, but as consolation his thigh presents itself.",
+            "es": "Tu ataque original falla, pero como consolación te ofrece su muslo."
+          },
+          "textGore": {
+            "en": "Stunned and cannot parry for two rounds. A vermin just controlled your combat for two rounds. Shameful.",
+            "es": "Aturdido y sin poder parar dos asaltos. Una alimaña acaba de controlarte el combate durante dos asaltos. Vergonzoso."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 1,
+            "noParryRounds": 2
+          },
+          "notation": "+4PV - O - 2M"
+        },
+        "D": {
+          "text": {
+            "en": "Your attack reaches the back of your foe's thigh, momentarily unbalancing him.",
+            "es": "Tu ataque alcanza la parte trasera del muslo de tu enemigo, quedando desequilibrado momentáneamente."
+          },
+          "textGore": {
+            "en": "Stunned and cannot parry for two rounds via the back of the thigh. A vermin just outmaneuvered you. This is going badly.",
+            "es": "Aturdido y sin poder parar dos asaltos por la parte trasera del muslo. Una alimaña acaba de ganarte la posición. Esto va mal."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 1,
+            "noParryRounds": 2
+          },
+          "notation": "+6PV - O - 2M"
+        },
+        "E": {
+          "text": {
+            "en": "You open a gash in your foe's thigh. The expression on his face tells you victory is near.",
+            "es": "Abres una brecha en el muslo de tu enemigo. La expresión de su cara te dice que la victoria está cerca."
+          },
+          "textGore": {
+            "en": "Opens the thigh with three bleeds and controls you for three rounds. A vermin just completely dominated you. Panic justified.",
+            "es": "Le abre el muslo con tres hemorragias y te controla tres asaltos. Una alimaña acaba de dominarte por completo. Pánico justificado."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 1,
+            "noParryRounds": 3
+          },
+          "notation": "+7PV - O - 3M"
+        }
+      }
+    },
+    {
+      "min": 61,
+      "max": 65,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Minor wound to the forearm. You are doing very well, keep it up.",
+            "es": "Leve herida en el antebrazo. Lo estás haciendo muy bien, sigue así."
+          },
+          "textGore": {
+            "en": "Forearm wound with two bleeds. A vermin just gave you a serious bleeding wound. Seek help.",
+            "es": "Herida en el antebrazo con dos hemorragias. Una alimaña acaba de hacerte una herida seria con hemorragia. Busca ayuda."
+          },
+          "effects": {
+            "hits": 2,
+            "bleedPerRound": 2
+          },
+          "notation": "+2PV - 2d"
+        },
+        "B": {
+          "text": {
+            "en": "Angled strike to the forearm leaves an ugly scar. It has lacerated enough to bleed.",
+            "es": "Golpe inclinado en el antebrazo que deja una fea cicatriz. Ha lacerado lo suficiente como para que sangre."
+          },
+          "textGore": {
+            "en": "Ugly scar with two bleeds. A vermin just left you with a permanent scar and bleeding. Get well soon.",
+            "es": "Cicatriz fea con dos hemorragias. Una alimaña acaba de dejarte una cicatriz permanente con hemorragia. Que te mejores."
+          },
+          "effects": {
+            "hits": 3,
+            "bleedPerRound": 2
+          },
+          "notation": "+3PV - 2d"
+        },
+        "C": {
+          "text": {
+            "en": "Your foe blocks the attack with his arm but you manage to tear it open as payment. The damage is considerable before he can break free.",
+            "es": "Tu enemigo bloquea el ataque con su brazo pero logras rasgárselo como pago. El daño ha sido considerable antes de poder liberarse."
+          },
+          "textGore": {
+            "en": "Slashes their arm while they block. Must stop for two rounds and bleeds. A vermin just controlled and wounded you. Bad day.",
+            "es": "Le raja el brazo mientras bloquea. Debe parar dos asaltos y sangra. Una alimaña acaba de controlarte y herirte. Mal día."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 2,
+            "bleedPerRound": 2
+          },
+          "notation": "+3PV - 2X - 2d"
+        },
+        "D": {
+          "text": {
+            "en": "You latch onto the forearm. Your foe shakes his arm trying to free himself. You let go and move to a better position.",
+            "es": "Te agarras al antebrazo. Tu enemigo sacude el brazo intentando liberarse de ti. Le dejas y te mueves a una mejor posición."
+          },
+          "textGore": {
+            "en": "You shred their forearm, they must stop, bleed, and you gain tactical advantage. A vermin just humiliated you tactically. Legendary.",
+            "es": "Le destrozas el antebrazo, debe parar, sangra y encima ganas ventaja táctica. Una alimaña acaba de humillarte tácticamente. Legendario."
+          },
+          "effects": {
+            "hits": 5,
+            "mustParryRounds": 2,
+            "bleedPerRound": 2,
+            "attackerBonus": 10
+          },
+          "notation": "+5PV - 2X - 2d - (+10)"
+        },
+        "E": {
+          "text": {
+            "en": "Slash to the chest and upper arm. The blow causes a bruise then leaves an open gash in the arm.",
+            "es": "Corte en el pecho y la parte superior del brazo. El golpe causa una magulladura para luego dejar una brecha abierta en el brazo."
+          },
+          "textGore": {
+            "en": "Cut across chest and arm. Stunned two rounds and bleeding. A vermin just wounded you in two places simultaneously. Consider retreating.",
+            "es": "Corte en pecho y brazo. Aturdido dos asaltos y sangrando. Una alimaña acaba de herirte en dos sitios simultáneamente. Considera retirarte."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 2,
+            "bleedPerRound": 3
+          },
+          "notation": "+6PV - 2O - 3d"
+        }
+      }
+    },
+    {
+      "min": 66,
+      "max": 66,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You find a delicious vulnerable spot to exploit. Your foe leaps away from your gnawing, losing balance in the attempt to escape.",
+            "es": "Encuentras un apetitoso lugar vulnerable que explotar. Tu enemigo salta lejos de tus chupetones, desequilibrándose en el intento de escapar."
+          },
+          "textGore": {
+            "en": "Stunned, cannot parry, bleeding. A vermin just took complete control of you for several rounds. This is a nightmare.",
+            "es": "Aturdido, no puede parar, sangrando. Una alimaña acaba de controlarte completamente durante varios asaltos. Esto es una pesadilla."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "bleedPerRound": 3
+          },
+          "notation": "+4PV - 2O⊗ - 2M"
+        },
+        "B": {
+          "text": {
+            "en": "Your strike reaches your foe's calf. He pulls away violently, injuring himself further. Do your best before he breaks free entirely.",
+            "es": "Tu golpe alcanza la pantorrilla de tu enemigo. Se aleja de ti violentamente, hiriéndose un poco más. Haz lo mejor que sepas antes de que se libere del todo."
+          },
+          "textGore": {
+            "en": "Stunned, -20 permanent. A vermin just left you with a permanent -20 penalty. Tell your grandchildren about it.",
+            "es": "Aturdido, -20 permanente. Una alimaña acaba de dejarte con una penalización permanente de -20. Cuéntaselo a tus nietos."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 2,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "+5PV - 2O - (-20)"
+        },
+        "C": {
+          "text": {
+            "en": "Violent movement striking your foe's shoulder, arm, and wrist. Your foe convulses from the cruel attack. He drops his weapon and staggers back 3 meters. You remain with your prey seeking advantage.",
+            "es": "Movimiento violento que alcanza el hombro, brazo y muñeca de tu enemigo. Tu enemigo se convulsiona por el cruel ataque. Deja caer su arma y retrocede hacia atrás 3 metros. Permaneces con tu presa intentando conseguir ventaja."
+          },
+          "textGore": {
+            "en": "Entire arm convulses. Drops weapon, stumbles back three meters. A vermin just DISARMED you. DISARMED. Process that.",
+            "es": "Le convulsiona el brazo entero. Suelta el arma, retrocede tres metros. Una alimaña acaba de desarmarte. DESARMARTE. Procesa eso."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 1,
+            "attackerBonus": 10
+          },
+          "notation": "+4PV - O - (+10)"
+        },
+        "D": {
+          "text": {
+            "en": "Incredible strike to the head. If unhelmed, you leave his scalp a shapeless bleeding mass. To press your advantage you wrench your foe's head sideways.",
+            "es": "Increíble golpe en la cabeza. Si no tiene yelmo, dejas su cuero cabelludo convertido en una masa informe sangrante. Para aprovecharte de tu ventaja ladeas la cabeza de tu enemigo."
+          },
+          "textGore": {
+            "en": "No helm: scalp turned into a blood pizza with eight bleeds. A vermin just disfigured your head.",
+            "es": "Sin yelmo: cuero cabelludo convertido en una pizza de sangre con ocho hemorragias. Una alimaña acaba de desfigurarte la cabeza."
+          },
+          "effects": {
+            "hits": 4,
+            "ifArmored": {
+              "hits": 7,
+              "noParryRounds": 6
+            }
+          },
+          "notation": "con yelmo: +4PV | sin yelmo: +7PV - 8d"
+        },
+        "E": {
+          "text": {
+            "en": "Bizarre strike destroys 1 eye and leaves the other without vision for 2 days. Foe falls and is helpless for one hour. He will need help even to stand. His appearance is modified by -20.",
+            "es": "Golpe estrambótico que destruye 1 ojo y deja el otro sin visión durante 2 días. El enemigo cae y queda indefenso durante una hora. Necesitará ayuda incluso para permanecer en pie. Su apariencia se modifica en -20."
+          },
+          "textGore": {
+            "en": "One eye destroyed, the other useless for two days. Incapacitated. -95 permanent. A fist-sized creature just crippled you forever. LEGENDARY.",
+            "es": "Un ojo destruido, el otro inútil dos días. Incapacitado. -95 permanente. Una criatura del tamaño de un puño acaba de incapacitarte para siempre. LEGENDARIO."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 24,
+            "noParryRounds": 24,
+            "penalty": {
+              "value": -95
+            },
+            "outcome": "incapacitation"
+          },
+          "notation": "+15PV - 24O⊗ - (-95)"
+        }
+      }
+    },
+    {
+      "min": 67,
+      "max": 70,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Cut to your foe's shoulder. Not fatal, but one must start somewhere.",
+            "es": "Corte en el hombro de enemigo. No es mortal pero por algo se comienza."
+          },
+          "textGore": {
+            "en": "Shoulder cut that bleeds and forces a stop. A vermin just interrupted your combat with a bleeding shoulder wound.",
+            "es": "Corte en el hombro que sangra y obliga a parar. Una alimaña acaba de interrumpir tu combate con una herida sangrante en el hombro."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1,
+            "bleedPerRound": 1
+          },
+          "notation": "+3PV - X - d"
+        },
+        "B": {
+          "text": {
+            "en": "Your claws strike a piece of metal in their path. What a dreadful sound!",
+            "es": "Las uñas alcanzan un trozo de metal en su recorrido. ¡qué sonido tan desagradable!"
+          },
+          "textGore": {
+            "en": "Stunned one round and bleeding. A vermin just stunned you and made you bleed. Simultaneously. Consider a career change.",
+            "es": "Aturdido un asalto y sangrando. Una alimaña acaba de aturdirte y hacerte sangrar. Simultáneamente. Considera cambiar de profesión."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 1,
+            "bleedPerRound": 1
+          },
+          "notation": "+4PV - O - M"
+        },
+        "C": {
+          "text": {
+            "en": "You unbalance your foe with a claw strike to the shoulder. He staggers away.",
+            "es": "Desequilibras a tu enemigo con un golpe de garra en el hombro. Se aleja tambaleándose."
+          },
+          "textGore": {
+            "en": "Stunned, bleeding, -20 permanent. A vermin just left you with permanent damage. A vermin. Permanent.",
+            "es": "Aturdido, sangrando, -20 permanente. Una alimaña acaba de dejarte con daño permanente. Una alimaña. Permanente."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "+5PV - O - 2M(-20)"
+        },
+        "D": {
+          "text": {
+            "en": "Graceful slash to the shoulder spatters blood across your foe's face. Your foe hesitates.",
+            "es": "Corte con gracia en el hombro que salpica de sangre la cara de tu enemigo. Tu enemigo duda."
+          },
+          "textGore": {
+            "en": "Stunned, cannot parry, bleeding. Your own blood in your face. A vermin just completely dominated you. Humiliating.",
+            "es": "Aturdido, no puede parar, sangrando. Tu propia sangre en la cara. Una alimaña acaba de dominarte completamente. Humillante."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "bleedPerRound": 2
+          },
+          "notation": "+6PV - 2O⊗ - 2M"
+        },
+        "E": {
+          "text": {
+            "en": "Inspired strike to the shoulder drives your foe back. You tear tendons and cause damage.",
+            "es": "Golpe inspirado en el hombro que hace retroceder a tu enemigo. Rasgas tendones y causas daño."
+          },
+          "textGore": {
+            "en": "Stunned, cannot parry, -20 permanent, severed tendons. A vermin just left you with permanent tendon damage. Tendons don't regenerate well. Enjoy.",
+            "es": "Aturdido, no puede parar, -20 permanente, tendones rotos. Una alimaña acaba de dejarte con daño permanente en los tendones. Los tendones no regeneran bien. Que lo disfrutes."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 3,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "+7PV - 3O⊗ - (-20)"
+        }
+      }
+    },
+    {
+      "min": 71,
+      "max": 75,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your charge reaches the lower leg. You gain initiative.",
+            "es": "Tu arremetida alcanza la parte baja de la pierna. Obtienes la iniciativa."
+          },
+          "textGore": {
+            "en": "No armor: you bleed and a vermin has wounded your leg. With armor: four fewer hits. Armor saved you today. Tomorrow maybe not.",
+            "es": "Sin armadura: sangras y una alimaña te ha herido en la pierna. Con armadura: cuatro puntos menos. La armadura te salvó hoy. Mañana quizás no."
+          },
+          "effects": {
+            "hits": 1,
+            "bleedPerRound": 2,
+            "ifArmored": {
+              "hits": 4
+            }
+          },
+          "notation": "sin armadura en la pierna: +1PV - 2d | con armadura en la pierna: +4PV"
+        },
+        "B": {
+          "text": {
+            "en": "You cling to your foe's skin. If unarmored, you tear away a strip of skin. Your foe struggles to shake you off.",
+            "es": "Te aferras a la piel de tu enemigo. Si no tiene armadura, logras arrancarle una tira de piel. Tu enemigo lucha para deshacerse de ti."
+          },
+          "textGore": {
+            "en": "No armor: tears flesh from your leg, must stop and you bleed. With armor: six hits. A vermin just tore off your flesh. Literally.",
+            "es": "Sin armadura: te arranca carne de la pierna, debe parar y sangras. Con armadura: seis puntos. Una alimaña acaba de arrancarte carne. Literal."
+          },
+          "effects": {
+            "hits": 6,
+            "ifArmored": {
+              "hits": 3,
+              "mustParryRounds": 2,
+              "bleedPerRound": 2
+            }
+          },
+          "notation": "con armadura en la pierna: +0PV | sin armadura en la pierna: +3PV - 2X - 2d"
+        },
+        "C": {
+          "text": {
+            "en": "You sever a calf muscle on your foe. You have initiative next round.",
+            "es": "Sajas un músculo de la pantorrilla de tu enemigo. Tienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "en": "Stunned, cannot parry, bleeding, -20 permanent. A vermin just permanently wounded your calf. Slashed muscles don't forgive.",
+            "es": "Aturdido, no puede parar, sangrando, -20 permanente. Una alimaña acaba de herirte de forma permanente en la pantorrilla. Los músculos sajados no perdonan."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 2,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "+5PV - 2O - 2M - (-20)"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to the lower leg. If unarmored, you leave a fine bruise. Your foe stumbles backward trying to avoid you.",
+            "es": "Golpe en la parte baja de la pierna. Si no tiene armadura le dejas una bonita magulladura. Tu enemigo tropieza hacia atrás intentando evitarte."
+          },
+          "textGore": {
+            "en": "With or without armor you end up stunned and unable to parry in different ways. A vermin just took complete control. No escape.",
+            "es": "Con o sin armadura acabas aturdido y sin poder parar de distintas formas. Una alimaña acaba de controlarte completamente. No hay escapatoria."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "noParryRounds": 1,
+            "ifArmored": {
+              "hits": 3,
+              "stunnedRounds": 1
+            }
+          },
+          "notation": "con armadura en la pierna: +0PV - 2O - M | sin armadura en la pierna: +3PV - O"
+        },
+        "E": {
+          "text": {
+            "en": "Cruel impact to the leg bleeds profusely. Your foe tries to stop the hemorrhage, cupping blood in his hands.",
+            "es": "Impacto cruel en la pierna que sangra en abundancia. Tu enemigo intenta parar la hemorragia recogiendo la sangre con las manos."
+          },
+          "textGore": {
+            "en": "Leg bleeds four hits per round while you try to stop the hemorrhage with your hands. A vermin just condemned you to bleed out without help. Brilliant.",
+            "es": "La pierna sangra cuatro puntos por asalto mientras intentas parar la hemorragia con las manos. Una alimaña acaba de condenarte a morir desangrado si no te ayudan. Brillante."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 3,
+            "bleedPerRound": 4
+          },
+          "notation": "+5PV - 3O - 4d"
+        }
+      }
+    },
+    {
+      "min": 76,
+      "max": 80,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Weak but precise strike to the arm. Your foe shakes you off but you still manage to wound him.",
+            "es": "Débil pero preciso golpe en el brazo. Tu enemigo logra sacudírsete de encima pero aún así consigues hacerle daño."
+          },
+          "textGore": {
+            "en": "Stunned and bleeding. A vermin just stunned you and made you bleed from the arm. Starting to be a real and serious threat.",
+            "es": "Aturdido y sangrando. Una alimaña acaba de aturdirte y hacerte sangrar en el brazo. Empieza a ser una amenaza real y seria."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1,
+            "bleedPerRound": 1
+          },
+          "notation": "+3PV - O - d"
+        },
+        "B": {
+          "text": {
+            "en": "Strong but imprecise strike to the arm inflicts a respectable wound. You are proud to be its author.",
+            "es": "Golpe fuerte pero impreciso en el brazo que provoca una herida de tamaño respetable. Estás orgulloso de ser un autor."
+          },
+          "textGore": {
+            "en": "Bleeding with hemorrhage and -15 permanent. A vermin just left you with permanent arm damage. Forever. A vermin.",
+            "es": "Sangrando con hemorragia y -15 permanente. Una alimaña acaba de dejarte con daño permanente en el brazo. Para siempre. Una alimaña."
+          },
+          "effects": {
+            "hits": 5,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -15
+            }
+          },
+          "notation": "+5PV - 2d - (-15)"
+        },
+        "C": {
+          "text": {
+            "en": "You reach your foe's abdomen with a solid blow. You sever muscle and tendons. He clings to his weapon.",
+            "es": "Alcanzas a tu enemigo en el abdomen con un buen golpe. Cortas el músculo y los tendones. Se aferra a su arma."
+          },
+          "textGore": {
+            "en": "Stunned, bleeding, -25 permanent. A vermin just permanently wounded your abdomen. Muscles and tendons severed. Permanent.",
+            "es": "Aturdido, sangrando, -25 permanente. Una alimaña acaba de herirte de forma permanente en el abdomen. Músculos y tendones cortados. Permanente."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 2,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -25
+            }
+          },
+          "notation": "+5PV - 2O - 2d - (-25)"
+        },
+        "D": {
+          "text": {
+            "en": "You mercilessly tear his arm. He breaks free and staggers back. You have won this round.",
+            "es": "Desgarras sin piedad su brazo. Se libera y retrocede tambaleándose. Has ganado este asalto."
+          },
+          "textGore": {
+            "en": "Stunned, cannot parry, -25 permanent. A vermin just won the round with permanent damage. You stagger backwards. This is a beating.",
+            "es": "Aturdido, no puede parar, -25 permanente. Una alimaña acaba de ganarte el asalto con daño permanente. Retrocedes tambaleándose. Esto es una paliza."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 3,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -25
+            }
+          },
+          "notation": "+5PV - 3O - 2M - (-25)"
+        },
+        "E": {
+          "text": {
+            "en": "Cunning attack to the arm inflicts a troublesome wound. What appears to be a minor injury is producing too much blood. Your foe does not fall but staggers greatly.",
+            "es": "Astuto ataque en el brazo que provoca una herida problemática a tu enemigo. Lo que aparenta ser una herida leve está produciendo demasiada sangre. Tu enemigo no cae pero se tambalea mucho."
+          },
+          "textGore": {
+            "en": "Stunned and bleeding three hits. A vermin just left you staggering with unstoppable hemorrhage. This is getting ugly.",
+            "es": "Aturdido y sangrando tres puntos. Una alimaña acaba de dejarte tambaleándote con una hemorragia que no para. Esto se pone feo."
+          },
+          "effects": {
+            "hits": 2,
+            "stunnedRounds": 2,
+            "bleedPerRound": 3
+          },
+          "notation": "+2PV - 2O - 3d"
+        }
+      }
+    },
+    {
+      "min": 81,
+      "max": 85,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Impact to the face. He panics and stumbles back 1.5 meters. You land ready and prepared for another attack.",
+            "es": "Impacto en la cara. Entra en pánico y retrocede a trompicones 1,5 metros. Caes listo y preparado para otro ataque."
+          },
+          "textGore": {
+            "en": "Stunned and bleeding from the face. A vermin just put raw terror in your body and made your face bleed. Panic. With reason.",
+            "es": "Aturdido y sangrando en la cara. Una alimaña acaba de meterte el pánico en el cuerpo y hacerte sangrar la cara. Entra en pánico. Con razón."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 1,
+            "bleedPerRound": 2
+          },
+          "notation": "+4PV - O - 2M"
+        },
+        "B": {
+          "text": {
+            "en": "Flying strike to the face.",
+            "es": "Golpe volante en la cara."
+          },
+          "textGore": {
+            "en": "No facial armor: stunned three rounds and bleeding. With armor: just must stop one. A vermin just wrecked your face.",
+            "es": "Sin armadura facial: aturdido tres asaltos y sangrando. Con armadura: solo debe parar uno. Una alimaña acaba de dejarte la cara en muy mal estado."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1,
+            "ifArmored": {
+              "stunnedRounds": 3,
+              "bleedPerRound": 3
+            }
+          },
+          "notation": "con armadura facial: +3PV - X | sin armadura facial: +3PV - 3d"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to the head. You knock his helm off. If unhelmed, he has an ugly gash on his scalp.",
+            "es": "Golpe en la cabeza. Logras quitarle el yelmo. Si no tiene yelmo, tiene un feo corte en su cuero cabelludo."
+          },
+          "textGore": {
+            "en": "No helm: stunned, bleeding, -40 permanent. With helm: three hits. The helm is the only thing between you and permanent disfigurement. Thank the helm.",
+            "es": "Sin yelmo: aturdido, sangrando, -40 permanente. Con yelmo: tres puntos. El yelmo es lo único entre tú y la desfiguración permanente. Gracias al yelmo."
+          },
+          "effects": {
+            "hits": 3,
+            "ifArmored": {
+              "hits": 5,
+              "stunnedRounds": 1,
+              "bleedPerRound": 2,
+              "penalty": {
+                "value": -40
+              }
+            }
+          },
+          "notation": "con yelmo: +3PV | sin yelmo: +5PV - O - 2M - (-40)"
+        },
+        "D": {
+          "text": {
+            "en": "Acrobatic strike to the face. If he has no facial protection, he will need some after his nose heals.",
+            "es": "Golpe acrobático en la cara. Si no tiene protección facial deberá conseguirla después de que su nariz logre sanar."
+          },
+          "textGore": {
+            "en": "No facial protection: stunned three rounds, bleeding, -40 permanent. With protection: just stunned. A vermin just marked you for life if you had no protection.",
+            "es": "Sin protección facial: aturdido tres asaltos, sangrando, -40 permanente. Con protección: solo aturdido. Una alimaña acaba de dejarte marcado de por vida si no llevabas protección."
+          },
+          "effects": {
+            "hits": 5,
+            "ifArmored": {
+              "stunnedRounds": 3,
+              "bleedPerRound": 3,
+              "penalty": {
+                "value": -40
+              }
+            }
+          },
+          "notation": "con armadura facial: +5PV - 3O - M | sin armadura facial: +5PV - 3d - (-40)"
+        },
+        "E": {
+          "text": {
+            "en": "Slash between your foe's fingers. If he has metal gauntlets, no effect.",
+            "es": "Corte entre los dedos de tu enemigo. Si tiene guantelete metálico no le pasa nada."
+          },
+          "textGore": {
+            "en": "Stunned nine rounds and bleeding. No gauntlet: fingers useless. A vermin just disabled your fingers for nine rounds. Nine. Rounds.",
+            "es": "Aturdido nueve asaltos y sangrando. Sin guante: dedos inservibles. Una alimaña acaba de inutilizarte los dedos durante nueve asaltos. Nueve. Asaltos."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 9,
+            "bleedPerRound": 3
+          },
+          "notation": "+8PV - 9O - 3M"
+        }
+      }
+    },
+    {
+      "min": 86,
+      "max": 90,
+      "results": {
+        "A": {
+          "text": {
+            "en": "A sudden, well-placed impact that makes you feel powerful in the midst of battle. Your foe is convinced of it.",
+            "es": "Un impacto repentino bien situado que hace sentir poderoso en medio de la batalla. Tu enemigo está convencido de ello."
+          },
+          "textGore": {
+            "en": "Stunned two rounds. A vermin just stunned you for two full rounds. In the heat of battle. A vermin.",
+            "es": "Aturdido dos asaltos. Una alimaña acaba de aturdirte dos asaltos completos. En el fragor de la batalla. Una alimaña."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 2
+          },
+          "notation": "+6PV - 2O"
+        },
+        "B": {
+          "text": {
+            "en": "Slash to the neck. You think you have just killed him, though the wound is not fatal. Your foe staggers, terrified of death.",
+            "es": "Corte en el cuello. Piensas que acabas de matarle aunque la herida no es mortal. Tu enemigo se tambalea aterrorizado por la muerte."
+          },
+          "textGore": {
+            "en": "Stunned three rounds, neck bleeding. A vermin just wounded your neck and stunned you for three rounds. The fear of dying to something so small has its own flavor.",
+            "es": "Aturdido tres asaltos, sangrando en el cuello. Una alimaña acaba de herirte el cuello y aturdirte tres asaltos. El miedo a morir por algo tan pequeño tiene su propio sabor."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 3,
+            "bleedPerRound": 2
+          },
+          "notation": "+5PV - 3O - 2M"
+        },
+        "C": {
+          "text": {
+            "en": "Impact to the shoulder unbalances your foe and spins him around. He struggles frantically to face you. You move to the other side to prolong the disorientation.",
+            "es": "Impacto en el hombro que desequilibra a tu enemigo y le hace girar. Lucha frenético por encararte. Te mueves hacia el otro lado para prolongar el efecto de desorientación."
+          },
+          "textGore": {
+            "en": "Stunned, cannot parry. A vermin just spun you around, disoriented you, and controlled you for several rounds. Small but absolutely terrifying.",
+            "es": "Aturdido, no puede parar. Una alimaña acaba de hacerte girar, desorientarte y controlarte durante varios asaltos. Pequeña pero absolutamente aterradora."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          },
+          "notation": "+6PV - 2O⊗"
+        },
+        "D": {
+          "text": {
+            "en": "You grip your foe's weapon arm tightly. He tries to hurl you away but cannot, finally having to drop his weapon. You lose your grip.",
+            "es": "Te agarras con fuerza al brazo del arma de tu enemigo. Intenta lanzarte lejos de él pero no puede, teniendo que dejar caer finalmente su arma. Pierdes tu agarre."
+          },
+          "textGore": {
+            "en": "Stunned and disarmed. A vermin just took your weapon and stunned you. No weapon. From a vermin. Reflect.",
+            "es": "Aturdido y desarmado. Una alimaña acaba de quitarte el arma y aturdirte. Sin arma. Por una alimaña. Reflexiona."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 2
+          },
+          "notation": "+5PV - O"
+        },
+        "E": {
+          "text": {
+            "en": "You rip into your foe's lower back with a double slash. Both wounds are deep and dirty. Blood covers you and your foe, lending a brutal air to the combat.",
+            "es": "Rasgáis la baja espalda de tu enemigo con un doble corte. Ambas heridas son profundas y sucias. La sangre os cubre a ti y a tu enemigo dando un toque brutal al combate."
+          },
+          "textGore": {
+            "en": "Stunned, cannot parry, bleeding, -40 permanent. A vermin just left you with permanent damage, hemorrhage, and total combat control. Surrendering is a valid option.",
+            "es": "Aturdido, no puede parar, sangrando, -40 permanente. Una alimaña acaba de dejarte con daño permanente, hemorragia y control total del combate. Rendirse es una opción válida."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 3,
+            "noParryRounds": 1,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -40
+            }
+          },
+          "notation": "+4PV - 3O - M - (-40)"
+        }
+      }
+    },
+    {
+      "min": 91,
+      "max": 95,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You leap striking the head. If unhelmed, you leave a cut on his face and ear.",
+            "es": "Saltas golpeando la cabeza. Si no tiene yelmo le haces un corte en la cara y la oreja."
+          },
+          "textGore": {
+            "en": "Stunned and -30 permanent to the face. A vermin just permanently disfigured you. No helm, of course. With helm, just the scare.",
+            "es": "Aturdido y -30 permanente en la cara. Una alimaña acaba de desfigurarte permanentemente. Sin yelmo, claro. Con yelmo, solo el susto."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 2,
+            "penalty": {
+              "value": -30
+            }
+          },
+          "notation": "+3PV - 2O - (-30)"
+        },
+        "B": {
+          "text": {
+            "en": "Your foe blocks the attack with his arm, so you strike there instead of the original target. He realizes the error he has made.",
+            "es": "Tu enemigo bloquea el ataque con su brazo por lo que no lo alcanzas allí en vez del destino original. Se da cuenta del error que ha cometido."
+          },
+          "textGore": {
+            "en": "Stunned three, cannot parry three, bleeding. A vermin just hit you with six simultaneous effects. Six. Simultaneous.",
+            "es": "Aturdido tres, no puede parar tres, sangrando. Una alimaña acaba de controlarte seis efectos simultáneos. Seis. Simultáneos."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "bleedPerRound": 2
+          },
+          "notation": "+5PV - 3O⊗ - 2M"
+        },
+        "C": {
+          "text": {
+            "en": "The blow lands near the neck and cheek. Your foe is disoriented and retreats before your onslaught.",
+            "es": "El golpe aterriza cerca del cuello y la mejilla. Tu enemigo está desorientado por lo que retrocede ante tu embate."
+          },
+          "textGore": {
+            "en": "Stunned, cannot parry, bleeding, -20 permanent. A vermin just stacked four simultaneous negative effects on you. Near the neck. Consider praying.",
+            "es": "Aturdido, no puede parar, sangrando, -20 permanente. Una alimaña acaba de acumularte cuatro efectos negativos simultáneos. Cerca del cuello. Considera rezar."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "+5PV - 2O⊗ - 2M"
+        },
+        "D": {
+          "text": {
+            "en": "Clean strike driving your claws into your foe's weapon arm. The arm is rendered useless. He drops his weapon.",
+            "es": "Golpe limpio en el que clavas tus dedes en el brazo del arma de tu enemigo. El brazo queda inútil. Deja caer el arma."
+          },
+          "textGore": {
+            "en": "Stunned, cannot parry, -50 permanent, arm useless. A vermin just rendered your weapon arm useless forever. Forever. A vermin.",
+            "es": "Aturdido, no puede parar, -50 permanente, brazo inútil. Una alimaña acaba de inutilizarte el brazo del arma para siempre. Para siempre. Una alimaña."
+          },
+          "effects": {
+            "hits": 2,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -50
+            }
+          },
+          "notation": "+2O⊗ - (-50)"
+        },
+        "E": {
+          "text": {
+            "en": "Dazzling leap renders your foe unconscious and sends him crashing onto his back. He is disarmed.",
+            "es": "Deslumbrante salto que deja inconsciente a tu enemigo y le hace caer de espaldas. Queda desarmado."
+          },
+          "textGore": {
+            "en": "Incapacitated. On your back. Disarmed. A shoe-sized creature just completely incapacitated you. Get well. If you can.",
+            "es": "Incapacitado. Boca arriba. Desarmado. Una criatura del tamaño de un zapato acaba de incapacitarte completamente. Que te mejores. Si puedes."
+          },
+          "effects": {
+            "hits": 9,
+            "outcome": "incapacitation"
+          },
+          "notation": "+9PV"
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 99,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Insulting strike to your opponent's nose. If his helm has no nose guard, you destroy it. Your foe staggers before your assault.",
+            "es": "Golpe insultante en la nariz de tu contrin-cante. Si su yelmo no tiene protección para la nariz, le se la destrozas. Tu enemigo se tambalea ante tu asalto."
+          },
+          "textGore": {
+            "en": "Stunned nine rounds, bleeding, nose destroyed. No nasal protection. A vermin just broke your nose and stunned you for nine rounds. What a story to tell. If you survive.",
+            "es": "Aturdido nueve asaltos, sangrando, nariz destrozada. Sin protección nasal. Una alimaña acaba de romperte la nariz y aturdirte nueve asaltos. Qué historia para contar. Si sobrevives."
+          },
+          "effects": {
+            "stunnedRounds": 9,
+            "bleedPerRound": 3
+          },
+          "notation": "+15PV - 2O - (-30)"
+        },
+        "B": {
+          "text": {
+            "en": "Impact to the top of the head. He is blinded until the bleeding stops. Your foe drops his guard trying to halt the hemorrhage. This is your chance.",
+            "es": "Impacto en la parte superior de la cabeza. Que da cegado hasta deje de sangrar. Tu enemigo se queda con la guardia baja intentando parar la hemorragia. Esta es tu oportunidad."
+          },
+          "textGore": {
+            "en": "Stunned three, bleeding, -40 permanent. A vermin just split your head open with permanent damage. This is its moment. Yours is ending.",
+            "es": "Aturdido tres, sangrando, -40 permanente. Una alimaña acaba de dejarte la cabeza abierta con daño permanente. Esta es su oportunidad. La tuya se está acabando."
+          },
+          "effects": {
+            "stunnedRounds": 3,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -40
+            }
+          },
+          "notation": "+3O⊗ - 2M - (-40)"
+        },
+        "C": {
+          "text": {
+            "en": "Epic slash to your foe's Achilles tendon. He falls, beyond all help. His attempts to crawl away fail. He is at your disposal.",
+            "es": "Corte épico en el talón de Aquiles de tu enemigo. Cae, quedando fuera de toda ayuda. Sus intentos de alejarse gateando fallan. Lo tienes a tu disposición."
+          },
+          "textGore": {
+            "en": "Achilles tendon. Stunned, cannot parry, -75 permanent. Incapacitated. A vermin just severed your Achilles tendon. Permanent. Crawl if you want.",
+            "es": "Talón de Aquiles. Aturdido, no puede parar, -75 permanente. Incapacitado. Una alimaña acaba de seccionarte el talón de Aquiles. Permanente. Gatea si quieres."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 6,
+            "noParryRounds": 6,
+            "penalty": {
+              "value": -75
+            },
+            "outcome": "incapacitation"
+          },
+          "notation": "+5PV - 6O⊗ - (-75)"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to the face. If he has a visored helm, he is blinded and helpless while the swelling lasts. Without a visored helm, he loses one eye and is blinded in the other.",
+            "es": "Golpe en la cara. Si tiene yelmo con visor que-da ciego e indefenso mientras dure la hechazón. Si no tenía yelmo con visor, pierde un ojo y queda ciego del otro."
+          },
+          "textGore": {
+            "en": "Incapacitated. -100 permanent. A vermin just incapacitated you with the maximum possible penalty. Maximum. A vermin.",
+            "es": "Incapacitado. -100 permanente. Una alimaña acaba de incapacitarte con la penalización máxima posible. Máxima. Una alimaña."
+          },
+          "effects": {
+            "penalty": {
+              "value": -100
+            },
+            "outcome": "incapacitation"
+          },
+          "notation": "+10PV - 6O⊗ - 2M - (-95)"
+        },
+        "E": {
+          "text": {
+            "en": "Mortal strike to the head. The cut splits his skull and fells him, slamming hard into the ground. The shock of the fall and your attack is too much for him. Dies in 9 rounds.",
+            "es": "Golpe mortal en la cabeza. El corte le abre el cráneo y lo derriba, golpeando con fuerza el suelo. El choque de la caída y el shock de tu ataque es demasiado para él. Muere en 9 asaltos."
+          },
+          "textGore": {
+            "en": "Dies. Skull split open, body on the ground, nine rounds of agony wondering how a vermin could have killed him. No answer. Just blood and humiliation.",
+            "es": "Muere. El cráneo abierto, el cuerpo en el suelo, nueve asaltos de agonía mientras se pregunta cómo una alimaña pudo matarle. Sin respuesta. Solo sangre y humillación."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 100,
+      "max": 100,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to the eyes. If he has no visored helm, he loses one eye.",
+            "es": "Golpe en los ojos. Si no tiene un yelmo con visor, pierde uno de sus ojos."
+          },
+          "textGore": {
+            "en": "No visor: one eye ripped out, stunned three, cannot parry three, -75 permanent. A vermin just tore out your eye. One. Eye. A vermin.",
+            "es": "Sin visor: un ojo arrancado, aturdido tres, no puede parar tres, -75 permanente. Una alimaña acaba de arrancarte un ojo. Un. Ojo. Una alimaña."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": -75
+            }
+          },
+          "notation": "+15PV - 2O⊗ - (-75)"
+        },
+        "B": {
+          "text": {
+            "en": "Your foe leaps backward to avoid a throat slash. He falls prone. The exposed muscle is left a mangled mess.",
+            "es": "Tu enemigo salta hacia atrás para evitar un corte en la garganta. Cae derribado. Al aire libre el músculo, haciendo un estropicio."
+          },
+          "textGore": {
+            "en": "Stunned six, cannot parry six, bleeding, -50 permanent. A vermin just hit you with six simultaneous effects and permanent damage. The exposed muscle finishes the job.",
+            "es": "Aturdido seis, no puede parar seis, sangrando, -50 permanente. Una alimaña acaba de dejarte con seis efectos simultáneos y daño permanente. El músculo al aire termina el trabajo."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 6,
+            "noParryRounds": 6,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -50
+            }
+          },
+          "notation": "+6O⊗ - 2M - (-50)"
+        },
+        "C": {
+          "text": {
+            "en": "Severe impact to the head. If helmed, falls unconscious for 1-10 days. Without helm, falls dead.",
+            "es": "Impacto grave en la cabeza. Si tiene yelmo cae inconsciente durante 1-10 días. Sin yelmo cae muerto."
+          },
+          "textGore": {
+            "en": "No helm: skull crushed. Dies. With helm: unconscious for days. A vermin just killed you or knocked you out for a week. Depends on the helm. Pray for the helm.",
+            "es": "Sin yelmo: cráneo aplastado. Muere. Con yelmo: inconsciente días. Una alimaña acaba de matarte o de dejarte inconsciente una semana. Depende del yelmo. Reza por el yelmo."
+          },
+          "effects": {
+            "hits": 25,
+            "bleedPerRound": 1,
+            "outcome": "death"
+          },
+          "notation": "+25PV - d"
+        },
+        "D": {
+          "text": {
+            "en": "Impact to your foe's eyes leaves him permanently blinded. Your enemy is at your mercy.",
+            "es": "Impacto en los ojos de tu enemigo que queda ciego permanentemente. El enemigo está a tu merced."
+          },
+          "textGore": {
+            "en": "Incapacitated. Permanently blind. -95. Stunned six, cannot parry six, bleeding. At its mercy. A tiny creature just blinded you forever. LEGENDARY.",
+            "es": "Incapacitado. Ciego permanente. -95. Aturdido seis, no puede parar seis, sangrando. A su merced. Una criatura diminuta acaba de dejarte ciego para siempre. LEGENDARIO."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 6,
+            "noParryRounds": 6,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -95
+            },
+            "outcome": "incapacitation"
+          },
+          "notation": "+10PV - 6O⊗ - 2M - (-95)"
+        },
+        "E": {
+          "text": {
+            "en": "Incredible attack to the neck severs veins and arteries. Dies after 6 rounds of inactivity.",
+            "es": "Ataque increíble en el cuello que secciona las venas y arterias. Muere después de 6 asaltos de inactividad."
+          },
+          "textGore": {
+            "en": "Severs the neck arteries. Six rounds of gurgling agony staring at the ceiling, wondering how something so small could kill him. No answer. Just blood.",
+            "es": "Le secciona las arterias del cuello. Seis asaltos de agonía burbujeante mirando al techo, preguntándose cómo algo tan pequeño pudo matarle. Sin respuesta. Solo sangre."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "death"
+          },
+          "notation": "+20d"
+        }
+      }
+    }
+  ]
+}

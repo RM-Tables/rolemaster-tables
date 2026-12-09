@@ -1,0 +1,1628 @@
+{
+  "$schema": "../../../schema/result-table.schema.json",
+  "id": "15.8.3",
+  "slug": "electricity-critical",
+  "kind": "critical-table",
+  "category": "spell",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "15.8.3"
+  },
+  "name": {
+    "es": "Aciertos Críticos de Electricidad",
+    "en": "Electricity Criticals"
+  },
+  "columns": [
+    {
+      "id": "A",
+      "label": {
+        "en": "A",
+        "es": "A"
+      }
+    },
+    {
+      "id": "B",
+      "label": {
+        "en": "B",
+        "es": "B"
+      }
+    },
+    {
+      "id": "C",
+      "label": {
+        "en": "C",
+        "es": "C"
+      }
+    },
+    {
+      "id": "D",
+      "label": {
+        "en": "D",
+        "es": "D"
+      }
+    },
+    {
+      "id": "E",
+      "label": {
+        "en": "E",
+        "es": "E"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 1,
+      "max": 5,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Heavy static electricity.",
+            "es": "Mucha electricidad estática."
+          },
+          "textGore": {
+            "en": "Oh, static electricity. What an arcane triumph. A child rubbing a balloon on a carpet is more threatening than you. The foe's hair rises slightly, and that is ALL your years of study have accomplished.",
+            "es": "Oh, electricidad estática. Qué proeza arcana. Un niño frotando un globo contra su jersey es más amenazante que tú. El pelo del adversario se eriza levemente y eso es TODO lo que has conseguido con tus años de estudio."
+          },
+          "notation": "hp=0"
+        },
+        "B": {
+          "text": {
+            "en": "The foe's hair stands on end like needles.",
+            "es": "El cabello del adversario se pone tieso como escarpias."
+          },
+          "textGore": {
+            "en": "The foe's hair stands on end. Congratulations, you've achieved the effect of a dry winter day. Did they teach you that at the academy? Useless wretch, even a first-year apprentice would conjure something more impressive.",
+            "es": "El cabello del adversario se pone tieso. Enhorabuena, has conseguido el efecto de un día de viento seco. ¿Eso te enseñaron en la academia? Pedazo de inepto, hasta un aprendiz de primer año haría algo más impresionante."
+          },
+          "notation": "hp=0"
+        },
+        "C": {
+          "text": {
+            "en": "A mild electric jolt courses through the foe's body.",
+            "es": "Un leve calambrazo recorre el cuerpo del adversario."
+          },
+          "textGore": {
+            "en": "A mild jolt courses through the foe. Nothing, a minor nuisance, like sitting on a cold bench. Were you trying to cause damage, or merely hoping to be remembered? Because you've failed at both.",
+            "es": "Un calambrazo recorre al adversario. Nada, una leve molestia, como sentarse en un banco frío. ¿Pretendías causar daño o simplemente querías que se acordase de ti? Porque lo segundo tampoco lo has logrado."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "hp=1"
+        },
+        "D": {
+          "text": {
+            "en": "A spark that makes the foe blink.",
+            "es": "Chispazo que hace al adversario parpadear."
+          },
+          "textGore": {
+            "en": "A spark that makes the foe blink. Literally blink. If your intention was to irritate his eyes, you should have blown dust in his face. It would have been more effective and less embarrassing for the arcane profession.",
+            "es": "Un chispazo que le hace parpadear. Literalmente parpadear. Si tu intención era molestarle los ojos, quizás deberías haber soplado polvo en su cara. Habría sido más efectivo y menos embarazoso para la profesión arcana."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "hp=2"
+        },
+        "E": {
+          "text": {
+            "en": "The air crackles and the foe feels an unpleasant tingling.",
+            "es": "El aire crepita y el adversario nota un hormigueo desagradable."
+          },
+          "textGore": {
+            "en": "The air crackles with an unpleasant tingle. The foe rubs his arms in mild discomfort. Wonderful. You've achieved the same effect as a cheap wool blanket. Did your master teach you blindfolded?",
+            "es": "El aire crepita con un hormigueo desagradable. El adversario se frota los brazos con leve incomodidad. Maravilloso. Has conseguido lo mismo que una manta de lana barata. ¿Tu maestro te enseñó con los ojos vendados?"
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "hp=3"
+        }
+      }
+    },
+    {
+      "min": 6,
+      "max": 10,
+      "results": {
+        "A": {
+          "text": {
+            "en": "A minor electrical arc reaches the foe.",
+            "es": "Un arco eléctrico menor alcanza al adversario."
+          },
+          "textGore": {
+            "en": "A minor electrical arc reaches the foe. Minor is the operative word. So minor it barely singed a hair on his arm. Your arcane ancestors weep in their graves, pathetic apprentice.",
+            "es": "Un arco eléctrico menor alcanza al adversario. Menor es la palabra clave. Tan menor que apenas le ha chamuscado un pelo del brazo. Tus ancestros arcanos lloran en sus tumbas, patético aprendiz."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "hp=1"
+        },
+        "B": {
+          "text": {
+            "en": "A discharge that rattles the foe's teeth.",
+            "es": "Descarga que hace vibrar los dientes del adversario."
+          },
+          "textGore": {
+            "en": "The discharge makes the foe's teeth chatter. His teeth. You've made his teeth chatter as if he were cold. Oh, what a spectacular display of arcane mediocrity. The ancient texts did not speak of this.",
+            "es": "La descarga hace vibrar los dientes del adversario. Los dientes. Has conseguido que le castañeteen los dientes como si tuviera frío. Oh, qué espectacular demostración de mediocridad arcana. Los textos antiguos no hablaban de esto."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "hp=2"
+        },
+        "C": {
+          "text": {
+            "en": "An electric jolt shakes the foe.",
+            "es": "Ramalazo eléctrico que sacude al adversario."
+          },
+          "textGore": {
+            "en": "An electric jolt shakes the foe. 'Shakes' is generous. He shuddered like someone stepping into a cold puddle. The electricity licks his skin leaving a wisp of smoke that dissipates before anyone notices.",
+            "es": "Un ramalazo eléctrico sacude al adversario. Sacude es generoso. Se ha estremecido como quien pisa un charco frío. La electricidad lame su piel dejando un hilillo de humo que se disipa antes de que nadie lo note."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "hp=3"
+        },
+        "D": {
+          "text": {
+            "en": "The electrical impact courses across the surface of the skin.",
+            "es": "El impacto eléctrico recorre la superficie de la piel."
+          },
+          "textGore": {
+            "en": "The electrical impact courses across the skin leaving a reddish trail of superficial burns. Superficial. Like your understanding of the arcane arts, dear. The skin blisters slightly and the foe shakes himself off in disgust.",
+            "es": "El impacto eléctrico recorre la superficie de la piel dejando un rastro rojizo de quemaduras superficiales. Superficiales. Como tu comprensión de las artes arcanas, querido. La piel se ampolla ligeramente y el adversario se sacude con asco."
+          },
+          "effects": {
+            "hits": 4
+          },
+          "notation": "hp=4"
+        },
+        "E": {
+          "text": {
+            "en": "The discharge makes him lose his step.",
+            "es": "La descarga le hace perder el paso."
+          },
+          "textGore": {
+            "en": "The discharge makes him stumble. A stumble. You have expended magical energy to make someone trip. A stone in the path would have been equally effective and wouldn't have required years of study in a tower.",
+            "es": "La descarga le hace perder el paso. Un tropezón. Has invertido energía mágica para hacer tropezar a alguien. Una piedra en el camino habría sido igual de efectiva y no habría requerido años de estudio en una torre."
+          },
+          "effects": {
+            "hits": 4,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=4 init_loss=1"
+        }
+      }
+    },
+    {
+      "min": 11,
+      "max": 15,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Unpleasant electrical current.",
+            "es": "Corriente eléctrica desagradable."
+          },
+          "textGore": {
+            "en": "Unpleasant electrical current. Unpleasant, like your technique. The foe feels a constant tingling that irritates the skin and leaves small red marks. Summer flies are more bothersome. Try again, dear.",
+            "es": "Corriente eléctrica desagradable. Desagradable, como tu técnica. El adversario siente un cosquilleo constante que le irrita la piel y le deja pequeñas marcas rojizas. Las moscas en verano son más molestas. Intenta otra vez, querido."
+          },
+          "effects": {
+            "hits": 2,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=2 init_loss=1"
+        },
+        "B": {
+          "text": {
+            "en": "The metal he carries begins to hum.",
+            "es": "El metal que lleva encima comienza a zumbar."
+          },
+          "textGore": {
+            "en": "The metal he carries begins to hum and heat up. Small sparks leap between armor joints, singeing the underclothes. The foe smells of burnt fabric and writhes uncomfortably. Adorable attempt.",
+            "es": "El metal que lleva encima comienza a zumbar y calentarse. Pequeñas chispas saltan entre las juntas de la armadura chamuscando la ropa interior. El adversario huele a tela quemada y se retuerce incómodo. Adorable intento."
+          },
+          "effects": {
+            "hits": 2,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=2 init_loss=1"
+        },
+        "C": {
+          "text": {
+            "en": "A discharge that makes him stagger.",
+            "es": "Descarga que le hace tambalearse."
+          },
+          "textGore": {
+            "en": "The discharge makes him stagger. His leg muscles contract involuntarily and he drops to one knee before rising. A wisp of smoke rises from his boots. Was that supposed to be a spell? How adorable.",
+            "es": "La descarga le hace tambalearse. Los músculos de las piernas se contraen involuntariamente y cae de rodillas un instante antes de incorporarse. Un poco de humo sale de sus botas. ¿Eso pretendía ser un hechizo? Qué adorable."
+          },
+          "effects": {
+            "hits": 3,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=3 init_loss=1"
+        },
+        "D": {
+          "text": {
+            "en": "The jolt disorients him briefly.",
+            "es": "La sacudida le desorienta brevemente."
+          },
+          "textGore": {
+            "en": "The jolt disorients him. His eyes bulge briefly and a thin thread of blood trickles from his nose. The discharge has burst minor capillaries. A minor wound from a minor spell cast by a minor mage.",
+            "es": "La sacudida le desorienta. Los ojos se le desorbitan brevemente y un fino hilo de sangre le sale por la nariz. La descarga le ha reventado capilares menores. Un daño menor para un hechizo menor lanzado por un mago menor."
+          },
+          "effects": {
+            "hits": 4,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=4 init_loss=1"
+        },
+        "E": {
+          "text": {
+            "en": "Voltaic arc aggravated by the metal of his armor.",
+            "es": "Arco voltáico agrabado por el metal de la armadura."
+          },
+          "textGore": {
+            "en": "Voltaic arc aggravated by the armor's metal. The metal pieces conduct the current and the skin beneath reddens and blisters. The smell of lightly charred flesh fills the air. At least it smells like something, which is more than I can say for your talent.",
+            "es": "Arco voltaico agravado por el metal de la armadura. Las piezas metálicas conducen la corriente y la piel bajo ellas se enrojece y ampolla. El olor a carne ligeramente chamuscada llena el aire. Al menos huele a algo, que es más de lo que puedo decir de tu talento."
+          },
+          "effects": {
+            "hits": 5,
+            "initiativeLossRounds": 2
+          },
+          "notation": "hp=5. Con armadura metal: init_loss=2. Sin metal: stunned=1."
+        }
+      }
+    },
+    {
+      "min": 16,
+      "max": 20,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Spins around from the discharge.",
+            "es": "Gira sobre sí mismo por la descarga."
+          },
+          "textGore": {
+            "en": "Spins from the discharge. His muscles contract spasmodically and grotesquely. He looks like a puppet whose strings are pulled by a drunkard. A thread of electric drool hangs from his lip. A pathetic spectacle on both sides.",
+            "es": "Gira sobre sí mismo por la descarga. Los músculos se contraen de forma espasmódica y grotesca. Parece un títere cuyos hilos tira un borracho. Un hilillo de baba eléctrica le cuelga de la comisura. Lamentable espectáculo de ambas partes."
+          },
+          "effects": {
+            "hits": 3,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=3 init_loss=1"
+        },
+        "B": {
+          "text": {
+            "en": "Blinding explosion of light.",
+            "es": "Explosión de luz cegadora."
+          },
+          "textGore": {
+            "en": "Blinding explosion of light that blinds no one, really. The flash leaves spots in the foe's retinas for a few seconds while small electrical burns mark his exposed skin. Fireworks? Seriously?",
+            "es": "Explosión de luz cegadora que no ciega a nadie realmente. El destello deja manchas en la retina del adversario durante unos segundos mientras pequeñas quemaduras eléctricas le marcan la piel expuesta. ¿Fuegos artificiales? ¿En serio?"
+          },
+          "effects": {
+            "hits": 4,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=4 init_loss=1"
+        },
+        "C": {
+          "text": {
+            "en": "Cloud of electric smoke.",
+            "es": "Nube de humo eléctrico."
+          },
+          "textGore": {
+            "en": "Cloud of electric smoke engulfs the foe. He coughs and spits while residual electricity causes spasms in his fingers. The skin on his hands cracks and bleeds slightly. At least you've managed to get him dirty.",
+            "es": "Nube de humo eléctrico envuelve al adversario. Tose y escupe mientras la electricidad residual le provoca espasmos en los dedos. La piel de las manos se agrieta y sangra levemente. Al menos has conseguido que se ensucie."
+          },
+          "effects": {
+            "hits": 3,
+            "initiativeLossRounds": 2
+          },
+          "notation": "hp=3 init_loss=2"
+        },
+        "D": {
+          "text": {
+            "en": "Weak but disturbing strike.",
+            "es": "Golpe débil pero perturbador."
+          },
+          "textGore": {
+            "en": "Weak but disturbing strike. The current runs down his arm and his fingers open involuntarily, dropping what he held. Small circular burns appear where rings touched skin. An apprentice would have done more.",
+            "es": "Golpe débil pero perturbador. La corriente le recorre el brazo y los dedos se le abren involuntariamente soltando lo que tenía. Pequeñas quemaduras circulares aparecen donde los anillos tocaban la piel. Un aprendiz habría hecho más."
+          },
+          "effects": {
+            "hits": 5,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=5 must_stop=1"
+        },
+        "E": {
+          "text": {
+            "en": "Glancing discharge.",
+            "es": "Descarga de refilón."
+          },
+          "textGore": {
+            "en": "Glancing discharge that tears a choked scream from him. The electricity burns a stripe of skin from shoulder to elbow, exposing raw, red flesh. Barely a scratch in the grand scheme, but at least you've left a mark.",
+            "es": "Descarga de refilón que le arranca un grito ahogado. La electricidad le quema una franja de piel del hombro al codo, dejando carne viva y roja al descubierto. Apenas un rasguño en el gran esquema de las cosas, pero al menos has dejado marca."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=6 stunned=1"
+        }
+      }
+    },
+    {
+      "min": 21,
+      "max": 35,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The spark makes him lose his balance.",
+            "es": "El chispazo le hace perder el equilibrio."
+          },
+          "textGore": {
+            "en": "The spark makes him lose his balance. His leg muscles contract and he falls face-first. His chin hits the ground and splits his lip. Blood and electricity. A combination you don't master, but at least it exists.",
+            "es": "El chispazo le hace perder el equilibrio. Los músculos de las piernas se contraen y cae de bruces. La barbilla impacta contra el suelo y se parte el labio. Sangre y electricidad. Una combinación que no dominas pero que al menos existe."
+          },
+          "effects": {
+            "hits": 4,
+            "initiativeLossRounds": 2
+          },
+          "notation": "hp=4 init_loss=2"
+        },
+        "B": {
+          "text": {
+            "en": "Powerful discharge shakes him entirely.",
+            "es": "Fuerte descarga que le sacude entero."
+          },
+          "textGore": {
+            "en": "Powerful discharge shakes him entirely. Every muscle contracts at once and the foe goes rigid as a board for a second before collapsing, trembling. A wisp of smoke rises from his singed hair. Progressing, dear.",
+            "es": "Fuerte descarga que le sacude entero. Cada músculo se contrae a la vez y el adversario se queda rígido como una tabla durante un segundo antes de desplomarse temblando. Un hilo de humo sale de su pelo chamuscado. Progresando, querido."
+          },
+          "effects": {
+            "hits": 5,
+            "initiativeLossRounds": 2
+          },
+          "notation": "hp=5 init_loss=2"
+        },
+        "C": {
+          "text": {
+            "en": "Strong but deflected strike.",
+            "es": "Golpe fuerte pero desviado."
+          },
+          "textGore": {
+            "en": "Strong but deflected strike. The electricity hits the shoulder and runs down the arm to the hand. His fingers close with such force that his own nails dig into his palm. Blood wells between the clenched fingers.",
+            "es": "Golpe fuerte pero desviado. La electricidad impacta en el hombro y le recorre el brazo hasta la mano. Los dedos se le cierran con tal fuerza que se clava las propias uñas en la palma. Sangre brota entre los dedos crispados."
+          },
+          "effects": {
+            "hits": 6,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=6 must_stop=1"
+        },
+        "D": {
+          "text": {
+            "en": "Minor electrical burns.",
+            "es": "Quemaduras eléctricas leves."
+          },
+          "textGore": {
+            "en": "Minor electrical burns cover the foe's chest. The skin blackens in a branching pattern like roots of a dead tree. Each branch is a superficial vein that has burned beneath the skin. The smell is repulsive.",
+            "es": "Quemaduras eléctricas leves cubren el pecho del adversario. La piel se ennegrece en un patrón ramificado como raíces de un árbol muerto. Cada ramificación es una vena superficial que ha ardido bajo la piel. El olor es repugnante."
+          },
+          "effects": {
+            "hits": 5,
+            "mustParryRounds": 2,
+            "bleedPerRound": 1
+          },
+          "notation": "hp=5 must_stop=2 bleed=1"
+        },
+        "E": {
+          "text": {
+            "en": "Slight burns. General crackling.",
+            "es": "Se quema un poco. Chisporroteo general."
+          },
+          "textGore": {
+            "en": "Burns a bit. General crackling. The skin bubbles where the current entered and exited, leaving two cauterized craters of flesh the size of coins. The foe stares at his wounds in horror while subcutaneous fat smokes.",
+            "es": "Se quema un poco. Chisporroteo general. La piel burbujea donde la corriente ha entrado y ha salido, dejando dos cráteres de carne cauterizada del tamaño de monedas. El adversario mira sus heridas con horror mientras la grasa subcutánea humea."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 2
+          },
+          "notation": "hp=12 stunned=2"
+        }
+      }
+    },
+    {
+      "min": 36,
+      "max": 45,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The electrical light distracts and disorients him.",
+            "es": "La luz eléctrica le distrae y desorienta."
+          },
+          "textGore": {
+            "en": "The electrical light distracts and the discharge strikes. His eyes fill with tears while the current burns his eyebrows and eyelashes away. The smell of burnt hair is nauseating. At least you hit the face.",
+            "es": "La luz eléctrica le distrae y la descarga aprovecha para morder. Los ojos se le llenan de lágrimas mientras la corriente le quema las cejas y las pestañas. El olor a pelo quemado es nauseabundo. Al menos has acertado en la cara."
+          },
+          "effects": {
+            "hits": 5,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=5 must_stop=1"
+        },
+        "B": {
+          "text": {
+            "en": "Minor burns. Smell of singed flesh.",
+            "es": "Quemaduras leves. Olor a chamuscado."
+          },
+          "textGore": {
+            "en": "Burns that aren't so minor after all. The smell of singed flesh comes from the neck, where electricity has traced a necklace of second-degree burns. The flesh weeps a clear, pinkish fluid. Almost impressive. Almost.",
+            "es": "Quemaduras leves que no son tan leves. El olor a chamuscado viene de la piel del cuello, donde la electricidad ha trazado un collar de quemaduras de segundo grado. La carne supura un líquido claro y rosado. Casi impresionante. Casi."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 1,
+            "bleedPerRound": 1
+          },
+          "notation": "hp=2 must_stop=1 bleed=1"
+        },
+        "C": {
+          "text": {
+            "en": "Feels the heat of the discharge throughout his entire body.",
+            "es": "Siente el calor de la descarga en todo el cuerpo."
+          },
+          "textGore": {
+            "en": "Feels the heat of the discharge throughout his entire body. The current travels through his sweat like a river of liquid fire. Pores seal shut and the epidermis tightens like old parchment. Muscles vibrate beneath blistered skin.",
+            "es": "Siente el calor de la descarga en todo el cuerpo. La corriente viaja por el sudor de su piel como un río de fuego líquido. Los poros se cierran y la epidermis se tensa como pergamino viejo. Los músculos vibran bajo la piel ampollada."
+          },
+          "effects": {
+            "hits": 7,
+            "mustParryRounds": 2
+          },
+          "notation": "hp=7 must_stop=2"
+        },
+        "D": {
+          "text": {
+            "en": "Electrical jolt to the chest.",
+            "es": "Sacudida eléctrica al pecho."
+          },
+          "textGore": {
+            "en": "Electrical jolt to the chest. The heart skips a beat — literally — and the foe clutches his chest with bulging eyes. The burn on the sternum is star-shaped and smells of roast pork.",
+            "es": "Sacudida eléctrica al pecho. El corazón se salta un latido —literalmente— y el adversario se lleva la mano al pecho con los ojos desorbitados. La quemadura en el esternón tiene forma de estrella y huele a cerdo asado."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 1,
+            "penalty": {
+              "value": -10,
+              "rounds": 2
+            }
+          },
+          "notation": "hp=7 stunned=1 penalty=-10/2r"
+        },
+        "E": {
+          "text": {
+            "en": "Light and smoke engulf him completely.",
+            "es": "La luz y el humo le envuelven por completo."
+          },
+          "textGore": {
+            "en": "Light and smoke engulf him completely. When they clear, the foe emerges with blistered, reddened facial skin, cracked and bleeding lips. Eyes bloodshot. He looks like a corpse that hasn't realized it yet.",
+            "es": "La luz y el humo le envuelven. Cuando se disipan, el adversario emerge con la piel del rostro enrojecida y ampollada, los labios agrietados y sangrantes. Los ojos están inyectados en sangre. Parece un cadáver que aún no lo sabe."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 2,
+            "penalty": {
+              "value": -10,
+              "rounds": 2
+            }
+          },
+          "notation": "hp=12 stunned=2 penalty=-10/2r"
+        }
+      }
+    },
+    {
+      "min": 46,
+      "max": 50,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Minor electrical burns. Sparks dance across his skin.",
+            "es": "Quemaduras eléctricas leves. Chispas en la piel."
+          },
+          "textGore": {
+            "en": "Electrical burns dance across his skin. Sparks leap from pore to pore leaving a mosaic of small circular burns. The flesh crackles softly with each impact. The foe trembles uncontrollably as his skin becomes a map of blisters.",
+            "es": "Quemaduras eléctricas que danzan por la piel. Las chispas saltan de poro en poro dejando un mosaico de pequeñas quemaduras circulares. La carne cruje levemente bajo cada impacto. El adversario tiembla sin control mientras su piel se vuelve un mapa de ampollas."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 1,
+            "bleedPerRound": 1
+          },
+          "notation": "hp=2 must_stop=1 bleed=1"
+        },
+        "B": {
+          "text": {
+            "en": "Powerful discharge stops him dead in his tracks.",
+            "es": "Descarga potente que le frena en seco."
+          },
+          "textGore": {
+            "en": "Powerful discharge stops him dead. Every muscle locks at once in a titanic contraction. His jaw clenches so hard a molar cracks. The dental crunch competes with the electrical crackling. Foamy blood seeps from the corner of his mouth.",
+            "es": "Descarga potente que le frena en seco. Todos los músculos se bloquean a la vez en una contracción titánica. Los dientes se cierran con tal fuerza que se parte una muela. El crujido dental compite con el crepitar eléctrico. Sangre espumosa sale por la comisura."
+          },
+          "effects": {
+            "hits": 6,
+            "mustParryRounds": 2
+          },
+          "notation": "hp=6 must_stop=2"
+        },
+        "C": {
+          "text": {
+            "en": "Powerful discharge.",
+            "es": "Descarga potente."
+          },
+          "textGore": {
+            "en": "With metal armor: the current finds a perfect path. The metal heats to red and leather straps ignite. Skin beneath the armor fuses with the gambeson. Without metal: the discharge convulses him and tears a shriek from his lungs. stunned=2, hp=7 / stunned=1, hp=7.",
+            "es": "Con armadura de metal: la corriente encuentra un camino perfecto. El metal se calienta al rojo y las correas de cuero arden. La piel bajo la armadura se fusiona con el gambeson. Sin metal: la descarga le convulsiona y le arranca un alarido. stunned=2, hp=7 / stunned=1, hp=7."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 2
+          },
+          "notation": "hp=7. Con armadura metal: stunned=2. Sin metal: stunned=1."
+        },
+        "D": {
+          "text": {
+            "en": "Explosion of light and electrical fire.",
+            "es": "Explosión de luz y fuego eléctrico."
+          },
+          "textGore": {
+            "en": "Explosion of light and electrical fire. A plasma sphere envelops the foe for one eternal second. When it fades, exposed skin is blackened and cracked. Dead skin peels off in flakes like scales from a diseased reptile.",
+            "es": "Explosión de luz y fuego eléctrico. Una esfera de plasma envuelve al adversario durante un segundo que parece eterno. Cuando se disipa, la piel expuesta está ennegrecida y cuarteada. Se le caen trozos de piel muerta como escamas de un reptil enfermo."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 2,
+            "penalty": {
+              "value": -10,
+              "rounds": 2
+            }
+          },
+          "notation": "hp=7 stunned=2 penalty=-10/2r"
+        },
+        "E": {
+          "text": {
+            "en": "Devastating discharge.",
+            "es": "Descarga devastadora."
+          },
+          "textGore": {
+            "en": "With metal armor: the steel becomes an oven. Skin melts against the metal plates and the foe dances an involuntary dance of agony as the current courses through him. Without metal: falls to his knees with foam pouring from mouth and nose. cant_stop=2, hp=13 / stunned=2, hp=13.",
+            "es": "Con armadura de metal: el acero se convierte en horno. La piel se derrite contra las piezas metálicas y el adversario baila una danza involuntaria de agonía mientras la corriente le recorre. Sin metal: cae de rodillas con espuma saliendo por boca y nariz. cant_stop=2, hp=13 / stunned=2, hp=13."
+          },
+          "effects": {
+            "hits": 13,
+            "noParryRounds": 2
+          },
+          "notation": "hp=13. Con armadura metal: cant_stop=2. Sin metal: stunned=2."
+        }
+      }
+    },
+    {
+      "min": 51,
+      "max": 55,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Weak but well-placed strike.",
+            "es": "Golpe débil pero certero."
+          },
+          "textGore": {
+            "en": "Weak but well-placed strike. The current enters through the knee and exits through the foot. The bone conducts electricity and the joint cartilage sizzles like fat in a pan. Inelegant, but functional. Like you.",
+            "es": "Golpe débil pero certero. La corriente entra por la rodilla y sale por el pie. El hueso conduce la electricidad y el cartílago de la articulación crepita como grasa en una sartén. Poco elegante, pero funcional. Como tú."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=6 stunned=1"
+        },
+        "B": {
+          "text": {
+            "en": "Spins around. Minor burn on the leg.",
+            "es": "Gira sobre sí mismo. Quemadura leve en la pierna."
+          },
+          "textGore": {
+            "en": "Spins around. The discharge hits his leg and the muscles contract in a spiral. The burn traces a spiral line from thigh to ankle, as if a demented artist had tattooed him with a branding iron.",
+            "es": "Gira sobre sí mismo. La descarga le alcanza en la pierna y los músculos se contraen en espiral. La quemadura dibuja una línea en espiral desde el muslo hasta el tobillo, como si un artista demente le hubiese tatuado con un hierro candente."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 1,
+            "bleedPerRound": 2
+          },
+          "notation": "hp=7 stunned=1 bleed=2"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to leg.",
+            "es": "Golpe en pierna."
+          },
+          "textGore": {
+            "en": "Strike to leg. The electricity penetrates the muscle and cooks it from within. The quadriceps hardens like stone beneath blistered skin. With armor: the metal amplifies the transmitted agony. Without armor: the flesh is exposed, red and smoking. stunned=1 / cant_stop=1, bleed=3.",
+            "es": "Golpe en pierna. La electricidad penetra el músculo y lo cocina desde dentro. El cuádriceps se endurece como piedra bajo la piel ampollada. Con armadura: el metal transmite el dolor amplificado. Sin armadura: la carne está a la vista, roja y humeante. stunned=1 / cant_stop=1, bleed=3."
+          },
+          "effects": {
+            "stunnedRounds": 1
+          },
+          "notation": "Con armadura: stunned=1. Sin armadura: cant_stop=1, bleed=3."
+        },
+        "D": {
+          "text": {
+            "en": "A discharge shakes him from head to toe.",
+            "es": "Descarga que le sacude de arriba a abajo."
+          },
+          "textGore": {
+            "en": "The discharge shakes him from top to bottom. Every joint cracks simultaneously as the current passes through. His eyes roll back showing the whites. Blood trickles from both ears. The smell of ozone is piercing.",
+            "es": "La descarga le sacude de arriba a abajo. Cada articulación cruje simultáneamente mientras la corriente las atraviesa. Los ojos se le van hacia atrás mostrando el blanco. Un hilo de sangre sale por ambos oídos. El olor a ozono es penetrante."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 1
+          },
+          "notation": "hp=10 stunned=2 cant_stop=1"
+        },
+        "E": {
+          "text": {
+            "en": "Hot smoke and blinding light.",
+            "es": "Humo caliente y luz cegadora."
+          },
+          "textGore": {
+            "en": "Hot smoke and blinding light. When vision returns, the foe stands with a vacant stare. The skin of his face has reddened so intensely it looks flayed. The eyebrows are gone. The lips, cracked, bleed profusely.",
+            "es": "Humo caliente y luz cegadora. Cuando la visión vuelve, el adversario está de pie con la mirada perdida. La piel de la cara se ha enrojecido tanto que parece desollada. Las cejas han desaparecido. Los labios, agrietados, sangran profusamente."
+          },
+          "effects": {
+            "hits": 13,
+            "stunnedRounds": 4,
+            "initiativeLossRounds": 6
+          },
+          "notation": "hp=13 stunned=4 init_loss=6"
+        }
+      }
+    },
+    {
+      "min": 56,
+      "max": 60,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Loses his balance spectacularly.",
+            "es": "Pierde el equilibrio de forma aparatosa."
+          },
+          "textGore": {
+            "en": "Loses his balance spectacularly. The discharge convulses both legs simultaneously and he falls like a felled tree. On impact, his mouth fills with dirt and blood. Muscles keep contracting on the ground like a dying fish.",
+            "es": "Pierde el equilibrio de forma aparatosa. La descarga convulsiona ambas piernas simultáneamente y cae como un árbol talado. Al impactar, la boca se le llena de tierra y sangre. Los músculos siguen contrayéndose en el suelo como un pez agonizante."
+          },
+          "effects": {
+            "hits": 7,
+            "mustParryRounds": 3
+          },
+          "notation": "hp=7 must_stop=3"
+        },
+        "B": {
+          "text": {
+            "en": "Powerful electrical strike.",
+            "es": "Golpe eléctrico potente."
+          },
+          "textGore": {
+            "en": "Powerful electrical strike. With metal armor: the pieces heat and skin welds to metal. The scream is inhuman as he tries to tear off armor pieces that are now part of his flesh. Without metal: falls rigid to the ground, smoking. stunned=2, cant_stop=1, hp=8 / stunned=2, hp=8.",
+            "es": "Golpe eléctrico potente. Con armadura de metal: las piezas se calientan y la piel se suelda al metal. El alarido es inhumano mientras intenta arrancarse trozos de armadura que ya son parte de su carne. Sin metal: cae rígido al suelo echando humo. stunned=2, cant_stop=1, hp=8 / stunned=2, hp=8."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 2,
+            "noParryRounds": 1
+          },
+          "notation": "hp=8 stunned=2. Con armadura metal: cant_stop=1."
+        },
+        "C": {
+          "text": {
+            "en": "Discharge to the leg that courses through his entire body.",
+            "es": "Descarga en la pierna que le recorre entero."
+          },
+          "textGore": {
+            "en": "Discharge to the leg that courses through his entire body. The current climbs the femur, crosses the pelvis, and exits through the opposite shoulder. Each exit point leaves a cauterized crater the size of a coin. The thigh muscles have hardened like wood.",
+            "es": "Descarga en la pierna que le recorre entero. La corriente sube por el fémur, atraviesa la pelvis y sale por el hombro opuesto. Cada punto de salida deja un cráter cauterizado del tamaño de una moneda. Los músculos del muslo se han endurecido como madera."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 2,
+            "noParryRounds": 1
+          },
+          "notation": "hp=9 stunned=2 cant_stop=1"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to shield arm. With metal armor without shield: unconscious 1 day.",
+            "es": "Golpe en brazo del escudo. Con armadura metal sin escudo: inconsciente 1 día."
+          },
+          "textGore": {
+            "en": "Strike to shield arm. The current fuses the elbow joints. With metal armor without shield: the arm welds to his torso, flesh fused with metal. Unconscious, reeking of slaughter. Without metal: the arm hangs inert and smoking. unconscious 1 day, hp=15 / stunned=2, hp=15.",
+            "es": "Golpe en brazo del escudo. La corriente funde las articulaciones del codo. Con armadura de metal sin escudo: el brazo queda soldado al costado, la carne fundida con el metal. Inconsciente, con olor a matadero. Sin metal: el brazo cuelga inerte y humeante. inconsciente 1 día, hp=15 / stunned=2, hp=15."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 2
+          },
+          "notation": "hp=15. Con armadura metal sin escudo: outcome=incapacitation (1 día). Sin metal: stunned=2."
+        },
+        "E": {
+          "text": {
+            "en": "Strike to weapon arm. Drops everything he was holding.",
+            "es": "Golpe en brazo del arma. Deja caer todo lo que tenía en la mano."
+          },
+          "textGore": {
+            "en": "Strike to weapon arm. The hand opens involuntarily as electricity fries the forearm tendons. The weapon falls alongside strips of charred skin that have peeled from the palm. The fingers twitch grotesquely.",
+            "es": "Golpe en brazo del arma. La mano se abre involuntariamente mientras la electricidad fríe los tendones del antebrazo. El arma cae al suelo junto con tiras de piel chamuscada que se han desprendido de la palma. Los dedos tiemblan de forma grotesca."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "bleedPerRound": 2
+          },
+          "notation": "hp=0 stunned=2 bleed=2"
+        }
+      }
+    },
+    {
+      "min": 61,
+      "max": 65,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to the chest.",
+            "es": "Golpe en el pecho."
+          },
+          "textGore": {
+            "en": "Strike to the chest. With metal armor: the current bounces between plates, toasting the skin in a grid pattern. Without armor: the discharge hits the sternum directly and the ribs vibrate like a tuning fork. stunned=2 / stunned=3.",
+            "es": "Golpe en el pecho. Con armadura de metal: la corriente rebota entre las placas tostando la piel en un patrón de rejilla. Sin armadura: la descarga le alcanza directamente el esternón y las costillas vibran como un diapasón. stunned=2 / stunned=3."
+          },
+          "effects": {
+            "stunnedRounds": 2
+          },
+          "notation": "Con armadura metal: stunned=2. Sin armadura: stunned=3."
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the upper leg.",
+            "es": "Golpe en la mitad superior de la pierna."
+          },
+          "textGore": {
+            "en": "Strike to the upper thigh. The quadriceps contracts so violently the femur groans under pressure. The thigh skin reddens and grape-sized blisters appear, filled with bloody fluid.",
+            "es": "Golpe en la mitad superior de la pierna. El músculo cuádriceps se contrae con tal violencia que el fémur cruje bajo la presión. La piel del muslo se enrojece y aparecen ampollas del tamaño de uvas llenas de líquido sanguinolento."
+          },
+          "effects": {
+            "hits": 9,
+            "noParryRounds": 1
+          },
+          "notation": "hp=9 cant_stop=1"
+        },
+        "C": {
+          "text": {
+            "en": "Generalized discharge.",
+            "es": "Descarga generalizada."
+          },
+          "textGore": {
+            "en": "Generalized discharge. The current enters from everywhere at once. Every hair follicle becomes an entry point and the entire body briefly illuminates from within. Veins are visible through translucent skin for one terrifying instant.",
+            "es": "Descarga generalizada. La corriente entra por todas partes a la vez. Cada folículo piloso se convierte en un punto de entrada y el cuerpo entero se ilumina brevemente desde dentro. Se ven las venas bajo la piel translúcida por un instante aterrador."
+          },
+          "effects": {
+            "hits": 10,
+            "noParryRounds": 2
+          },
+          "notation": "hp=10 cant_stop=2"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to abdomen.",
+            "es": "Golpe en abdomen."
+          },
+          "textGore": {
+            "en": "The current strikes the abdomen. The abdominal muscles contract so hard the foe jackknifes. With armor: the discharge cooks his innards through the metal. Without armor: intestines convulse and he bleeds from everywhere. stunned=2 / stunned=6, bleed=2 / bleed=3.",
+            "es": "La corriente le alcanza el abdomen. Los músculos abdominales se contraen con tal fuerza que el adversario se dobla como una navaja. Con armadura: la descarga quema las entrañas a través del metal. Sin armadura: los intestinos se convulsionan y sangra por todas partes. stunned=2 / stunned=6, bleed=2 / bleed=3."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "bleedPerRound": 2
+          },
+          "notation": "stunned=2. Con armadura abdomen: bleed=2. Sin armadura: stunned=6, bleed=3."
+        },
+        "E": {
+          "text": {
+            "en": "Strike to the leg that knocks him down.",
+            "es": "Golpe en la pierna que le derriba."
+          },
+          "textGore": {
+            "en": "Strike to the leg knocks him down. The knee hyperextends as muscles contract in opposing directions. The ligament snapping competes with the electrical crackling. He falls face-first, leg bent at an unnatural angle.",
+            "es": "Golpe en la pierna que le derriba. La rodilla se hiperextiende cuando los músculos se contraen en direcciones opuestas. El crujido del ligamento al romperse compite con el crepitar eléctrico. Cae de cara al suelo, la pierna en un ángulo antinatural."
+          },
+          "effects": {
+            "hits": 14,
+            "stunnedRounds": 2,
+            "noParryRounds": 1
+          },
+          "notation": "hp=14 stunned=2 cant_stop=1"
+        }
+      }
+    },
+    {
+      "min": 66,
+      "max": 66,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Burst of light and smoke. Also stuns everyone within 1.5m for 1 round.",
+            "es": "Estallido de luz y humo. Aturde también a todos a menos de 1.5m durante 1 asalto."
+          },
+          "textGore": {
+            "en": "Burst of light and smoke. The arcane detonation is so intense that everyone within 1.5 meters feels their bones vibrate. The foe bears branching burns across all exposed skin, like the roots of a tree branded into his flesh. Fascinating pattern. Shame it's on a dying body.",
+            "es": "Estallido de luz y humo. La detonación arcana es tan intensa que todos a menos de 1.5 metros sienten cómo les vibran los huesos. El adversario tiene quemaduras ramificadas por toda la piel expuesta, como las raíces de un árbol grabadas a fuego en su carne. Fascinante patrón. Lástima que sea en un cuerpo que agoniza."
+          },
+          "effects": {
+            "stunnedRounds": 3
+          },
+          "notation": "hp=0 stunned=3"
+        },
+        "B": {
+          "text": {
+            "en": "Brutal strike to the chest. The stench of burnt flesh fills the air.",
+            "es": "Golpe brutal en el pecho. El olor a carne quemada impregna el aire."
+          },
+          "textGore": {
+            "en": "Brutal strike to the chest. The current penetrates the ribs and cooks the pectorals from within. The smell of burnt flesh is so thick you could chew it. The chest skin has split into black cracks weeping yellowish fluid. At least this actually looks like real magic.",
+            "es": "Golpe brutal en el pecho. La corriente penetra las costillas y cocina los pectorales desde dentro. El olor a carne quemada es tan denso que se puede masticar. La piel del pecho se ha partido en grietas negras que supuran un líquido amarillento. Al menos esto sí parece magia de verdad."
+          },
+          "effects": {
+            "hits": 15,
+            "noParryRounds": 3,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "hp=15 cant_stop=3 bleed=3 penalty=-20/perm"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to chest. With metal armor on arms+chest: pieces fuse together, loses use of both arms. Without armor: unconscious 6 hours.",
+            "es": "Golpe en pecho. Con armadura metal brazos+pecho: piezas se fusionan, pierde uso de brazos. Sin armadura: inconsciente 6 horas."
+          },
+          "textGore": {
+            "en": "Strike to chest. With metal armor on arms and chest: the pieces fuse together and to the flesh. The arms are welded to the torso in a grotesque sculpture of metal and melted flesh. Without armor: the discharge cooks his viscera. Unconscious 6 hours, if he wakes at all. hp=9.",
+            "es": "Golpe en pecho. Con armadura de metal en brazos y pecho: las piezas se fusionan entre sí y con la carne. Los brazos quedan soldados al torso en una grotesca escultura de metal y carne fundida. Sin armadura: la descarga le cocina las vísceras. Inconsciente 6 horas, si es que despierta. hp=9."
+          },
+          "effects": {
+            "hits": 9,
+            "outcome": "incapacitation"
+          },
+          "notation": "Con armadura metal brazos+pecho: pierde uso brazos. Sin armadura: outcome=incapacitation (6h), hp=9."
+        },
+        "D": {
+          "text": {
+            "en": "Strike to the neck. Loses speech for 2 months.",
+            "es": "Golpe en el cuello. Pierde el habla durante 2 meses."
+          },
+          "textGore": {
+            "en": "Strike to the neck. The current passes through the vocal cords and calcines them. The larynx burns from within and a thread of smoke exits the mouth, open in a scream that will never sound. Loses speech for 2 months. The texts never mentioned silence could smell of char.",
+            "es": "Golpe en el cuello. La corriente atraviesa las cuerdas vocales y las calcina. La laringe se quema desde dentro y un hilo de humo sale por la boca abierta en un grito que nunca llegará a sonar. Pierde el habla durante 2 meses. Los textos no mencionaban que el silencio pudiese oler a quemado."
+          },
+          "effects": {
+            "hits": 20,
+            "bleedPerRound": 4,
+            "outcome": "incapacitation"
+          },
+          "notation": "hp=20 bleed=4 outcome=incapacitation"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to the head. With leather helm: destroyed, coma 2 months. Without helm: brain liquefies, death.",
+            "es": "Golpe en la cabeza. Con yelmo cuero: destruido, coma 2 meses. Sin yelmo: cerebro se deshace, muerte."
+          },
+          "textGore": {
+            "en": "Strike to the head. With leather helm: the leather ignites and fuses with the scalp. The brain boils inside the skull like soup in a pot. Coma 2 months if he survives. Without helm: the discharge penetrates the skull directly. The brain liquefies into a grey paste that drips from nose and ears. Death. NOW we are talking about real magic.",
+            "es": "Golpe en la cabeza. Con yelmo de cuero: el cuero arde y se fusiona con el cuero cabelludo. El cerebro hierve dentro del cráneo como sopa en una olla. Coma 2 meses si sobrevive. Sin yelmo: la descarga penetra directamente el cráneo. El cerebro se licúa, se deshace en una papilla gris que gotea por nariz y oídos. Muerte. Ahora SÍ estamos hablando de magia."
+          },
+          "effects": {
+            "attackerBonus": 10,
+            "outcome": "death"
+          },
+          "notation": "outcome=death (sin yelmo) bonus=10"
+        }
+      }
+    },
+    {
+      "min": 67,
+      "max": 70,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to the back. Nervous contraction.",
+            "es": "Golpe en la espalda. Contracción nerviosa."
+          },
+          "textGore": {
+            "en": "Strike to the back. The paravertebral muscles contract so violently the vertebrae crack. The spine curves unnaturally and the foe arches backward in a spasm that tears a guttural howl from his throat.",
+            "es": "Golpe en la espalda. Los músculos paravertebrales se contraen con tal violencia que las vértebras crujen. La columna se curva de forma antinatural y el adversario se arquea hacia atrás con un espasmo que le arranca un aullido gutural."
+          },
+          "effects": {
+            "hits": 7,
+            "noParryRounds": 1
+          },
+          "notation": "hp=7 cant_stop=1"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the back. Muscles contract violently.",
+            "es": "Golpe en la espalda. Los músculos se contraen."
+          },
+          "textGore": {
+            "en": "Strike to the back. The muscles contract and harden like stone. Beneath blistered skin, muscle fibers have cooked in their own juices. The foe cannot straighten up; each attempt produces a wet crunch and a strangled scream.",
+            "es": "Golpe en la espalda. Los músculos se contraen y se endurecen como piedra. Bajo la piel ampollada, las fibras musculares se han cocido en su propio jugo. El adversario no puede enderezarse; cada intento produce un crujido húmedo y un grito ahogado."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 1
+          },
+          "notation": "hp=10 stunned=2 cant_stop=1"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to the back. Burns paralyze him.",
+            "es": "Golpe en la espalda. Las quemaduras le paralizan."
+          },
+          "textGore": {
+            "en": "Strike to the back. The burns are deep: skin has fused with clothing and the flesh beneath is black and crispy at the edges. The foe is paralyzed, unable to move his torso. The spinal column emits smoke between the vertebrae.",
+            "es": "Golpe en la espalda. Las quemaduras son profundas: la piel se ha fundido con la ropa y la carne bajo ella está negra y crujiente en los bordes. El adversario queda paralizado, incapaz de mover el torso. La columna vertebral emite humo entre las vértebras."
+          },
+          "effects": {
+            "hits": 11,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "hp=11 cant_stop=2 penalty=-10/perm"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to the back. Falls to the ground. Mild shock.",
+            "es": "Golpe en la espalda. Cae al suelo. Shock leve."
+          },
+          "textGore": {
+            "en": "Strike to the back. Falls like a puppet with cut strings. The discharge has fried the nerve connections temporarily. A puddle of urine forms beneath him as his body loses all control. Mild shock. Dignity, nonexistent.",
+            "es": "Golpe en la espalda. Cae al suelo como un títere al que le cortan los hilos. La descarga ha freído las conexiones nerviosas temporalmente. Un charco de orina se forma bajo él mientras su cuerpo pierde todo control. Shock leve. Dignidad, inexistente."
+          },
+          "effects": {
+            "hits": 12,
+            "penalty": {
+              "value": -20
+            },
+            "outcome": "incapacitation"
+          },
+          "notation": "hp=12 outcome=incapacitation penalty=-20/perm"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to the back. Mild generalized shock.",
+            "es": "Golpe en la espalda. Shock leve generalizado."
+          },
+          "textGore": {
+            "en": "Strike to the back. Generalized shock. Every nerve in the torso fires pain signals simultaneously. The foe convulses on the ground while residual electricity makes him clench his jaw so hard a tooth splinters. Foamy blood between his lips.",
+            "es": "Golpe en la espalda. Shock generalizado. Cada nervio del torso dispara señales de dolor simultáneamente. El adversario se convulsiona en el suelo mientras la electricidad residual le hace apretar la mandíbula tan fuerte que se astilla un diente. Sangre espumosa entre los labios."
+          },
+          "effects": {
+            "hits": 15,
+            "noParryRounds": 4,
+            "penalty": {
+              "value": -25
+            }
+          },
+          "notation": "hp=15 cant_stop=4 penalty=-25/perm"
+        }
+      }
+    },
+    {
+      "min": 71,
+      "max": 75,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The discharge shakes him for what seems like an eternity.",
+            "es": "La descarga le sacude durante segundos eternos."
+          },
+          "textGore": {
+            "en": "The discharge shakes him for what feels like an eternity. Every muscle fiber contracts and relaxes cyclically as if something invisible were wringing him out. Eyes roll back, foam at the mouth. When it finally stops, the smell of burning is unmistakable.",
+            "es": "La descarga le sacude durante segundos que parecen eternos. Cada fibra muscular se contrae y relaja cíclicamente como si algo invisible le estuviese exprimiendo. Los ojos se le van hacia atrás, espuma en la boca. Cuando finalmente se detiene, el olor a quemado es inequívoco."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 3,
+            "penalty": {
+              "value": -5,
+              "rounds": 6
+            }
+          },
+          "notation": "hp=8 stunned=3 penalty=-5/6r"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to shield arm. Without shield: arm useless.",
+            "es": "Golpe en brazo del escudo. Sin escudo: brazo inútil."
+          },
+          "textGore": {
+            "en": "Strike to shield arm. With shield: the current travels through the metal and welds his fingers to the grip. The hand bones crack as tendons shorten from the heat. Without shield: the arm is useless, muscles cooked from within, fingers in a permanent claw. stunned=4 / cant_stop=2.",
+            "es": "Golpe en brazo del escudo. Con escudo: la corriente viaja por el metal y le suelda los dedos al agarre. Los huesos de la mano crujen mientras los tendones se acortan por el calor. Sin escudo: el brazo queda inútil, los músculos cocidos desde dentro, los dedos en garra permanente. stunned=4 / cant_stop=2."
+          },
+          "effects": {
+            "stunnedRounds": 4
+          },
+          "notation": "Con escudo: stunned=4. Sin escudo: brazo inútil, cant_stop=2."
+        },
+        "C": {
+          "text": {
+            "en": "Strike to shield arm.",
+            "es": "Golpe en brazo del escudo."
+          },
+          "textGore": {
+            "en": "Strike to shield arm. The electricity runs through the humerus and calcines the radial nerve. The arm drops inert like a slab of meat on a hook. The bicep skin is blistered and weeps bloody serum.",
+            "es": "Golpe en brazo del escudo. La electricidad recorre el húmero y calcina el nervio radial. El brazo cae inerte como un trozo de carne colgado de un gancho. La piel del bíceps está ampollada y rezuma suero sanguinolento."
+          },
+          "effects": {
+            "hits": 13,
+            "stunnedRounds": 6
+          },
+          "notation": "hp=13 stunned=6"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to weapon arm. The arm is rendered useless.",
+            "es": "Golpe en brazo del arma. El brazo queda inútil."
+          },
+          "textGore": {
+            "en": "Strike to weapon arm. The current fries the nerves from shoulder to fingertips. Each finger opens one by one in a macabre display while the flesh smokes. The arm hangs useless, like a burnt sausage.",
+            "es": "Golpe en brazo del arma. La corriente fríe los nervios del brazo desde el hombro hasta las yemas de los dedos. Cada dedo se abre uno a uno en un espectáculo macabro mientras la carne humea. El brazo queda inútil, colgando como un embutido quemado."
+          },
+          "effects": {
+            "hits": 13,
+            "stunnedRounds": 3
+          },
+          "notation": "hp=13 stunned=3"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to weapon arm shoulder. Bone fragmented, muscles and cartilage destroyed. Arm useless.",
+            "es": "Golpe en hombro del brazo del arma. Hueso fragmentado, músculos y cartílagos destrozados. Brazo inútil."
+          },
+          "textGore": {
+            "en": "Strike to weapon arm shoulder. The bone fragments under the discharge while muscles and cartilage melt around it. The shoulder collapses inward and the arm hangs connected only by charred tendons and strips of skin. Exquisite anatomical demolition work.",
+            "es": "Golpe en hombro del brazo del arma. El hueso se fragmenta bajo la descarga mientras los músculos y cartílagos se derriten alrededor. El hombro se colapsa hacia dentro y el brazo cuelga conectado solo por tendones chamuscados y jirones de piel. Exquisito trabajo de demolición anatómica."
+          },
+          "effects": {
+            "stunnedRounds": 6,
+            "bleedPerRound": 3
+          },
+          "notation": "hp=0 stunned=6 bleed=3"
+        }
+      }
+    },
+    {
+      "min": 76,
+      "max": 80,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to the upper chest.",
+            "es": "Golpe en mitad superior del pecho."
+          },
+          "textGore": {
+            "en": "Strike to the upper chest. The upper ribs vibrate with the current and the sternum cracks. The skin blackens in a perfect Lichtenberg pattern: a lightning tree branded into the flesh. The pectorals harden like cured leather.",
+            "es": "Golpe en la mitad superior del pecho. Las costillas superiores vibran con la corriente y el esternón cruje. La piel se ennegrece en un patrón de Lichtenberg perfecto: un árbol de rayos grabado a fuego en la carne. Los pectorales se endurecen como cuero curtido."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 2,
+            "noParryRounds": 1
+          },
+          "notation": "hp=9 stunned=2 cant_stop=1"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the chest. Falls to the ground. Blood loss.",
+            "es": "Golpe en el pecho. Cae al suelo. Pérdida de sangre."
+          },
+          "textGore": {
+            "en": "Strike to the chest. Falls to the ground with rigid muscles. Blood begins pouring from the nose, ears, and corners of the mouth. Internal capillaries have burst in sequence. The chest heaves erratically.",
+            "es": "Golpe en el pecho. Cae al suelo con los músculos rígidos. La sangre comienza a salir por la nariz, los oídos y la comisura de los labios. Los capilares internos han reventado en cadena. El pecho sube y baja de forma errática."
+          },
+          "effects": {
+            "hits": 11,
+            "bleedPerRound": 2
+          },
+          "notation": "hp=11 bleed=2"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to chest.",
+            "es": "Golpe en pecho."
+          },
+          "textGore": {
+            "en": "Strike to chest. The discharge penetrates to the ribs and partially calcines them. The sternum fractures from thermal stress. The chest skin splits open like parched earth, revealing layers of cooked muscle and bubbling fat.",
+            "es": "Golpe en pecho. La descarga penetra hasta las costillas y las calcina parcialmente. El esternón se fractura por el estrés térmico. La piel del pecho se abre como tierra reseca revelando capas de músculo cocido y grasa burbujeante."
+          },
+          "effects": {
+            "stunnedRounds": 6,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -5
+            },
+            "outcome": "incapacitation"
+          },
+          "notation": "stunned=6 bleed=2 penalty=-5/perm outcome=incapacitation."
+        },
+        "D": {
+          "text": {
+            "en": "Strike to chest. With metal armor: unconscious.",
+            "es": "Golpe en pecho. Con armadura metal: inconsciente."
+          },
+          "textGore": {
+            "en": "Strike to chest. With metal armor: the current turns the torso into a furnace. The gambeson ignites, skin melts, ribs glow red. Unconscious before he can scream. Without armor: the discharge rips consciousness away as the chest flesh splits into smoking furrows. unconscious, hp=25 / cant_stop=6, hp=15.",
+            "es": "Golpe en pecho. Con armadura de metal: la corriente convierte el torso en un horno. El gambeson arde, la piel se funde, las costillas brillan al rojo. Inconsciente antes de poder gritar. Sin armadura: la descarga le arranca la conciencia mientras la carne del pecho se abre en surcos humeantes. inconsciente, hp=25 / cant_stop=6, hp=15."
+          },
+          "effects": {
+            "hits": 25,
+            "outcome": "incapacitation"
+          },
+          "notation": "Con armadura metal: outcome=incapacitation, hp=25. Sin armadura: cant_stop=6, hp=15."
+        },
+        "E": {
+          "text": {
+            "en": "Strike to the chest. Generalized electrical shock. Blood loss and severe nerve damage.",
+            "es": "Golpe en el pecho. Shock eléctrico generalizado. Pérdida de sangre y daños nerviosos graves."
+          },
+          "textGore": {
+            "en": "Strike to the chest. Generalized electrical shock. Every nerve in the body fires simultaneously in a symphony of absolute pain. Blood vessels burst beneath the skin, tracing a dark red map of destruction. Nerve damage so severe that limbs twitch on their own for minutes.",
+            "es": "Golpe en el pecho. Shock eléctrico generalizado. Cada nervio del cuerpo dispara a la vez en una sinfonía de dolor absoluto. Los vasos sanguíneos revientan bajo la piel trazando un mapa rojo oscuro de destrucción. Los daños nerviosos son tan graves que los miembros se sacuden solos durante minutos."
+          },
+          "effects": {
+            "hits": 18,
+            "bleedPerRound": 3,
+            "outcome": "incapacitation"
+          },
+          "notation": "hp=18 bleed=3 outcome=incapacitation"
+        }
+      }
+    },
+    {
+      "min": 81,
+      "max": 85,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to the back. The impact travels down his spine.",
+            "es": "Golpe en la espalda. El impacto le recorre la columna."
+          },
+          "textGore": {
+            "en": "Strike to the back. The current descends through the spinal column like a river of liquid fire. Each intervertebral disc crackles and dehydrates. The foe arches backward with mouth open in a silent scream as smoke rises from between the vertebrae.",
+            "es": "Golpe en la espalda. La corriente desciende por la columna vertebral como un río de fuego líquido. Cada disco intervertebral crepita y se deshidrata. El adversario se arquea hacia atrás con la boca abierta en un grito silencioso mientras el humo sale por entre las vértebras."
+          },
+          "effects": {
+            "hits": 12,
+            "noParryRounds": 2
+          },
+          "notation": "hp=12 cant_stop=2"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the chest. Muscles are severed.",
+            "es": "Golpe en el pecho. Los músculos quedan seccionados."
+          },
+          "textGore": {
+            "en": "Strike to the chest. The pectoral muscles are electrically severed: fibers cut as if by an invisible scalpel. The chest flesh hangs in charred strips revealing the blackened ribs beneath.",
+            "es": "Golpe en el pecho. Los músculos pectorales quedan seccionados eléctricamente: las fibras se han cortado como si un bisturí invisible las hubiese rebanado. La carne del pecho cuelga en tiras chamuscadas revelando las costillas ennegrecidas debajo."
+          },
+          "effects": {
+            "hits": 13,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "hp=13 cant_stop=3 penalty=-10/perm"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to the thigh. Bones broken, cartilage torn.",
+            "es": "Golpe en el muslo. Huesos rotos, cartílagos desgarrados."
+          },
+          "textGore": {
+            "en": "Strike to the thigh. The femur conducts electricity to the knee. Bones broken, cartilage torn, the meniscus has literally evaporated. The knee buckles sideways and the thigh looks like a cut of meat left too long on the fire.",
+            "es": "Golpe en el muslo. El fémur conduce la electricidad hasta la rodilla. Huesos rotos, cartílagos desgarrados, el menisco se ha evaporado literalmente. La rodilla se dobla hacia un lado y el muslo parece un trozo de carne olvidado en el fuego demasiado tiempo."
+          },
+          "effects": {
+            "stunnedRounds": 4,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -40
+            }
+          },
+          "notation": "hp=0 stunned=4 bleed=2 penalty=-40/perm"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to the lower back. Severe nerve damage and profound shock.",
+            "es": "Golpe en parte baja de la espalda. Daños nerviosos severos y shock profundo."
+          },
+          "textGore": {
+            "en": "Strike to the lower back. The current obliterates the lumbar plexus. The kidneys cook inside their fat casing and the hip nerves melt like wax. Profound shock. The foe has soiled himself completely. The classic texts omit these details.",
+            "es": "Golpe en la parte baja de la espalda. La corriente destroza el plexo lumbar. Los riñones se cocinan dentro de su envoltorio de grasa y los nervios de la cadera se funden como cera. Shock profundo. El adversario se ha orinado y defecado simultáneamente. Los textos clásicos omiten estos detalles."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 30,
+            "bleedPerRound": 3
+          },
+          "notation": "hp=15 stunned=30 bleed=3"
+        },
+        "E": {
+          "text": {
+            "en": "Becomes an electrical conductor. The bolt reorganizes his entire nervous system.",
+            "es": "Se convierte en conductor eléctrico. El golpe reorganiza todo su sistema nervioso."
+          },
+          "textGore": {
+            "en": "Becomes a living electrical conductor. The discharge rewires his entire nervous system: every natural electrical signal is overridden by the spell's current. Muscles move on their own in a macabre dance, sphincters fail, eyes rotate independently. A spectacle worthy of academic study.",
+            "es": "Se convierte en conductor eléctrico viviente. La descarga reorganiza todo su sistema nervioso: cada señal eléctrica natural es sustituida por la corriente del hechizo. Los músculos se mueven solos en una danza macabra, los esfínteres ceden, los ojos giran en órbitas independientes. Un espectáculo digno de estudio académico."
+          },
+          "effects": {
+            "outcome": "death"
+          },
+          "notation": "outcome=death"
+        }
+      }
+    },
+    {
+      "min": 86,
+      "max": 90,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Knocks foe down. With metal leg armor: loses use of leg (nerves).",
+            "es": "Derriba al adversario. Con armadura metal pierna: pierde uso de pierna (nervios)."
+          },
+          "textGore": {
+            "en": "Knocks the foe down. With metal leg armor: the leg nerves fry inside their own bony channels. The leg goes rigid, dead, smoking inside the scorching greave. Without metal: the leg convulses and the flesh blisters into dozens of weeping craters. cant_stop=2, hp=15.",
+            "es": "Derriba al adversario. Con armadura de metal en la pierna: los nervios de la extremidad se fríen dentro de su propio canal óseo. La pierna queda rígida, muerta, humeante dentro de la greba candente. Sin metal: la pierna se convulsiona y la carne se ampolla en docenas de cráteres supurantes. cant_stop=2, hp=15."
+          },
+          "effects": {
+            "hits": 15,
+            "noParryRounds": 2
+          },
+          "notation": "Con armadura metal pierna: pierde uso pierna (nervios). Sin metal: cant_stop=2, hp=15."
+        },
+        "B": {
+          "text": {
+            "en": "Strike to leg. Without metal: leg broken, nerves damaged.",
+            "es": "Golpe en pierna. Sin metal: pierna rota, nervios dañados."
+          },
+          "textGore": {
+            "en": "Strike to leg. With metal armor: the current travels through the metal and cooks the entire leg. The foot swells inside the boot until it bursts. Without metal: the femur snaps from thermal stress, nerves carbonize, and the leg dangles at a grotesque angle. stunned=6, penalty=-50.",
+            "es": "Golpe en pierna. Con armadura de metal: la corriente viaja por el metal y cocina la pierna entera. El pie se hincha dentro de la bota hasta reventarla. Sin metal: el fémur se parte por el estrés térmico, los nervios se carbonizan y la pierna cuelga en un ángulo grotesco. stunned=6, penalty=-50."
+          },
+          "effects": {
+            "noParryRounds": 6
+          },
+          "notation": "Con armadura metal: cant_stop=6. Sin metal: pierna rota, stunned=6, penalty=-50/perm."
+        },
+        "C": {
+          "text": {
+            "en": "Strike that shatters the knee and destroys the nerves.",
+            "es": "Golpe que fragmenta la rodilla y destruye los nervios."
+          },
+          "textGore": {
+            "en": "Strike that shatters the knee like ceramics. Patella fragments pierce surrounding tendons while the current calcines every nerve in the joint. The leg bends backward. The wet crunch is audible from thirty meters. Admirable destructive precision.",
+            "es": "Golpe que fragmenta la rodilla como si fuese cerámica. Los fragmentos de rótula perforan los tendones circundantes mientras la corriente calcina cada nervio de la articulación. La pierna se dobla hacia atrás. El crujido húmedo se oye a treinta metros. Admirable precisión destructiva."
+          },
+          "effects": {
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -60
+            }
+          },
+          "notation": "hp=0 cant_stop=2 penalty=-60/perm"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to abdomen. Without armor: dies in 12 rounds.",
+            "es": "Golpe en abdomen. Sin armadura: muere en 12 asaltos."
+          },
+          "textGore": {
+            "en": "Strike to abdomen. With armor: the current cooks the intestines inside the belly. The smell is indescribable. Without armor: the discharge perforates the abdominal wall and the viscera contract, twist, and necrotize in real time. Dies in 12 rounds amid death rattles. stunned=9, bleed=6.",
+            "es": "Golpe en abdomen. Con armadura: la corriente cocina los intestinos dentro del vientre. El olor es indescriptible. Sin armadura: la descarga perfora la pared abdominal y las vísceras se contraen, se retuercen y se necrosan en tiempo real. Muere en 12 asaltos entre estertores. stunned=9, bleed=6."
+          },
+          "effects": {
+            "stunnedRounds": 9,
+            "bleedPerRound": 6
+          },
+          "notation": "Con armadura: stunned=9 bleed=6. Sin armadura: outcome=death (12 asaltos)."
+        },
+        "E": {
+          "text": {
+            "en": "Crushes the pelvis and destroys the lower spine. The spinal cord burns and fragments.",
+            "es": "Aplasta la pelvis y destruye la parte baja de la columna vertebral. La espina dorsal se quema y fragmenta."
+          },
+          "textGore": {
+            "en": "Crushes the pelvis and destroys the lower spine. The spinal cord burns and fragments like a dry twig in a bonfire. Vertebral fragments pierce surrounding organs. The spinal cord evaporates in a sizzle that functionally divides the body in two. Magnificent.",
+            "es": "Aplasta la pelvis y destruye la columna vertebral inferior. La espina dorsal se quema y fragmenta como una ramita seca en una hoguera. Los fragmentos de vértebra perforan los órganos circundantes. La médula espinal se evapora en un chisporroteo que deja al cuerpo dividido funcionalmente en dos mitades. Magnífico."
+          },
+          "effects": {
+            "outcome": "death"
+          },
+          "notation": "outcome=death"
+        }
+      }
+    },
+    {
+      "min": 91,
+      "max": 95,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to hip.",
+            "es": "Golpe en cadera."
+          },
+          "textGore": {
+            "en": "Strike to the hip. With armor: the joint welds shut from the heat. The femur fuses with the pelvis in a mass of melted bone. Without armor: electricity vaporizes the cartilage and the foe crumbles, his leg rotating in a direction anatomy never intended. stunned=6, hp=10 / penalty=-50 permanent.",
+            "es": "Golpe en cadera. Con armadura: la articulación se suelda por el calor. El fémur se fusiona con el coxal en una masa de hueso fundido. Sin armadura: la electricidad volatiliza el cartílago y el adversario se derrumba con la pierna girando en una dirección que la anatomía no contempla. stunned=6, hp=10 / penalty=-50 permanente."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 6
+          },
+          "notation": "Con armadura: stunned=6, hp=10. Sin armadura: stunned=3, penalty=-50/perm."
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the head. Loses his nose. Temporarily blind for 2 weeks. Without helm: falls to the ground.",
+            "es": "Golpe en la cabeza. Pierde la nariz. Ciego temporalmente 2 semanas. Sin yelmo: cae al suelo."
+          },
+          "textGore": {
+            "en": "Strike to the head. The nose vaporizes: cartilage burns and flesh liquefies, leaving a smoking hole in the middle of the face. Temporarily blind from corneal burns. Without helm: falls to the ground with an unrecognizable face, a mask of melted flesh and coagulated blood.",
+            "es": "Golpe en la cabeza. La nariz se vaporiza: el cartílago arde y la carne se licúa dejando un agujero humeante en medio de la cara. Ciego temporalmente por las quemaduras en las córneas. Sin yelmo: cae al suelo con el rostro irreconocible, una máscara de carne fundida y sangre coagulada."
+          },
+          "effects": {
+            "stunnedRounds": 9,
+            "penalty": {
+              "value": -95
+            }
+          },
+          "notation": "stunned=9 penalty=-95/perm"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to lower abdomen. Generalized shock. Without armor: dies in 6 rounds.",
+            "es": "Golpe en parte baja del abdomen. Shock generalizado. Sin armadura: muere en 6 asaltos."
+          },
+          "textGore": {
+            "en": "Strike to the lower abdomen. Generalized shock. The bladder ruptures from thermal discharge. Intestines perforate from their own gases expanding with heat. With armor: the metal amplifies the horror. Without armor: dies in 6 rounds as his viscera liquefy. penalty=-75, bleed=5.",
+            "es": "Golpe en la parte baja del abdomen. Shock generalizado. La vejiga revienta por la descarga térmica. Los intestinos se perforan con sus propios gases expandidos por el calor. Con armadura: el metal amplifica el horror. Sin armadura: muere en 6 asaltos mientras sus vísceras se licúan. penalty=-75, bleed=5."
+          },
+          "effects": {
+            "bleedPerRound": 5,
+            "penalty": {
+              "value": -75
+            }
+          },
+          "notation": "Con armadura: penalty=-75/perm, bleed=5. Sin armadura: outcome=death (6 asaltos)."
+        },
+        "D": {
+          "text": {
+            "en": "Strike to the side. Completely destroys the nervous system. Living vegetable.",
+            "es": "Golpe en costado. Destruye el sistema nervioso por completo. Vegetal viviente."
+          },
+          "textGore": {
+            "en": "Strike to the side. The discharge reaches the spinal cord and vaporizes it section by section. The nervous system is completely destroyed, irreversibly. What remains is a living vegetable: the eyes blink, the heart beats, but nobody is home. The ancient texts called this 'soul death.' Fitting.",
+            "es": "Golpe en el costado. La descarga penetra hasta la médula espinal y la volatiliza tramo a tramo. El sistema nervioso se destruye por completo, de forma irreversible. Lo que queda es un vegetal viviente: los ojos parpadean, el corazón late, pero nadie está en casa. Los textos antiguos lo llamaban 'muerte del alma'. Apropiado."
+          },
+          "effects": {
+            "hits": 30,
+            "outcome": "incapacitation"
+          },
+          "notation": "hp=30 outcome=incapacitation"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to the side. Melts the lower skeleton. Internal organs are carbonized.",
+            "es": "Golpe en costado. Funde la parte baja del esqueleto. Los órganos internos quedan carbonizados."
+          },
+          "textGore": {
+            "en": "Strike to the side. The discharge melts the lower skeleton as if it were lead in a crucible. The pelvis becomes a pool of molten calcium. Internal organs, unsupported, fall and carbonize in their own rendered fat. Exquisite. The ancient texts did not do justice to this level of devastation.",
+            "es": "Golpe en el costado. La descarga funde la parte baja del esqueleto como si fuese plomo en un crisol. La pelvis se convierte en un charco de calcio fundido. Los órganos internos, sin estructura que los sostenga, caen y se carbonizan en su propia grasa derretida. Exquisito. Los textos antiguos no hacían justicia a este nivel de devastación."
+          },
+          "effects": {
+            "hits": 25,
+            "outcome": "death"
+          },
+          "notation": "hp=25 outcome=death"
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 99,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to neck and shoulders. Without armor: unconscious, loses speech.",
+            "es": "Golpe en cuello y hombros. Sin armadura: inconsciente, pierde el habla."
+          },
+          "textGore": {
+            "en": "Strike to neck and shoulders. With neck armor: the pieces heat to red and the cervical vertebrae crack under thermal stress. The neck skin fuses with the gorget. Without armor: the current calcines the vocal cords and fries the vagus nerve. Unconscious and mute. cant_stop=6.",
+            "es": "Golpe en cuello y hombros. Con armadura en el cuello: las piezas se calientan al rojo y las vértebras cervicales crujen bajo el estrés térmico. La piel del cuello se fusiona con el gorjal. Sin armadura: la corriente calcina las cuerdas vocales y fríe el nervio vago. Inconsciente y mudo. cant_stop=6."
+          },
+          "effects": {
+            "hits": 10,
+            "noParryRounds": 6
+          },
+          "notation": "hp=10. Con armadura cuello: cant_stop=6. Sin armadura: outcome=incapacitation, pierde el habla."
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the head. Shatters the skull. Generalized shock and severe brain injuries.",
+            "es": "Golpe en la cabeza. Destroza el cráneo. Shock generalizado y lesiones cerebrales graves."
+          },
+          "textGore": {
+            "en": "Strike to the head. The discharge enters the skull through the eyes, which boil in their sockets. The skull fractures along its suture lines. The brain, overloaded with current, swells until grey matter oozes through the cracks in the bone. Well done. The bards will sing of this.",
+            "es": "Golpe en la cabeza. La descarga penetra el cráneo a través de los ojos, que hierven en sus cuencas. El cráneo se fractura por las líneas de sutura craneales. El cerebro, sobrecargado de corriente, se hincha hasta que la materia gris rezuma por las grietas del hueso. Bien hecho. Los bardos cantarán sobre esto."
+          },
+          "effects": {
+            "hits": 15,
+            "outcome": "death"
+          },
+          "notation": "hp=15 outcome=death"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to chest. Destroys heart and lungs. With armor: components fuse together, dies in 6 rounds. Without armor: instant death.",
+            "es": "Golpe en pecho. Destruye corazón y pulmones. Con armadura: componentes se fusionan, muere en 6 asaltos. Sin armadura: muerte instantánea."
+          },
+          "textGore": {
+            "en": "Strike to chest. The discharge passes directly through the heart, which stops, restarts, and explodes. The lungs fill with electrified blood that boils in the alveoli. With armor: the components fuse into a sarcophagus of metal and flesh. Dies in 6 rounds. Without armor: instant death. Clean. Elegant. Lethal.",
+            "es": "Golpe en pecho. La descarga atraviesa directamente el corazón, que se detiene, se reinicia y explota. Los pulmones se llenan de sangre electrificada que hierve en los alvéolos. Con armadura: los componentes se fusionan creando un sarcófago de metal y carne. Muere en 6 asaltos. Sin armadura: muerte instantánea. Limpio. Elegante. Letal."
+          },
+          "effects": {
+            "outcome": "death"
+          },
+          "notation": "outcome=death"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to chest. Knocked back 3m. Generalized nerve damage.",
+            "es": "Golpe en pecho. Retrocede 3m. Daños nerviosos generalizados."
+          },
+          "textGore": {
+            "en": "Strike to chest. The foe is hurled back 3 meters by the discharge. During the flight, every nerve in his body fries. He lands like a broken doll, limbs at impossible angles and smoke pouring from every orifice. The nerve damage is so widespread that not even a divine healer could restore what you've destroyed.",
+            "es": "Golpe en pecho. El adversario retrocede 3 metros impulsado por la descarga. Durante el vuelo, cada nervio de su cuerpo se fríe. Aterriza como un muñeco roto, con los miembros en ángulos imposibles y humo saliendo por cada orificio. Los daños nerviosos son tan generalizados que ni un sanador divino podría restaurar lo que has destruido."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "death"
+          },
+          "notation": "hp=20 outcome=death"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to chest. Destroys lungs. Cleaves the foe in two. Effects extend 3m behind (second target: -20).",
+            "es": "Golpe en pecho. Destruye pulmones. Parte al adversario en dos. Efectos hasta 3m detrás (segundo blanco: -20)."
+          },
+          "textGore": {
+            "en": "Strike to chest. The discharge is so devastating that the lungs burst like popped bladders. The rib cage splits in two along the sternum and the foe opens like an anatomy textbook. The effects reach 3 meters behind, where a second target feels the caress of residual lightning. Second target: -20. Pure art.",
+            "es": "Golpe en pecho. La descarga es tan devastadora que los pulmones explotan como vejigas reventadas. La caja torácica se parte en dos por la línea del esternón y el adversario se abre como un libro de anatomía. Los efectos llegan hasta 3 metros detrás, donde un segundo blanco siente la caricia del rayo residual. Segundo blanco: -20. Arte puro."
+          },
+          "effects": {
+            "outcome": "death"
+          },
+          "notation": "outcome=death"
+        }
+      }
+    },
+    {
+      "min": 100,
+      "max": 100,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to the head. Massive systemic shock and severe damage to the cerebral cortex.",
+            "es": "Golpe en la cabeza. Shock generalizado y daños graves en la corteza cerebral."
+          },
+          "textGore": {
+            "en": "Strike to the head. The cerebral cortex carbonizes layer by layer. Generalized shock causes each organ to fail in sequence: kidneys first, then liver, then heart. The foe convulses as his eyes go white and smoke threads from every orifice in his skull. A masterful lesson in destructive neuroanatomy.",
+            "es": "Golpe en la cabeza. La corteza cerebral se carboniza capa a capa. El shock generalizado hace que cada órgano falle en secuencia: primero los riñones, luego el hígado, después el corazón. El adversario convulsiona mientras sus ojos se vuelven blancos y un hilo de humo sale por cada orificio de su cabeza. Una lección magistral de neuroanatomía destructiva."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "death"
+          },
+          "notation": "hp=20 outcome=death"
+        },
+        "B": {
+          "text": {
+            "en": "The bolt passes through the foe's neck, decapitating him instantly.",
+            "es": "El golpe atraviesa el cuello del adversario y le decapita en el acto."
+          },
+          "textGore": {
+            "en": "The bolt passes through the foe's neck like a plasma scalpel. The head separates cleanly: the flesh cauterizes instantly and there is not a single drop of blood. The head rolls across the ground with a surprised expression while the body stands for one second before collapsing. Electrical decapitation. Impeccable arcane technique.",
+            "es": "El rayo atraviesa el cuello del adversario como un bisturí de plasma. La cabeza se separa limpiamente: la carne se cauteriza al instante y no hay ni una gota de sangre. La cabeza rueda por el suelo con expresión de sorpresa mientras el cuerpo permanece de pie un segundo antes de desplomarse. Decapitación eléctrica. Impecable técnica arcana."
+          },
+          "effects": {
+            "attackerBonus": 10,
+            "outcome": "death"
+          },
+          "notation": "outcome=death bonus=10"
+        },
+        "C": {
+          "text": {
+            "en": "The foe's head ceases to function. Smoke and the smell of ozone rise from his lifeless body. Bonus to witnesses for 3 rounds.",
+            "es": "La cabeza del adversario deja de funcionar. De su cuerpo sin vida sale humo y olor a ozono. Bonus a testigos 3 asaltos."
+          },
+          "textGore": {
+            "en": "The foe's head ceases to function. Literally: every neuron winks out like a candle in a storm. The lifeless body remains standing, emitting smoke and the smell of ozone. The eyes, cooked in their sockets, stare at nothing. Witnesses step back with bonus for 3 rounds — not from fear of the enemy, but from fear of YOU. Well done.",
+            "es": "La cabeza del adversario deja de funcionar. Literalmente: cada neurona se apaga como una vela en una tormenta. El cuerpo sin vida permanece de pie emitiendo humo y olor a ozono. Los ojos, cocidos en sus cuencas, miran a la nada. Los testigos retroceden con bonus durante 3 asaltos, no por miedo al enemigo, sino por miedo a TI. Bien hecho."
+          },
+          "effects": {
+            "attackerBonus": 10,
+            "outcome": "death"
+          },
+          "notation": "outcome=death bonus=10"
+        },
+        "D": {
+          "text": {
+            "en": "The foe's nervous system acts as a superconductor. Instantaneous death illuminates the scene.",
+            "es": "El sistema nervioso del adversario hace de superconductor. La muerte instantánea ilumina la escena."
+          },
+          "textGore": {
+            "en": "The foe's nervous system acts as a superconductor. Instantaneous death illuminates the scene with blinding light. The body glows from within like a macabre lantern: every vein, every artery, every nerve becomes visible through translucent skin before it all goes dark. Falls to the ground smoking, an expression of ecstasy frozen on his face. Masterpiece.",
+            "es": "El sistema nervioso del adversario hace de superconductor. La muerte instantánea ilumina la escena con una luz cegadora. El cuerpo brilla desde dentro como una linterna macabra: cada vena, cada arteria, cada nervio se vuelve visible a través de la piel translúcida antes de que todo se apague. Cae al suelo humeante, con una expresión de éxtasis congelada en el rostro. Obra maestra."
+          },
+          "effects": {
+            "attackerBonus": 15,
+            "outcome": "death"
+          },
+          "notation": "outcome=death bonus=15"
+        },
+        "E": {
+          "text": {
+            "en": "The foe is reduced to dust. Nothing remains to bury.",
+            "es": "El adversario se convierte en polvo. No queda nada que enterrar."
+          },
+          "textGore": {
+            "en": "The foe is reduced to dust. This is not a metaphor. The discharge is so immense that every water molecule in his body evaporates simultaneously. The skin cracks, the flesh sublimes, the bones calcify and disintegrate. For one second, an ash silhouette holds the body's shape. Then the wind scatters it. Nothing remains to bury. Nothing to mourn. Only the smell of ozone and the absolute silence of those who have witnessed REAL magic.",
+            "es": "El adversario se convierte en polvo. No es una metáfora. La descarga es tan inmensa que cada molécula de agua de su cuerpo se evapora simultáneamente. La piel se resquebraja, la carne se sublima, los huesos se calcinan y se desintegran. Durante un segundo, una silueta de ceniza mantiene la forma del cuerpo. Luego el viento la dispersa. No queda nada que enterrar. Nada que llorar. Solo el olor a ozono y el silencio absoluto de quienes han presenciado magia REAL."
+          },
+          "effects": {
+            "attackerBonus": 20,
+            "outcome": "death"
+          },
+          "notation": "outcome=death bonus=20"
+        }
+      }
+    }
+  ]
+}

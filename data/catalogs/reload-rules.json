@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schema/catalog.schema.json",
+  "kind": "catalog",
+  "id": "reload-rules",
+  "description": {
+    "es": "Penalizadores por recarga de armas de proyectil",
+    "en": "Reload penalties for missile weapons"
+  },
+  "items": [
+    {
+      "id": "short-bow",
+      "label": {
+        "es": "Arco Corto",
+        "en": "Short Bow"
+      },
+      "modifier": -10
+    },
+    {
+      "id": "composite-bow",
+      "label": {
+        "es": "Arco Compuesto",
+        "en": "Composite Bow"
+      },
+      "modifier": -25
+    },
+    {
+      "id": "long-bow",
+      "label": {
+        "es": "Arco Largo",
+        "en": "Long Bow"
+      },
+      "modifier": -30
+    },
+    {
+      "id": "light-crossbow",
+      "label": {
+        "es": "Ballesta Ligera",
+        "en": "Light Crossbow"
+      },
+      "modifier": "full_round"
+    },
+    {
+      "id": "heavy-crossbow",
+      "label": {
+        "es": "Ballesta Pesada",
+        "en": "Heavy Crossbow"
+      },
+      "modifier": "full_round"
+    }
+  ]
+}

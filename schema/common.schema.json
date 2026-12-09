@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "common.schema.json",
+  "title": "Shared definitions",
+  "$defs": {
+    "i18n": {
+      "description": "Text in one or more languages. Keys are BCP 47 language tags; 'en' and 'es' are used today.",
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": { "type": "string" }
+    },
+    "tableId": {
+      "description": "Table number as printed in the source book, e.g. '2.12' or '15.4.1'.",
+      "type": "string",
+      "pattern": "^\\d+(\\.\\d+){0,3}$"
+    },
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "source": {
+      "type": "object",
+      "required": ["book", "table"],
+      "properties": {
+        "book": { "description": "Key into data/sources.json.", "type": "string" },
+        "table": { "$ref": "#/$defs/tableId" },
+        "page": { "type": "integer" }
+      },
+      "additionalProperties": false
+    },
+    "roll": {
+      "description": "Inclusive roll range. max null = open-ended (no upper limit). unmodified = applies to the unmodified (natural) roll only.",
+      "type": "object",
+      "required": ["min", "max"],
+      "properties": {
+        "min": { "type": "integer" },
+        "max": { "type": ["integer", "null"] },
+        "unmodified": { "type": "boolean" }
+      }
+    }
+  }
+}

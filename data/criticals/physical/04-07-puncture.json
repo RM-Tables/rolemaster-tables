@@ -1,0 +1,1759 @@
+{
+  "$schema": "../../../schema/result-table.schema.json",
+  "id": "4.7",
+  "slug": "puncture",
+  "kind": "critical-table",
+  "category": "physical",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "4.7"
+  },
+  "name": {
+    "es": "Perforación",
+    "en": "Piercing"
+  },
+  "columns": [
+    {
+      "id": "A",
+      "label": {
+        "en": "A",
+        "es": "A"
+      }
+    },
+    {
+      "id": "B",
+      "label": {
+        "en": "B",
+        "es": "B"
+      }
+    },
+    {
+      "id": "C",
+      "label": {
+        "en": "C",
+        "es": "C"
+      }
+    },
+    {
+      "id": "D",
+      "label": {
+        "en": "D",
+        "es": "D"
+      }
+    },
+    {
+      "id": "E",
+      "label": {
+        "en": "E",
+        "es": "E"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 1,
+      "max": 5,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe avoids the attack.",
+            "es": "Tu enemigo evita el ataque."
+          },
+          "textGore": {
+            "en": "Dodged completely. The tip cuts air an inch from skin.",
+            "es": "Esquivado por completo. La punta corta el aire a un palmo de su piel."
+          },
+          "notation": "+0PV"
+        },
+        "B": {
+          "text": {
+            "en": "Glancing blow. Nothing more.",
+            "es": "Golpe de refilón. Nada más."
+          },
+          "textGore": {
+            "en": "Graceless graze. A superficial scratch that doesn't even stain the cloth.",
+            "es": "Refilón sin gracia. Una raya superficial que ni siquiera tiñe la tela."
+          },
+          "notation": "+0PV"
+        },
+        "C": {
+          "text": {
+            "en": "Your foe emerges unscathed.",
+            "es": "Tu enemigo sale ileso."
+          },
+          "textGore": {
+            "en": "One hit. A scratch and the satisfaction of drawing blood, even if just a drop.",
+            "es": "Un punto. Un rasguño y la satisfacción de haber sacado sangre, aunque sea una gota."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "D": {
+          "text": {
+            "en": "The blow glances off.",
+            "es": "El golpe rebota."
+          },
+          "textGore": {
+            "en": "Deflects flat. Two hits. Not a single hole.",
+            "es": "Rebota en plano. Dos puntos. Ni un agujero."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        },
+        "E": {
+          "text": {
+            "en": "The impact falls flat.",
+            "es": "El impacto cae plano."
+          },
+          "textGore": {
+            "en": "Impacts flat. Three hits. The tip slides across armor without penetrating.",
+            "es": "Impacta plano. Tres puntos. La punta resbala sobre la armadura sin atravesar."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "+3PV"
+        }
+      }
+    },
+    {
+      "min": 6,
+      "max": 10,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The attack does not land well.",
+            "es": "El ataque no golpea bien."
+          },
+          "textGore": {
+            "en": "Poke with no angle. One hit. You've left a little gift in the thigh.",
+            "es": "Pinchazo sin ángulo. Un punto. Le has dejado un pequeño regalo en el muslo."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "B": {
+          "text": {
+            "en": "Clonk!",
+            "es": "¡Clonk!."
+          },
+          "textGore": {
+            "en": "Clonk! Two hits against metal. The tip hasn't even tasted skin.",
+            "es": "¡Clonk!. Dos puntos contra metal. Ni la punta ha probado piel."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        },
+        "C": {
+          "text": {
+            "en": "You nick both your weapon and your foe.",
+            "es": "Haces una muesca en tu arma y en tu enemigo."
+          },
+          "textGore": {
+            "en": "A nick on your weapon and your enemy. Three hits. The tip comes back red.",
+            "es": "Mella en tu arma y en tu enemigo. Tres puntos. La punta sale roja."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "+3PV"
+        },
+        "D": {
+          "text": {
+            "en": "Your blow arrives without force.",
+            "es": "Tu golpe llega sin fuerza."
+          },
+          "textGore": {
+            "en": "Weak puncture. Four hits. A small, clean hole.",
+            "es": "Pinchazo sin fuerza. Cuatro puntos. Un agujero pequeño y limpio."
+          },
+          "effects": {
+            "hits": 4
+          },
+          "notation": "+4PV"
+        },
+        "E": {
+          "text": {
+            "en": "The shot unbalances your foe. You have initiative.",
+            "es": "El disparo desequilibra a tu enemigo. Tienes la iniciativa."
+          },
+          "textGore": {
+            "en": "Dry thrust that knocks him off balance. Five hits. Initiative is yours now.",
+            "es": "Disparo seco que lo desequilibra. Cinco puntos. La iniciativa ahora es tuya."
+          },
+          "effects": {
+            "hits": 5
+          },
+          "notation": "+5PV"
+        }
+      }
+    },
+    {
+      "min": 11,
+      "max": 15,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The impact winds your foe. You gain initiative next round.",
+            "es": "El impacto hace respirar a tu enemigo con más la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "en": "One hit. You've cut his breath, not his skin.",
+            "es": "Un punto. Le has cortado el aliento, no la piel."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "B": {
+          "text": {
+            "en": "Your foe staggers back but avoids the worst.",
+            "es": "Tu enemigo retrocede, pero evita lo peor."
+          },
+          "textGore": {
+            "en": "Steps back, dodges the worst. Three hits. The tip slips up his sleeve.",
+            "es": "Retrocede, esquiva lo peor. Tres puntos. La punta se le mete por la manga."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "+3PV"
+        },
+        "C": {
+          "text": {
+            "en": "Your foe's dodge leaves him off-balance. You gain initiative next round.",
+            "es": "La esquiva de tu enemigo lo descoloca. Obtienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "en": "Clumsy dodge. Five hits. Initiative changes hands due to poor footwork.",
+            "es": "Esquiva torpe. Cinco puntos. La iniciativa cambia de manos por mal pie."
+          },
+          "effects": {
+            "hits": 5
+          },
+          "notation": "+5PV"
+        },
+        "D": {
+          "text": {
+            "en": "Precise strike to the flank. You have initiative for 1 round.",
+            "es": "Golpe preciso en el costado. Tienes la iniciativa durante 1 asalto."
+          },
+          "textGore": {
+            "en": "Precise puncture to the flank. Two hits, must_stop. Initiative is yours.",
+            "es": "Pinchazo preciso al costado. Dos puntos, must_stop. La iniciativa es tuya."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 1
+          },
+          "notation": "+2PV ✗"
+        },
+        "E": {
+          "text": {
+            "en": "Your foe shudders from the impact of the attack.",
+            "es": "El enemigo vibra por el impacto del ataque."
+          },
+          "textGore": {
+            "en": "Vibrates on impact. Three hits, must_stop. The tip has touched bone.",
+            "es": "Vibra al recibir el golpe. Tres puntos, must_stop. La punta ha tocado hueso."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1
+          },
+          "notation": "-10"
+        }
+      }
+    },
+    {
+      "min": 16,
+      "max": 20,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe falls back on the defensive.",
+            "es": "Tu enemigo retrocede defendiéndose."
+          },
+          "textGore": {
+            "en": "Falls back defensively. Three hits, must_stop. A drop trickles down his side.",
+            "es": "Retrocede a la defensiva. Tres puntos, must_stop. Una gota le baja por el costado."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1
+          },
+          "notation": "+3PV -10"
+        },
+        "B": {
+          "text": {
+            "en": "Your foe retreats, avoiding the worst.",
+            "es": "Tu enemigo retrocede, evitando lo peor."
+          },
+          "textGore": {
+            "en": "Retreats, avoids the worst. Three hits, must_stop, -10 permanent. The wound weighs more than the pain.",
+            "es": "Retrocede, evita lo peor. Tres puntos, must_stop, -10 permanente. La herida le pesa más que el dolor."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+3PV -10"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to the flank. If wearing a belt, it is severed.",
+            "es": "Golpe en el costado. Si tiene cinturón éste ese cortado."
+          },
+          "textGore": {
+            "en": "Flank punctured. If he wore a belt, not anymore. Three hits, must_stop, -20 permanent. Whatever he carried is on the ground now.",
+            "es": "Costado pinchado. Si llevaba cinturón, ya no. Tres puntos, must_stop, -20 permanente. Lo que cargaba está en el suelo."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "+3PV -10"
+        },
+        "D": {
+          "text": {
+            "en": "Precise strike to the hip. The blow destroys equipment on the right side of the waist.",
+            "es": "Golpe preciso en la cadera. El golpe destroza el equipo del costado derecho de la cintura."
+          },
+          "textGore": {
+            "en": "Hip punctured. Equipment on the right side destroyed. -10 permanent. The tip comes out red.",
+            "es": "Cadera pinchada. El equipo de la derecha queda destrozado. -10 permanente. La punta sale roja."
+          },
+          "effects": {
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "-10"
+        },
+        "E": {
+          "text": {
+            "en": "Solid impact to your foe's flank. Any container he carries is punctured.",
+            "es": "Haces un buen impacto en el costado de tu enemigo. Un recipiente cualquiera que tenga queda agujereado."
+          },
+          "textGore": {
+            "en": "Flank well perforated. Any flask he carried is now empty. Stunned, -20 one round. The liquid soaks his hip.",
+            "es": "Costado bien perforado. Cualquier frasco que llevara, ya está vacío. Aturdido, -20 un asalto. El líquido le moja la cadera."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "penalty": {
+              "value": -20,
+              "rounds": 1
+            }
+          },
+          "notation": "D -(-5)"
+        }
+      }
+    },
+    {
+      "min": 21,
+      "max": 35,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You convince your foe of the danger by nearly disemboweling him.",
+            "es": "Convences a tu enemigo del peligro al no quedarse sin abdomen por poco."
+          },
+          "textGore": {
+            "en": "You convince him the next one goes in the abdomen. Two hits, must_stop, -10 permanent, +10 for you. He covers his belly by instinct.",
+            "es": "Lo convences de que el siguiente puede ir al abdomen. Dos puntos, must_stop, -10 permanente, +10 para ti. Se cubre el vientre por instinto."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -10
+            },
+            "attackerBonus": 10
+          },
+          "notation": "+3PV -10"
+        },
+        "B": {
+          "text": {
+            "en": "Your foe hesitates at your next attack, letting you move first (you gain initiative).",
+            "es": "Tu enemigo duda de tu próximo ataque, por lo que decide dejarte mover primero (ganas la iniciativa)."
+          },
+          "textGore": {
+            "en": "Hesitates. Yields initiative to you. Two hits, must_stop two rounds. The tip stays where he can see it.",
+            "es": "Duda. Te cede la iniciativa. Dos puntos, must_stop dos asaltos. La punta sigue donde puede verla."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 2
+          },
+          "notation": "+3PV -10"
+        },
+        "C": {
+          "text": {
+            "en": "The impact grazes the head. If helmed, the helm is discolored and dented.",
+            "es": "El impacto roza la cabeza. Si tiene yelmo que dará descolorido y abolladlo."
+          },
+          "textGore": {
+            "en": "Grazes the head. If he wore a helm, it now has a fresh dent. Stunned, bleeds. A drop rolls into his eye.",
+            "es": "Roza la cabeza. Si llevaba yelmo, ahora tiene una abolladura nueva. Aturdido, sangra. Una gota le entra en el ojo."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "bleedPerRound": 1
+          },
+          "notation": "+3PV"
+        },
+        "D": {
+          "text": {
+            "en": "You wound your foe in the hip. The blow destroys equipment on the right side of the waist.",
+            "es": "Hieres a tu enemigo en la cadera. El golpe destruye el equipo del costado derecho de la cintura"
+          },
+          "textGore": {
+            "en": "Hip punctured. Right side equipment rendered useless. Stunned, bleeds two. The tip goes in and comes out clean.",
+            "es": "Cadera perforada. El equipo del costado derecho queda inservible. Aturdido, sangra dos. La punta entra y sale limpia."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "bleedPerRound": 2
+          },
+          "notation": "O ✦"
+        },
+        "E": {
+          "text": {
+            "en": "Solid impact to your foe's flank. Any container he carries is punctured.",
+            "es": "Haces un buen impacto en el costado de tu enemigo. Un recipiente cualquiera que tenga queda agujereado."
+          },
+          "textGore": {
+            "en": "Flank pierced through. Any container he carried, punctured. Two hits, bleeds two, -10 permanent. Something drips down his leg.",
+            "es": "Costado bien atravesado. Cualquier recipiente que llevara, agujereado. Dos puntos, sangra dos, -10 permanente. Algo le gotea por la pierna."
+          },
+          "effects": {
+            "hits": 2,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+3PV -5"
+        }
+      }
+    },
+    {
+      "min": 36,
+      "max": 45,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You punch an entry hole in your foe's calf.",
+            "es": "Haces un orificio de entrada en la pantorrilla de tu enemigo."
+          },
+          "textGore": {
+            "en": "Entry hole in the calf. Bleeds. The tip exits red on the other side.",
+            "es": "Agujero de entrada en la pantorrilla. Sangra. La punta sale roja por el otro lado."
+          },
+          "effects": {
+            "bleedPerRound": 1
+          },
+          "notation": "+3PV -10"
+        },
+        "B": {
+          "text": {
+            "en": "Poor strike to the shin.",
+            "es": "Pobre golpe en la espinilla."
+          },
+          "textGore": {
+            "en": "Shin punctured. Two hits, bleeds, -10 while must_stop lasts. With armor: five hits, must_stop, -10. The plate traps everything inside.",
+            "es": "Espinilla pinchada. Dos puntos, sangra, -10 mientras dure must_stop. Con armadura: cinco puntos, must_stop, -10. La placa lo encajona dentro."
+          },
+          "effects": {
+            "hits": 2,
+            "bleedPerRound": 1,
+            "penalty": {
+              "value": -10,
+              "rounds": "mustParry"
+            },
+            "ifArmored": {
+              "hits": 5,
+              "mustParryRounds": 1
+            }
+          },
+          "notation": "+5PV ✗ -10"
+        },
+        "C": {
+          "text": {
+            "en": "Impact along the calf. The damage takes a moment to become apparent.",
+            "es": "Impacto a lo largo de la pantorrilla. El daño tarda un momento en ser evidente."
+          },
+          "textGore": {
+            "en": "Lateral path through calf. The damage takes a moment to show. Stunned, bleeds. By the time he notices, it's too late.",
+            "es": "Recorrido lateral de pantorrilla. El daño tarda en hacerse evidente. Aturdido, sangra. Cuando lo nota ya es tarde."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "bleedPerRound": 1
+          },
+          "notation": "O ✦"
+        },
+        "D": {
+          "text": {
+            "en": "Strike dangerously close to the groin.",
+            "es": "GGolpe Cercano a la ingle"
+          },
+          "textGore": {
+            "en": "Near the groin. Bleeds three. With waist armor: four hits, stunned. Without armor: open hemorrhage and the expression on his face is unforgettable.",
+            "es": "Cerca de la ingle. Sangra tres. Con armadura en cintura: cuatro puntos, aturdido. Sin armadura: hemorragia abierta y la cara que pone no se olvida."
+          },
+          "effects": {
+            "bleedPerRound": 3,
+            "ifArmored": {
+              "hits": 4,
+              "stunnedRounds": 1
+            }
+          },
+          "notation": "con armadura en la cintura: +4PV O. sin armadura en la cintura: ✦"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to the upper leg that tears clothing.",
+            "es": "Golpe en la parte superior de la pierna que rompe la ropa"
+          },
+          "textGore": {
+            "en": "Upper thigh, clothing torn. Two hits, bleeds three, -10 permanent. With armor: three hits, must_stop, -10. The flesh is laid bare.",
+            "es": "Parte superior del muslo, ropa rota. Dos puntos, sangra tres, -10 permanente. Con armadura: tres puntos, must_stop, -10. La carne queda al descubierto."
+          },
+          "effects": {
+            "hits": 2,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -10
+            },
+            "ifArmored": {
+              "hits": 3,
+              "mustParryRounds": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "min": 46,
+      "max": 50,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe's dodge attempt exposes his back to your attack.",
+            "es": "El intento de esquiva expone la espalda de tu enemigo a tu ataque."
+          },
+          "textGore": {
+            "en": "Bad dodge, back exposed. Two hits, stunned, -30 one round. The tip has grazed the kidneys.",
+            "es": "Mala esquiva, espalda expuesta. Dos puntos, aturdido, -30 un asalto. La punta le ha rozado los riñones."
+          },
+          "effects": {
+            "hits": 2,
+            "stunnedRounds": 1,
+            "penalty": {
+              "value": -30,
+              "rounds": 1
+            }
+          },
+          "notation": "+3PV -20"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the back that damages any equipment carried there.",
+            "es": "Golpe en la espalda que daña cualquier equipo que llevase allí."
+          },
+          "textGore": {
+            "en": "Back punctured. The backpack gear doesn't survive. Stunned, bleeds. The tip exits through the front.",
+            "es": "Espalda perforada. El equipo de la espalda no sobrevive. Aturdido, sangra. La punta sale por el frente."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "bleedPerRound": 1
+          },
+          "notation": "O ✦ gota"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to the lower back that staggers your foe. He still has his guard up.",
+            "es": "Golpe en la baja espalda que tambalear a tu enemigo. Aún tiene la guardia alta."
+          },
+          "textGore": {
+            "en": "Lower back. One hit, stunned two, bleeds. Keeps guard up. Not for long.",
+            "es": "Baja espalda. Un punto, aturdido dos, sangra. Sigue con la guardia alta. No por mucho."
+          },
+          "effects": {
+            "hits": 1,
+            "stunnedRounds": 2,
+            "bleedPerRound": 1
+          },
+          "notation": "+1PV O"
+        },
+        "D": {
+          "text": {
+            "en": "Light strike that spins the weapon arm to the side.",
+            "es": "Golpe leve que hace voltear el brazo del arma hacia el costado."
+          },
+          "textGore": {
+            "en": "Weapon arm deflected to the side. Six hits, stunned, unable to parry. The tip exits below the armpit.",
+            "es": "Brazo del arma desviado al costado. Seis puntos, aturdido, sin poder parar. La punta le sale por debajo de la axila."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          },
+          "notation": "+4PV O"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to the flank. If armored, the impact exposes it and damages the skin beneath.",
+            "es": "Golpe en el costado. Si tiene armadura, el impacto la deja expuesta y daña la piel."
+          },
+          "textGore": {
+            "en": "Flank. If armored, it dents inward and the skin beneath tears. Four hits, stunned, bleeds four. With armor: eight hits, stunned, unable to parry, bleeds. Blood pools in the breastplate.",
+            "es": "Costado. Si lleva armadura, queda abollada y la piel debajo, rota. Cuatro puntos, aturdido, sangra cuatro. Con armadura: ocho puntos, aturdido, sin poder parar, sangra. La sangre encharca el peto."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 1,
+            "bleedPerRound": 4,
+            "ifArmored": {
+              "hits": 8,
+              "stunnedRounds": 1,
+              "noParryRounds": 1,
+              "bleedPerRound": 1
+            }
+          },
+          "notation": "con armadura en el abdomen: +6PV -O. sin armadura en el abdomen: +4PV -O ✦"
+        }
+      }
+    },
+    {
+      "min": 51,
+      "max": 55,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to the chest leaves your foe stunned.",
+            "es": "Golpe en el pecho del enemigo que queda impresionado."
+          },
+          "textGore": {
+            "en": "Chest. The smile freezes on his face. Must_stop, bleeds two, -25 one round. His own heraldry gets stained with himself.",
+            "es": "Pecho. Se le congela la sonrisa. Must_stop, sangra dos, -25 un asalto. La heráldica se mancha de él mismo."
+          },
+          "effects": {
+            "mustParryRounds": 1,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -25,
+              "rounds": 1
+            }
+          },
+          "notation": "+5PV -25"
+        },
+        "B": {
+          "text": {
+            "en": "Solid strike to the chest. Blood from the wound ruins any heraldic device.",
+            "es": "Golpe sólido en el pecho. La sangre de la herida arruina cualquier símbolo heráldico."
+          },
+          "textGore": {
+            "en": "Solid chest hit. Three hits, must_stop two, bleeds two. The blood ruins whatever symbol was stitched on.",
+            "es": "Pecho sólido. Tres puntos, must_stop dos, sangra dos. La sangre arruina cualquier símbolo que llevara cosido."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 2,
+            "bleedPerRound": 2
+          },
+          "notation": "+4PV -20"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to the chest. If he has a shield, it is out of position for the rest of the round.",
+            "es": "Golpe en el pecho. Si tiene un escudo quedará fuera de posición durante el resto del asalto."
+          },
+          "textGore": {
+            "en": "Chest punctured. If carrying a shield, it's out of position for the rest of the round. Three hits, stunned two, bleeds two. Breathing becomes labored.",
+            "es": "Pecho perforado. Si lleva escudo, queda fuera de posición lo que queda del asalto. Tres puntos, aturdido dos, sangra dos. Respira con dificultad."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 2,
+            "bleedPerRound": 2
+          },
+          "notation": "+4PV -20"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to your foe's abdomen.",
+            "es": "Golpe al abdomen de tu enemigo."
+          },
+          "textGore": {
+            "en": "Abdomen punctured. Five hits, must_stop, bleeds three, -15 permanent. His face goes grey.",
+            "es": "Abdomen perforado. Cinco puntos, must_stop, sangra tres, -15 permanente. La cara se le pone gris."
+          },
+          "effects": {
+            "hits": 5,
+            "mustParryRounds": 1,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -15
+            }
+          },
+          "notation": "+5PV O ✦"
+        },
+        "E": {
+          "text": {
+            "en": "Your foe ducks to avoid your attack. You strike a vital area. Finish him.",
+            "es": "Tu enemigo se agacha para evitar tu ataque. Golpeas en una zona. Acaba con él."
+          },
+          "textGore": {
+            "en": "He ducks and you puncture a different area. Five hits, stunned, must_stop, -10 permanent. Starting to collect holes.",
+            "es": "Se agacha y le pinchas otra zona. Cinco puntos, aturdido, must_stop, -10 permanente. Empieza a acumular agujeros."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+4PV O ✦"
+        }
+      }
+    },
+    {
+      "min": 56,
+      "max": 60,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Minor wound to the thigh. Could have been better.",
+            "es": "Herida leve en el muslo. Podría haber sido mejor."
+          },
+          "textGore": {
+            "en": "Thigh scratched. Two hits, stunned, bleeds two. Could have been worse. It will be.",
+            "es": "Muslo arañado. Dos puntos, aturdido, sangra dos. Pudo ser peor. Lo será."
+          },
+          "effects": {
+            "hits": 2,
+            "stunnedRounds": 1,
+            "bleedPerRound": 2
+          },
+          "notation": "+3PV -20"
+        },
+        "B": {
+          "text": {
+            "en": "Wound to the thigh that causes some damage.",
+            "es": "Herida en el muslo que produce algo de daño."
+          },
+          "textGore": {
+            "en": "Thigh punctured. Three hits, stunned, unable to parry, bleeds two. The tip leaves a clean channel.",
+            "es": "Muslo perforado. Tres puntos, aturdido, sin poder parar, sangra dos. La punta deja un canal limpio."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "bleedPerRound": 2
+          },
+          "notation": "+4PV -20"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to your foe's thigh.",
+            "es": "Golpe en el muslo de tu enemigo."
+          },
+          "textGore": {
+            "en": "Thigh wounded. Five hits, stunned two, bleeds two, -10 permanent. Same with armor. Armor doesn't protect everything.",
+            "es": "Muslo herido. Cinco puntos, aturdido dos, sangra dos, -10 permanente. Con armadura igual. La armadura no protege todo."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 2,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -10
+            },
+            "ifArmored": {
+              "hits": 5,
+              "stunnedRounds": 2,
+              "bleedPerRound": 2,
+              "penalty": {
+                "value": -10
+              }
+            }
+          },
+          "notation": "con armadura en la pierna: +4PV -20. sin armadura en la pierna: +4PV -20"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to your foe's abdomen.",
+            "es": "Golpe al abdomen de tu enemigo."
+          },
+          "textGore": {
+            "en": "Abdomen punctured. Three hits, stunned, unable to parry, bleeds three. With armor: five hits, unable to parry two. The tip finds a gap between plates.",
+            "es": "Abdomen perforado. Tres puntos, aturdido, sin poder parar, sangra tres. Con armadura: cinco puntos, sin poder parar dos. La punta encuentra hueco entre placas."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "bleedPerRound": 3,
+            "ifArmored": {
+              "hits": 5,
+              "noParryRounds": 2
+            }
+          },
+          "notation": "con armadura en el abdomen: +6PV -20. sin armadura en el abdomen: +4PV -20"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to your foe's flank. He staggers 3 meters to your right.",
+            "es": "Golpe en el costado de tu enemigo. Se tambalea hacia tu derecha 3 metros."
+          },
+          "textGore": {
+            "en": "Flank. Staggers three meters to the right. Six hits, stunned, unable to parry, bleeds five. The shirt soaks through instantly.",
+            "es": "Costado. Se tambalea tres metros a la derecha. Seis puntos, aturdido, sin poder parar, sangra cinco. La camisa se le empapa al instante."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "bleedPerRound": 5
+          },
+          "notation": "+4PV O ✦"
+        }
+      }
+    },
+    {
+      "min": 61,
+      "max": 65,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Minor forearm wound that weakens your foe's grip.",
+            "es": "Herida leve en el antebrazo que debilita el agarre del enemigo."
+          },
+          "textGore": {
+            "en": "Forearm punctured. Two hits, bleeds two, -10 permanent. Grips worse whatever he was holding.",
+            "es": "Antebrazo pinchado. Dos puntos, sangra dos, -10 permanente. Agarra peor lo que sea que sostuviera."
+          },
+          "effects": {
+            "hits": 2,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+3PV -20"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the forearm that drives your foe back. He tries to recover.",
+            "es": "Golpe en el antebrazo que hace moverse al enemigo. Intenta recuperarse."
+          },
+          "textGore": {
+            "en": "Forearm caught mid-swing. Two hits, stunned, bleeds two, -10 permanent. Blood runs down the hand.",
+            "es": "Antebrazo movido en falso. Dos puntos, aturdido, sangra dos, -10 permanente. La sangre le baja por la mano."
+          },
+          "effects": {
+            "hits": 2,
+            "stunnedRounds": 1,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+3PV -20"
+        },
+        "C": {
+          "text": {
+            "en": "Good strike to your foe's right forearm.",
+            "es": "Buen golpe en el antebrazo derecho de tu enemigo."
+          },
+          "textGore": {
+            "en": "Right forearm. Three hits, stunned two, bleeds two, -10 permanent. With armor: five hits, stunned two, unable to parry two. The plate fills up from inside.",
+            "es": "Antebrazo derecho. Tres puntos, aturdido dos, sangra dos, -10 permanente. Con armadura: cinco puntos, aturdido dos, sin poder parar dos. La placa se llena por dentro."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 2,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -10
+            },
+            "ifArmored": {
+              "hits": 5,
+              "stunnedRounds": 2,
+              "noParryRounds": 2
+            }
+          },
+          "notation": "+3PV -20"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to the weapon arm that leaves it numb.",
+            "es": "Golpe en el brazo del arma que lo deja entumecido."
+          },
+          "textGore": {
+            "en": "Weapon arm gone numb. Three hits, stunned two, bleeds three, -10 permanent. The hand stops obeying.",
+            "es": "Brazo del arma entumecido. Tres puntos, aturdido dos, sangra tres, -10 permanente. La mano deja de obedecer."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 2,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+4PV -20"
+        },
+        "E": {
+          "text": {
+            "en": "You catch him in the forearm. Open wound. Foe is in pain.",
+            "es": "Lo alcanzas en el antebrazo. Herida abierta. Enemigo dolorido."
+          },
+          "textGore": {
+            "en": "Forearm hit, wound wide open. Five hits, stunned two, bleeds three, -15 permanent. Presses arm against side to stop the bleeding.",
+            "es": "Antebrazo alcanzado, herida abierta. Cinco puntos, aturdido dos, sangra tres, -15 permanente. Aprieta el brazo contra el costado para no perder más sangre."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 2,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -15
+            }
+          },
+          "notation": "+3PV -20"
+        }
+      }
+    },
+    {
+      "min": 66,
+      "max": 66,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to the shield shoulder. The arm is useless. That must truly hurt!",
+            "es": "Golpe en el hombro del escudo. El brazo queda inútil. ¡Eso debe doler de verdad!"
+          },
+          "textGore": {
+            "en": "Shield shoulder punctured clean through. Arm useless. Stunned three, +10 for you. The arm dangles with the shield still embedded in it.",
+            "es": "Hombro del escudo perforado. Brazo inútil. Aturdido tres, +10 para ti. El brazo cuelga con el escudo dentro."
+          },
+          "effects": {
+            "stunnedRounds": 3,
+            "attackerBonus": 10
+          },
+          "notation": "+0PV -10"
+        },
+        "B": {
+          "text": {
+            "en": "Your foe blocks the attack with his elbow; it fractures. The weapon arm is useless.",
+            "es": "Tu enemigo bloquea el ataque con el codo; se fractura. El brazo del arma queda inútil."
+          },
+          "textGore": {
+            "en": "Blocks with elbow, you shatter it. Weapon arm useless. Three hits, stunned four, must_stop two, -40 permanent. The weapon drops with a dull thud.",
+            "es": "Bloquea con el codo, se lo fracturas. Brazo del arma inútil. Tres puntos, aturdido cuatro, must_stop dos, -40 permanente. Cae el arma con un ruido seco."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 4,
+            "mustParryRounds": 2,
+            "penalty": {
+              "value": -40
+            }
+          },
+          "notation": "+5PV -40"
+        },
+        "C": {
+          "text": {
+            "en": "The impact shatters your foe's knee, who collapses to the ground. Unconscious for 3 rounds.",
+            "es": "El impacto rompe la rodilla de tu enemigo, que se derrumba en el suelo. Queda inconsciente durante 3 asaltos."
+          },
+          "textGore": {
+            "en": "Knee skewered through and through. Drops on the spot, unconscious three rounds. Stunned two, unable to parry two, -90 permanent. Incapacitated. The kneecap is officially retired.",
+            "es": "Rodilla atravesada. Cae en el sitio, inconsciente tres asaltos. Aturdido dos, sin poder parar dos, -90 permanente. Incapacitado. La rótula no funciona ya."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -90
+            },
+            "outcome": "incapacitation"
+          },
+          "notation": "2O☉ (-90)"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to the head that kills your foe if he has no helm. If helmed, unconscious for 6 hours.",
+            "es": "Golpe en la cabeza que mata a tu enemigo si no tiene yelmo. Si lo tiene queda inconsciente durante 6 horas."
+          },
+          "textGore": {
+            "en": "Head. No helm: dead. With helm: unconscious six hours. Ten hits. Whether metal or skull gives first is academic.",
+            "es": "Cabeza. Sin yelmo: muerto. Con yelmo: inconsciente seis horas. Diez puntos. El metal o el cráneo, da igual cuál cede."
+          },
+          "effects": {
+            "hits": 10,
+            "outcome": "death"
+          },
+          "notation": "+4PV -20"
+        },
+        "E": {
+          "text": {
+            "en": "Impact pierces both lungs. Your foe falls and passes out. Dies 6 rounds later.",
+            "es": "Impacto que atraviesa ambos pulmones. El enemigo cae y se desmaya. Muere 6 asaltos más tarde."
+          },
+          "textGore": {
+            "en": "Both lungs punctured. Collapses airless, passes out, dies six rounds later. +10 for you. Blood bubbles from the mouth on the way down.",
+            "es": "Ambos pulmones atravesados. Cae sin aire, se desmaya, muere seis asaltos después. +10 para ti. Borbotea sangre por la boca al caer."
+          },
+          "effects": {
+            "attackerBonus": 10,
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 67,
+      "max": 70,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to the neck.",
+            "es": "Golpe en el cuello."
+          },
+          "textGore": {
+            "en": "Neck grazed. Five hits, stunned three, unable to parry. Had the tip gone a finger higher, he'd be gone.",
+            "es": "Cuello rozado. Cinco puntos, aturdido tres, sin poder parar. Si la punta hubiera ido un dedo más arriba, ya no estaría."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 3,
+            "noParryRounds": 1
+          },
+          "notation": "+5PV -10"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the neck. Not enough to kill your foe.",
+            "es": "Golpe en el cuello. No es suficiente para matar a tu enemigo."
+          },
+          "textGore": {
+            "en": "Neck punctured. Not enough to kill him. Stunned two, bleeds three, -5 permanent. Blood stains the entire neck.",
+            "es": "Cuello perforado. No basta para matarlo. Aturdido dos, sangra tres, -5 permanente. La sangre le mancha el cuello entero."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -5
+            }
+          },
+          "notation": "+4PV -20"
+        },
+        "C": {
+          "text": {
+            "en": "Devastating strike to the lower leg. If unarmored there, the wound is exposed.",
+            "es": "Golpe destructor en la parte baja de la pierna. Si no tiene armadura allí la herida queda expuesta."
+          },
+          "textGore": {
+            "en": "Lower leg destroyed. Without armor, wound wide open. Four hits, stunned four, unable to parry two, +15 for you. Bone is visible.",
+            "es": "Parte baja de la pierna destrozada. Sin armadura, la herida abierta. Cuatro puntos, aturdido cuatro, sin poder parar dos, +15 para ti. El hueso asoma."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 4,
+            "noParryRounds": 2,
+            "attackerBonus": 15
+          },
+          "notation": "+4PV -30 (+15)"
+        },
+        "D": {
+          "text": {
+            "en": "The attack breaks through your foe's defense, impacting both arms.",
+            "es": "El ataque desarma la defensa de tu enemigo impactando en ambos brazos."
+          },
+          "textGore": {
+            "en": "Defense broken, impact on both arms. Three hits, stunned two, unable to parry two, -20 permanent. Can't tell which arm hurts more.",
+            "es": "Defensa rota, impacto en ambos brazos. Tres puntos, aturdido dos, sin poder parar dos, -20 permanente. No sabe cuál brazo le duele más."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "+3PV -20"
+        },
+        "E": {
+          "text": {
+            "en": "The shot wrenches your foe's arm upward, damaging several muscles and tendons. The arm is useless.",
+            "es": "El displaro levanta el brazo de tu enemigo dañando varios músculos y tendones, el brazo queda inútil."
+          },
+          "textGore": {
+            "en": "Arm raised, muscles and tendons shredded. Arm useless. Stunned six, bleeds three. The arm hangs like wet rope.",
+            "es": "Brazo levantado, músculos y tendones rotos. Brazo inútil. Aturdido seis, sangra tres. El brazo cuelga como cuerda mojada."
+          },
+          "effects": {
+            "stunnedRounds": 6,
+            "bleedPerRound": 3
+          },
+          "notation": "O ✦"
+        }
+      }
+    },
+    {
+      "min": 71,
+      "max": 75,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to the lower leg.",
+            "es": "Golpe en la parte baja de la pierna."
+          },
+          "textGore": {
+            "en": "Lower leg. Three hits, stunned, unable to parry, -25 permanent. With greaves: five hits, must_stop three, -10 permanent. Metal slows but doesn't stop.",
+            "es": "Parte baja de la pierna. Tres puntos, aturdido, sin poder parar, -25 permanente. Con grebes: cinco puntos, must_stop tres, -10 permanente. El metal frena pero no detiene."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "penalty": {
+              "value": -25
+            },
+            "ifArmored": {
+              "hits": 5,
+              "mustParryRounds": 3,
+              "penalty": {
+                "value": -10
+              }
+            }
+          },
+          "notation": "con grebes: +5PV -10. sin grebes: +5PV -10"
+        },
+        "B": {
+          "text": {
+            "en": "Impact to the calf that slashes the muscle. Your foe is about to fall.",
+            "es": "Impacto en la pantorrilla que saja el músculo. El enemigo está a punto de caer."
+          },
+          "textGore": {
+            "en": "Calf muscle sliced open. Nearly collapses. Three hits, stunned two, unable to parry two, -40 permanent. The leg no longer responds.",
+            "es": "Pantorrilla, músculo sajado. A punto de caer. Tres puntos, aturdido dos, sin poder parar dos, -40 permanente. La pierna ya no responde."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -40
+            }
+          },
+          "notation": "+4PV -40"
+        },
+        "C": {
+          "text": {
+            "en": "Devastating strike to the lower leg. If unarmored there, the wound is exposed.",
+            "es": "Golpe destructor en la parte baja de la pierna. Si no tiene armadura allí la herida queda expuesta."
+          },
+          "textGore": {
+            "en": "Lower leg destroyed. Without armor, wound wide open. Five hits, stunned two, unable to parry two, -50 permanent. Muscles dangle from the bone.",
+            "es": "Parte baja de la pierna destrozada. Sin armadura, herida abierta. Cinco puntos, aturdido dos, sin poder parar dos, -50 permanente. Los músculos cuelgan del hueso."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -50
+            }
+          },
+          "notation": "+5PV -20"
+        },
+        "D": {
+          "text": {
+            "en": "Excellent strike to the lower leg that slashes muscles and cartilage. Your foe falls.",
+            "es": "Excelente golpe en la parte baja de la pierna que saja músculos y cartílagos. El enemigo cae."
+          },
+          "textGore": {
+            "en": "Leg sliced to the cartilage. Falls. Six hits, stunned two, unable to parry two, -50 permanent. The leg folds beneath him on the ground.",
+            "es": "Pierna sajada hasta el cartílago. Cae. Seis puntos, aturdido dos, sin poder parar dos, -50 permanente. La pierna queda doblada en el suelo."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -50
+            }
+          },
+          "notation": "+4PV -20"
+        },
+        "E": {
+          "text": {
+            "en": "The blow penetrates the leg lethally. Your foe falls, clutching his leg in agony.",
+            "es": "El golpe penetra en la piertna letalmente. el enemigo cae agarrándose la pierna de dolor."
+          },
+          "textGore": {
+            "en": "Tip goes clean through the leg. Falls clutching thigh and howling. Stunned three, unable to parry three, -75 permanent. Blood pools on his side.",
+            "es": "La punta atraviesa la pierna. Cae agarrándose el muslo y aullando. Aturdido tres, sin poder parar tres, -75 permanente. La sangre encharca su lado."
+          },
+          "effects": {
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": -75
+            }
+          },
+          "notation": "O☉ -50"
+        }
+      }
+    },
+    {
+      "min": 76,
+      "max": 80,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to the upper arm. You tear his fine garments.",
+            "es": "Golpe en la parte superior del brazo. Desgarras sus preciosas ropas."
+          },
+          "textGore": {
+            "en": "Upper arm. The nice clothing gets shredded. Three hits, stunned two, bleeds three, -25 permanent. Bleeds from the elbow down.",
+            "es": "Brazo superior. La ropa preciosa queda rasgada. Tres puntos, aturdido dos, sangra tres, -25 permanente. Sangra por el codo abajo."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 2,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -25
+            }
+          },
+          "notation": "+3PV -20"
+        },
+        "B": {
+          "text": {
+            "en": "Impact to the shield side. If he has a shield, your weapon is trapped for 1 round.",
+            "es": "Impacto en el costado del escudo. si tiene escudo, tu arma queda atrapada durante 1 asalto."
+          },
+          "textGore": {
+            "en": "Shield flank. If carrying a shield, your weapon gets stuck one round. Stunned three, bleeds three, -30 permanent. Blood runs down the shield arm.",
+            "es": "Costado del escudo. Si lleva escudo, tu arma queda atrapada un asalto. Aturdido tres, sangra tres, -30 permanente. La sangre le baja por el brazo del escudo."
+          },
+          "effects": {
+            "stunnedRounds": 3,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -30
+            }
+          },
+          "notation": "+0PV -20"
+        },
+        "C": {
+          "text": {
+            "en": "Strike pierces the muscles of the shield arm. If he has a shield, he drops it.",
+            "es": "Golpe que atraviesa los músculos del brazo del escudo, si tiene escudo lo deja caer"
+          },
+          "textGore": {
+            "en": "Shield arm muscles punctured through. If carrying one, he drops it. Stunned six, bleeds three, -25 permanent. The shield lies on the ground between you.",
+            "es": "Músculos del brazo del escudo atravesados. Si lo lleva, lo suelta. Aturdido seis, sangra tres, -25 permanente. El escudo queda en el suelo entre vosotros."
+          },
+          "effects": {
+            "stunnedRounds": 6,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -25
+            }
+          },
+          "notation": "+6PV O"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to the weapon arm renders it useless.",
+            "es": "Golpe en el brazo del arma que lo deja inútil."
+          },
+          "textGore": {
+            "en": "Weapon arm useless. Twelve hits, stunned six, bleeds three. The arm hangs toneless, the weapon rolls away.",
+            "es": "Brazo del arma inútil. Doce puntos, aturdido seis, sangra tres. El brazo cuelga sin tono, el arma rueda lejos."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 6,
+            "bleedPerRound": 3
+          },
+          "notation": "+7PV O"
+        },
+        "E": {
+          "text": {
+            "en": "Impact to the weapon arm breaks the bone. The arm is useless.",
+            "es": "Impacto en el brazo del arma que rompe el hueso. El brazo queda inútil"
+          },
+          "textGore": {
+            "en": "Weapon arm bone broken. Arm useless. Ten hits, stunned three, unable to parry three. Internal hemorrhage is definitive. Dies.",
+            "es": "Brazo del arma con hueso roto. Brazo inútil. Diez puntos, aturdido tres, sin poder parar tres. La hemorragia interna es definitiva. Muere."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "outcome": "death"
+          },
+          "notation": "+3PV -20"
+        }
+      }
+    },
+    {
+      "min": 81,
+      "max": 85,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Deep wound to the flank. Well, it appears to be a mortal wound.",
+            "es": "Herida profunda en el costado. bien, parece ser una herida mortal."
+          },
+          "textGore": {
+            "en": "Deep wound in the flank. Looks fatal. Stunned six, bleeds five, +20 for you. Blood gushes in spurts.",
+            "es": "Herida profunda en el costado. Parece mortal. Aturdido seis, sangra cinco, +20 para ti. La sangre brota a borbotones."
+          },
+          "effects": {
+            "stunnedRounds": 6,
+            "bleedPerRound": 5,
+            "attackerBonus": 20
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Open wound to your foe's flank in a graphic display of violence.",
+            "es": "Herida abierta en el costado de tu eneemigo en una muestra gráfica de violencia."
+          },
+          "textGore": {
+            "en": "Flank laid open. A graphic display of violence. Six hits, stunned three, unable to parry three, bleeds five, -25 permanent. Things that shouldn't be visible are visible.",
+            "es": "Costado abierto. Muestra gráfica de violencia. Seis puntos, aturdido tres, sin poder parar tres, sangra cinco, -25 permanente. Asoma lo que no debe asomar."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "bleedPerRound": 5,
+            "penalty": {
+              "value": -25
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "The blow impacts your foe's ribs. The sound is truly terrible.",
+            "es": "el golpe impacta en las costillas de tu enemigo. El ruido es realmente terrible."
+          },
+          "textGore": {
+            "en": "Ribs impacted. The sound is horrible. Six hits, stunned three, unable to parry three, bleeds five, -25 permanent. Ribs crack like dry twigs.",
+            "es": "Costillas impactadas. El ruido es horrible. Seis puntos, aturdido tres, sin poder parar tres, sangra cinco, -25 permanente. Las costillas crujen como ramas secas."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "bleedPerRound": 5,
+            "penalty": {
+              "value": -25
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Severe abdominal wound. Blood pours out in horrifying quantities.",
+            "es": "Herida grave abdominal. La sangre sale en cantidades espantosas."
+          },
+          "textGore": {
+            "en": "Abdomen critical. Blood exits in horrifying quantities. Ten hits, stunned three, unable to parry three, bleeds six, -20 permanent. Hands aren't enough to cover it.",
+            "es": "Abdomen grave. La sangre sale en cantidades espantosas. Diez puntos, aturdido tres, sin poder parar tres, sangra seis, -20 permanente. Las manos no le bastan para cubrirla."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "bleedPerRound": 6,
+            "penalty": {
+              "value": -20
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Strike to the back severs a vein. Your foe drops to his knees and dies after 12 rounds.",
+            "es": "Golpe en la espalda que secciona una vena. Tu enemigo cae de rodillas y muere después de 12 asaltos."
+          },
+          "textGore": {
+            "en": "Back severed, vein cut. Falls to knees. Dies twelve rounds later. Twelve rounds to reflect on life choices.",
+            "es": "Espalda seccionada, vena cortada. Cae de rodillas. Muere doce asaltos después. Doce asaltos para pensar en lo que ha hecho con su vida."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 86,
+      "max": 90,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strikes the back. Your foe drops his guard and staggers.",
+            "es": "Alcanza la espalda. Tu enemigo deja caer la guardia y se tambalea."
+          },
+          "textGore": {
+            "en": "You reach the back. Guard drops, he staggers. Stunned two, unable to parry two, bleeds two, -20 permanent. The tip exits through the front.",
+            "es": "Alcanzas la espalda. Suelta la guardia, se tambalea. Aturdido dos, sin poder parar dos, sangra dos, -20 permanente. La punta sale por el frente."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "+0PV -20"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the head. If unhelmed, he dies. If helmed, he drops to his knees.",
+            "es": "Golpe en la cabeza. Si no tiene yelmo muere. Si lo tiene cae de rodillas."
+          },
+          "textGore": {
+            "en": "Head. Without helm, dies. With helm, drops to knees. Six hits, stunned two, unable to parry two, -20 permanent. The helm dents inward.",
+            "es": "Cabeza. Sin yelmo muere. Con yelmo cae de rodillas. Seis puntos, aturdido dos, sin poder parar dos, -20 permanente. El yelmo abolla hacia adentro."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "+4PV -20"
+        },
+        "C": {
+          "text": {
+            "en": "The attack impacts your foe's head. If unhelmed, he dies. The helm is destroyed.",
+            "es": "El ataque impacta en la cabeza de tu enemigo. Si no tiene yelmo muere. El yelmo queda destrozado."
+          },
+          "textGore": {
+            "en": "Head hit. Without helm, dies. Helm is destroyed. Six hits, stunned two, unable to parry two, -20 permanent. Metal fragments in the hair.",
+            "es": "Cabeza alcanzada. Sin yelmo muere. El yelmo queda destrozado. Seis puntos, aturdido dos, sin poder parar dos, -20 permanente. Fragmentos de metal en el pelo."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "+4PV -20"
+        },
+        "D": {
+          "text": {
+            "en": "Strike pierces your foe's kidneys. He falls and remains motionless for 2 hours, at which point he dies.",
+            "es": "Golpe que atraviesa los riñones de tu enemigo. Cae y permanece inmóvil durante 2 horas, momento en el que muere."
+          },
+          "textGore": {
+            "en": "Kidneys punctured. Falls and stays still. Dies in two hours, too late for help. Nine hits. Finished inside before outside.",
+            "es": "Riñones perforados. Cae y se queda quieto. Muere en dos horas, demasiado tarde. Nueve puntos. Se acabó por dentro antes que por fuera."
+          },
+          "effects": {
+            "hits": 9,
+            "outcome": "death"
+          },
+          "notation": "+4PV O"
+        },
+        "E": {
+          "text": {
+            "en": "The blow impacts the collarbone. Your foe falls and dies after 12 rounds.",
+            "es": "El golpe impacta junto en la clavícula. TTu enemigo cae y muere después de 12 asalgos."
+          },
+          "textGore": {
+            "en": "Collarbone pierced through. Falls and dies twelve rounds later. Blood exits from neck and mouth simultaneously.",
+            "es": "Clavícula atravesada. Cae y muere doce asaltos después. La sangre le sale por el cuello y la boca a la vez."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 91,
+      "max": 95,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to your foe's ear. Hearing capacity at -50.",
+            "es": "Golpe en la oreja de tu enemigo. Capacidad auditiva a -50."
+          },
+          "textGore": {
+            "en": "Ear pierced through. Hearing at -50 permanent. Three hits, stunned two, unable to parry two, bleeds two. With armor: three hits, bleeds two, stunned two, unable to parry two. He'll be hearing bells for a long time.",
+            "es": "Oreja atravesada. Capacidad auditiva a -50 permanente. Tres puntos, aturdido dos, sin poder parar dos, sangra dos. Con armadura: tres puntos, sangra dos, aturdido dos, sin poder parar dos. Va a oír campanas mucho tiempo."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "bleedPerRound": 2,
+            "ifArmored": {
+              "hits": 3,
+              "bleedPerRound": 2,
+              "stunnedRounds": 2,
+              "noParryRounds": 2
+            }
+          },
+          "notation": "-50"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the hip.",
+            "es": "Golpe en la cadera."
+          },
+          "textGore": {
+            "en": "Hip punctured. Five hits, stunned, bleeds three, -25 permanent. With armor: seven hits, stunned, -25 permanent. The left leg is no longer entirely his.",
+            "es": "Cadera perforada. Cinco puntos, aturdido, sangra tres, -25 permanente. Con armadura: siete puntos, aturdido, -25 permanente. La pierna izquierda ya no es del todo suya."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -25
+            },
+            "ifArmored": {
+              "hits": 7,
+              "stunnedRounds": 1,
+              "penalty": {
+                "value": -25
+              }
+            }
+          },
+          "notation": "+0PV"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to the chest. If wearing chest armor, he falls and dies in 9 rounds. If not, he dies instantly.",
+            "es": "Golpe en el pecho. Si tiene armadura pectoral cae y muere en 9 asaltos. Si no muere en el acto."
+          },
+          "textGore": {
+            "en": "Chest. With chest armor, falls and dies in nine rounds. Without it, dies instantly. The tip has pierced the heart. Everything else is details.",
+            "es": "Pecho. Con armadura pectoral cae y muere en nueve asaltos. Sin ella, muere en el acto. La punta ha atravesado el corazón. Lo demás son detalles."
+          },
+          "effects": {
+            "outcome": "death"
+          },
+          "notation": "+4PV"
+        },
+        "D": {
+          "text": {
+            "en": "Strike ruptures the abdomen, spilling all viscera to the ground. Your foe fights normally for 6 rounds, at which point he dies.",
+            "es": "Golpe que revienta el abdomen dejando caer todas las vísceras al suelo. El enemigo lucha con normalidad durante 6 asaltos, momento en el que muere."
+          },
+          "textGore": {
+            "en": "Abdomen burst open, viscera on the floor. Fights normally six rounds. Then dies. He'll spend those six rounds staring at what's falling out of him.",
+            "es": "Abdomen reventado, vísceras al suelo. Lucha normal seis asaltos. Después muere. Los seis asaltos los pasará mirando lo que se le sale del cuerpo."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Your weapon through the arm and out the other side. Your foe dies in 12 rounds.",
+            "es": "Tu arma a través del brazo saliendo por el otro lado. Tu enemigo muere en 12 asaltos."
+          },
+          "textGore": {
+            "en": "Arm pierced through, tip exits the other side. Dies in twelve rounds. The clean piece stays lodged inside as a souvenir.",
+            "es": "Brazo atravesado y la punta sale por el otro lado. Muere en doce asaltos. La pieza limpia se le queda dentro como recuerdo."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 99,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Impact to the nose that will leave a permanent scar. Your foe freezes for a moment.",
+            "es": "Impacto en la nariz que dejará una cicatriz permanente. Tu enemigo bloquea durante un momento."
+          },
+          "textGore": {
+            "en": "Nose punctured, scarred for life. Freezes a moment. Stunned three, unable to parry three, bleeds three. Helm or not, the face changes forever.",
+            "es": "Nariz perforada, cicatriz para siempre. Bloquea un momento. Aturdido tres, sin poder parar tres, sangra tres. Con yelmo o sin él, la cara cambia para siempre."
+          },
+          "effects": {
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "bleedPerRound": 3
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Strike pierces the cheek and throat. Falls and dies after 9 rounds of incapacitation.",
+            "es": "Golpe que atraviesa la mejilla y la garganta. Cae y muere después de 9 asaltos de incapacidad."
+          },
+          "textGore": {
+            "en": "Cheek and throat pierced through. Falls and dies nine rounds later, incapacitated. +20 for you. Gurgles, unable to speak.",
+            "es": "Mejilla y garganta atravesadas. Cae y muere nueve asaltos después incapacitado. +20 para ti. Borbotea sin poder hablar."
+          },
+          "effects": {
+            "attackerBonus": 20,
+            "outcome": "death"
+          },
+          "notation": "+5PV -20"
+        },
+        "C": {
+          "text": {
+            "en": "Strike shatters the spine and severs the spinal cord. Your foe is paralyzed from the neck down.",
+            "es": "Golpe en el que rompe la columna vertebral y secciona la espina dorsal. Tu enemigo queda paralítico de cuello hacia abajo."
+          },
+          "textGore": {
+            "en": "Spine severed. Paralyzed from the neck down. Incapacitated. Only the eyes move, and they stare with terrible clarity.",
+            "es": "Columna seccionada. Paralítico del cuello para abajo. Incapacitado. Solo los ojos se mueven, y miran muy claro."
+          },
+          "effects": {
+            "outcome": "incapacitation"
+          }
+        },
+        "D": {
+          "text": {
+            "en": "The blow drives into your foe's chest and emerges from the other side. Falls and dies after 6 rounds.",
+            "es": "El golpe se interna en el pecho de tu enemigo, emerge por el otro lado. Cae y muere después de 6 asaltos."
+          },
+          "textGore": {
+            "en": "Chest pierced through. Tip exits the other side. Falls and dies in six rounds. Looks at the hole from both front and back.",
+            "es": "Pecho atravesado. La punta sale por el otro lado. Cae y muere en seis asaltos. Mira el agujero por delante y por detrás."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Shot pierces the heart. Your foe staggers for 3 rounds seeking a place to die. Your weapon is trapped in the body.",
+            "es": "Disparo que atraviesa el corazón, tu enemigo retrocede 3 asaltos en busca de un sitio donde morir. Tu arma queda atrapada en el cuerpo."
+          },
+          "textGore": {
+            "en": "Shot to the heart. Staggers back three rounds looking for somewhere to die. Your weapon stays inside. When he falls, he's skewered like a trophy.",
+            "es": "Disparo al corazón. Retrocede tres asaltos buscando dónde morir. Tu arma se queda dentro. Cuando cae, queda ensartada como un trofeo."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 100,
+      "max": 100,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike pierces the neck, severing veins and arteries. Your foe cannot breathe. Falls and dies of cardiac arrest.",
+            "es": "Golpe que atraviesa el cuello y secciona venas y arterias. Tu enemigo no puede respirar. Cae y muere de un ataque al corazón."
+          },
+          "textGore": {
+            "en": "Throat pierced, veins and arteries severed. No breathing. Falls and dies of cardiac failure. The blood draws a perfect circle on the ground.",
+            "es": "Cuello atravesado, venas y arterias seccionadas. No respira. Cae y muere de un fallo cardíaco. La sangre dibuja un círculo perfecto en el suelo."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "B": {
+          "text": {
+            "en": "The blow penetrates your foe's eye, killing him instantly. He stands for a moment before realizing he is dead. All allies gain +10 for 1 round.",
+            "es": "El golpe penetra en el ojo de tu enemigo, muriendo en el acto. Permanece en pie un momento hasta que se da cuenta de que está muerto. Todos los aliados obtienen +10 durante 1 asalto."
+          },
+          "textGore": {
+            "en": "Eye punctured, dies instantly. Stands there a moment before the news reaches the brain. Your allies +10 one round. The corpse's inertia is impressive.",
+            "es": "Ojo atravesado, muere en el acto. Sigue en pie un instante hasta que se da cuenta. Tus aliados +10 un asalto. La inercia del cadáver es impresionante."
+          },
+          "effects": {
+            "attackerBonus": 10,
+            "outcome": "death"
+          },
+          "notation": "+10"
+        },
+        "C": {
+          "text": {
+            "en": "Devastating impact pierces both ears. Dies instantly. Nice strike.",
+            "es": "Impacto eficaz que atraviesa ambos oídos. Muere en el acto. Bonito ataque."
+          },
+          "textGore": {
+            "en": "Both ears punctured through. Dies instantly. The tip exits the opposite side from entry. Nice strike, if 'nice' is even the word.",
+            "es": "Ambos oídos atravesados. Muere en el acto. La punta sale por el lado contrario al que entró. Bonito ataque, si es que esto se llama bonito."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Strike pierces the brain, making it difficult for your foe to remain alive. You still have half a round to act.",
+            "es": "Golpe que atraviesa el cerebro y hace difícil que tu enemigo siga vivo. Aún tienes medio asalto para actuar."
+          },
+          "textGore": {
+            "en": "Brain punctured. Has half a round before realizing he's dead. +20 for you. Make those half-seconds count.",
+            "es": "Cerebro atravesado. Le queda medio asalto antes de saber que está muerto. +20 para ti. Aprovecha esos medio segundos."
+          },
+          "effects": {
+            "attackerBonus": 20,
+            "outcome": "death"
+          },
+          "notation": "+0PV -20"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to your foe's eye; dies instantly. Keep it up.",
+            "es": "Golpe en el ojo de tu enemogo que muere en el acto. Sigue así."
+          },
+          "textGore": {
+            "en": "Tip through the eye. Dies instantly. Keep it up. Some would say you hit the bullseye.",
+            "es": "Punta en el ojo. Muere en el acto. Sigue así. Hay quien diría que has dado en la diana."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        }
+      }
+    }
+  ]
+}

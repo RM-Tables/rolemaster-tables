@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "catalog.schema.json",
+  "title": "Catalog",
+  "description": "A list of codes with labels (armour types, critical types, severities...).",
+  "type": "object",
+  "required": ["kind", "id", "items"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "kind": { "const": "catalog" },
+    "id": { "type": "string" },
+    "description": { "$ref": "common.schema.json#/$defs/i18n" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "properties": { "id": { "type": ["string", "integer"] }, "label": { "$ref": "common.schema.json#/$defs/i18n" } }
+      }
+    }
+  },
+  "additionalProperties": false
+}

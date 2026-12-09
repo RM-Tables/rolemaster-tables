@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schema/result-table.schema.json",
+  "id": "0.0",
+  "slug": "example-critical",
+  "kind": "critical-table",
+  "category": "physical",
+  "source": { "book": "manual-de-combate", "table": "0.0" },
+  "name": { "en": "Example Critical", "es": "Crítico de ejemplo" },
+  "columns": [
+    { "id": "A", "label": { "en": "A", "es": "A" } },
+    { "id": "B", "label": { "en": "B", "es": "B" } },
+    { "id": "C", "label": { "en": "C", "es": "C" } },
+    { "id": "D", "label": { "en": "D", "es": "D" } },
+    { "id": "E", "label": { "en": "E", "es": "E" } }
+  ],
+  "rows": [
+    {
+      "min": 1, "max": 5,
+      "results": {
+        "A": { "text": { "en": "…", "es": "…" }, "effects": { "hits": 1 } }
+      }
+    }
+  ]
+}

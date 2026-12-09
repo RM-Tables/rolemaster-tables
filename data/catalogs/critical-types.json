@@ -1,0 +1,70 @@
+{
+  "$schema": "../../schema/catalog.schema.json",
+  "kind": "catalog",
+  "id": "critical-types",
+  "items": [
+    {
+      "id": "S",
+      "label": {
+        "es": "Corte",
+        "en": "Slash"
+      }
+    },
+    {
+      "id": "K",
+      "label": {
+        "es": "Aplastamiento",
+        "en": "Krush"
+      }
+    },
+    {
+      "id": "P",
+      "label": {
+        "es": "Perforación",
+        "en": "Puncture"
+      }
+    },
+    {
+      "id": "T",
+      "label": {
+        "es": "Diminuto",
+        "en": "Tiny"
+      }
+    },
+    {
+      "id": "C",
+      "label": {
+        "es": "Corte (filo)",
+        "en": "Cut"
+      }
+    },
+    {
+      "id": "G",
+      "label": {
+        "es": "Presa",
+        "en": "Grapple"
+      }
+    },
+    {
+      "id": "U",
+      "label": {
+        "es": "Desequilibrio",
+        "en": "Unbalance"
+      }
+    },
+    {
+      "id": "E",
+      "label": {
+        "es": "Eléctrico/Especial",
+        "en": "Electricity/Special"
+      }
+    },
+    {
+      "id": "H",
+      "label": {
+        "en": "Heat",
+        "es": "Calor"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1780 @@
+{
+  "$schema": "../../../schema/result-table.schema.json",
+  "id": "4.4",
+  "slug": "slash",
+  "kind": "critical-table",
+  "category": "physical",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "4.4"
+  },
+  "name": {
+    "es": "Corte",
+    "en": "Slash"
+  },
+  "columns": [
+    {
+      "id": "A",
+      "label": {
+        "en": "A",
+        "es": "A"
+      }
+    },
+    {
+      "id": "B",
+      "label": {
+        "en": "B",
+        "es": "B"
+      }
+    },
+    {
+      "id": "C",
+      "label": {
+        "en": "C",
+        "es": "C"
+      }
+    },
+    {
+      "id": "D",
+      "label": {
+        "en": "D",
+        "es": "D"
+      }
+    },
+    {
+      "id": "E",
+      "label": {
+        "en": "E",
+        "es": "E"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 1,
+      "max": 5,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Weak attack.",
+            "es": "Ataque débil."
+          },
+          "textGore": {
+            "en": "An attack so feeble your enemy thinks you're waving hello with your sword. Pathetic.",
+            "es": "Ataque tan débil que tu enemigo piensa que le estás saludando con la espada. Patético."
+          },
+          "notation": "+0PV"
+        },
+        "B": {
+          "text": {
+            "en": "Feeble blow that clearly misses.",
+            "es": "Golpe flojo que falla claramente."
+          },
+          "textGore": {
+            "en": "You've sliced the air with masterful precision. The oxygen is terrified. Your enemy, not so much.",
+            "es": "Has cortado el aire con maestría. El oxígeno está aterrorizado. Tu enemigo, no tanto."
+          },
+          "notation": "+0PV"
+        },
+        "C": {
+          "text": {
+            "en": "Nice swing. Better recovery. Try again.",
+            "es": "Buen golpe. Mejor recuperación. Inténtalo de nuevo."
+          },
+          "textGore": {
+            "en": "You graze his clothing. Congratulations, tailor. Would you also like to sew on a button while you're at it?",
+            "es": "Le rozas la ropa. Enhorabuena, sastre. ¿Quieres también coserle un botón mientras estás en ello?"
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "D": {
+          "text": {
+            "en": "The attack has no force behind it.",
+            "es": "El ataque no tiene fuerza."
+          },
+          "textGore": {
+            "en": "Your sword connects with all the power of a three-year-old wielding a stick. Your enemy almost feels sorry for you.",
+            "es": "Tu espada conecta con toda la potencia de un niño de tres años empuñando un palo. Tu enemigo casi siente pena por ti."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        },
+        "E": {
+          "text": {
+            "en": "Your attack is weak.",
+            "es": "Tu ataque es débil."
+          },
+          "textGore": {
+            "en": "A cut so weak your enemy hasn't even noticed. He inspects his armor looking for a scratch. Finds nothing. Neither do you.",
+            "es": "Un corte tan débil que tu enemigo ni se ha enterado. Mira su armadura buscando algún rasguño. No encuentra nada. Tú tampoco."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "+3PV"
+        }
+      }
+    },
+    {
+      "min": 6,
+      "max": 10,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Good move but you accomplish nothing.",
+            "es": "Buen movimiento aunque no haces nada."
+          },
+          "textGore": {
+            "en": "Nice move. Useless, but nice. Like you.",
+            "es": "Bonito movimiento. Inútil, pero bonito. Como tú."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "B": {
+          "text": {
+            "en": "Strong blow with the blade. Your foe clearly retreats before you can skewer him.",
+            "es": "Golpe fuerte con la hoja. Tu enemigo retrocede claramente antes de que le ensartes."
+          },
+          "textGore": {
+            "en": "You hit him with the flat of the blade. Your enemy steps back more from secondhand embarrassment than pain.",
+            "es": "Le has dado con la hoja plana. Tu enemigo retrocede más por vergüenza ajena que por dolor."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        },
+        "C": {
+          "text": {
+            "en": "You strike your foe with more force than intent.",
+            "es": "Golpeas a tu enemigo con más fuerza que con intención."
+          },
+          "textGore": {
+            "en": "More brawn than brain in that slash. The result is a scratch your enemy mistakes for a mosquito bite.",
+            "es": "Más fuerza que cerebro en ese tajo. El resultado es un rasguño que tu enemigo confunde con la picadura de un mosquito."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "+3PV"
+        },
+        "D": {
+          "text": {
+            "en": "He drops his guard for a moment and all you manage is a light graze.",
+            "es": "Se descuida un momento y lo único que haces es rozarle ligeramente."
+          },
+          "textGore": {
+            "en": "He drops his guard for a moment and all you manage is a skin-deep scratch. A stray cat would do more damage.",
+            "es": "Se descuida un momento y lo único que consigues es arañarle la piel. Un gato callejero haría más daño."
+          },
+          "effects": {
+            "hits": 4
+          },
+          "notation": "+4PV"
+        },
+        "E": {
+          "text": {
+            "en": "You knock your foe off balance. You gain initiative next round.",
+            "es": "Desequilibras a tu enemigo. Obtienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "en": "You knock him off balance. Good work. Now do something useful with that advantage before you forget how to hold a sword.",
+            "es": "Le desequilibras. Buen trabajo. Ahora haz algo útil con esa ventaja antes de que se te olvide cómo se empuña una espada."
+          },
+          "effects": {
+            "hits": 5
+          },
+          "notation": "+5PV"
+        }
+      }
+    },
+    {
+      "min": 11,
+      "max": 15,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The blade misses your foe's face by inches. You have initiative next round.",
+            "es": "La hoja falla la cara de tu enemigo por centímetros. Tienes la iniciativa del asalto siguiente."
+          },
+          "textGore": {
+            "en": "The blade passes centimeters from his face. So close and yet so far. The story of your life as a warrior.",
+            "es": "La hoja pasa a centímetros de su cara. Tan cerca y tan lejos. La historia de tu vida como guerrero."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "B": {
+          "text": {
+            "en": "Foe moves out of your reach. You have initiative next round.",
+            "es": "El enemigo se pone fuera de tu alcance. Tienes la iniciativa del asalto siguiente."
+          },
+          "textGore": {
+            "en": "Your enemy steps out of range with the dignity of someone who knows you're not on his level. You have initiative out of pity.",
+            "es": "Tu enemigo se pone fuera de alcance con la dignidad de quien sabe que no estás a su nivel. Tienes la iniciativa por lástima."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "+3PV"
+        },
+        "C": {
+          "text": {
+            "en": "A slash to your foe's flank that gives you initiative next round.",
+            "es": "Un golpe en el costado de tu enemigo que te proporciona la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "en": "Shallow cut on the flank. Barely bleeds. Your enemy looks at the wound like someone inspecting a cat scratch. Disappointing.",
+            "es": "Corte superficial en el costado. Apenas sangra. Tu enemigo se mira la herida como quien mira un arañazo de gato. Decepcionante."
+          },
+          "effects": {
+            "hits": 6
+          },
+          "notation": "+6PV"
+        },
+        "D": {
+          "text": {
+            "en": "You force your foe to retreat. He keeps you at bay with desperate wild swings.",
+            "es": "Fuerzas a tu enemigo a retroceder. Te mantiene a raya con mandobles desesperados al aire."
+          },
+          "textGore": {
+            "en": "You force him back with desperate wild swings at the air. Not because your attack is good, but because you look like a dangerous lunatic.",
+            "es": "Le obligas a retroceder con mandobles desesperados al aire. No porque tu ataque sea bueno, sino porque pareces un loco peligroso."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1
+          },
+          "notation": "+4PV ✗"
+        },
+        "E": {
+          "text": {
+            "en": "You deflect your foe's weapon, forcing him to fall back.",
+            "es": "Desvías el arma de tu enemigo, obligándole a retroceder."
+          },
+          "textGore": {
+            "en": "You deflect his weapon and force him back. It's not that you're good, it's that he was worse. Take advantage while you can.",
+            "es": "Desvías su arma y le obligas a retroceder. No es que seas bueno, es que él ha sido peor. Aprovecha mientras puedas."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 1
+          },
+          "notation": "+4PV ✗"
+        }
+      }
+    },
+    {
+      "min": 16,
+      "max": 20,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The blow passes under your foe's arm, so it does not connect fully. He retreats.",
+            "es": "El golpe pasa por debajo del brazo de tu enemigo, por lo que no acierta de pleno. Retrocede."
+          },
+          "textGore": {
+            "en": "The slash passes under his arm without connecting fully. He steps back. Not from fear, but to give you space and see what other botch you attempt next.",
+            "es": "El tajo pasa por debajo de su brazo sin acertar de pleno. Retrocede. No por miedo, sino para darte espacio y ver qué otra chapuza intentas."
+          },
+          "effects": {
+            "hits": 1,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+1PV -10"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to the flank. Foe defends with vigor.",
+            "es": "Impacto en el costado. El enemigo se defiende con energía."
+          },
+          "textGore": {
+            "en": "Cut on the flank. Blood starts staining the clothes. Not lethal, but it's starting to annoy him. Like you.",
+            "es": "Corte en el costado. La sangre empieza a manchar la ropa. No es mortal, pero ya empieza a molestar. Como tú."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -10,
+              "rounds": "mustParry"
+            }
+          },
+          "notation": "+2PV ✗ -10"
+        },
+        "C": {
+          "text": {
+            "en": "Your attack catches your foe in the flank, forcing him back 5 feet.",
+            "es": "Tu ataque alcanza a tu enemigo en el costado, obligándole a retroceder 1,5 metros."
+          },
+          "textGore": {
+            "en": "Slash to the flank forces him back 1.5 meters. The wound is not deep but bleeds enough to ruin his day.",
+            "es": "Tajo en el costado que le obliga a retroceder 1,5 metros. La herida no es profunda pero sangra lo bastante para arruinarle el día."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -20,
+              "rounds": "mustParry"
+            }
+          },
+          "notation": "+4PV ✗ -20"
+        },
+        "D": {
+          "text": {
+            "en": "You connect, slashing your foe's flank. You have initiative next round.",
+            "es": "Aciertas, sajando el costado de tu enemigo. Tienes la iniciativa el siguiente asalto."
+          },
+          "textGore": {
+            "en": "You slash his side. The skin parts like the page of a book revealing pink flesh and fresh blood. Lovely.",
+            "es": "Le sajas el costado. La piel se abre como la página de un libro revelando carne rosada y sangre fresca. Bonito."
+          },
+          "effects": {
+            "hits": 2,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+2PV -10"
+        },
+        "E": {
+          "text": {
+            "en": "Strong blow to the ribs. Your foe drops his guard and nearly loses his weapon.",
+            "es": "Fuerte golpe en las costillas. Tu enemigo baja la guardia y casi deja caer el arma."
+          },
+          "textGore": {
+            "en": "Slash across the ribs that makes him grunt gutturally. His guard drops and he nearly loses his weapon. Blood starts dripping.",
+            "es": "Tajo en las costillas que le hace soltar un gemido gutural. Baja la guardia y casi suelta el arma. La sangre empieza a gotear."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "attackerBonus": 10
+          },
+          "notation": "O☉ (+10)"
+        }
+      }
+    },
+    {
+      "min": 21,
+      "max": 35,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe's dodge attempt prevents you from taking an aggressive stance.",
+            "es": "El intento de esquiva de tu enemigo evita que adoptes una posición agresiva."
+          },
+          "textGore": {
+            "en": "Your enemy dodges your slash with the grace of a drunk pig, but in doing so leaves his back wide open. You're too slow to fully exploit it.",
+            "es": "Tu enemigo esquiva tu tajo con la gracia de un cerdo borracho, pero al hacerlo se deja la espalda abierta. Tú eres demasiado lento para aprovecharlo del todo."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": null,
+              "rounds": "mustParry"
+            },
+            "attackerBonus": 10
+          },
+          "notation": "+2PV ✗ -10"
+        },
+        "B": {
+          "text": {
+            "en": "Your foe staggers as your attack strikes his flank. His defensive posture looks quite clumsy.",
+            "es": "Tu enemigo se tambalea cuando tu ataque golpea su costado. Su posición defensiva parece bastante torpe."
+          },
+          "textGore": {
+            "en": "You catch him in the flank. He staggers like a marionette with tangled strings. His defensive posture is as pathetic as your attack.",
+            "es": "Le alcanzas en el costado. Se tambalea como una marioneta con los hilos enredados. Su postura defensiva es tan patética como tu ataque."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -20,
+              "rounds": "mustParry"
+            }
+          },
+          "notation": "+2PV ✗ -20"
+        },
+        "C": {
+          "text": {
+            "en": "You crack one of your foe's ribs with a lightning-fast slash to his chest. He recovers quickly. His shield still faces you.",
+            "es": "Rompes una costilla de tu enemigo con un tajo que rapidísimo dirigido a su pecho. Se recupera rápidamente. Su escudo aún está encarado hacia ti."
+          },
+          "textGore": {
+            "en": "You crack a rib open with a quick slash to the chest. Sounds like tearing wet silk. He recovers quickly but blood already soaks his shirt.",
+            "es": "Le abres una costilla con un tajo rápido al pecho. Suena como rasgar seda mojada. Se recupera rápido pero la sangre ya empapa su camisa."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1
+          },
+          "notation": "+3PV O"
+        },
+        "D": {
+          "text": {
+            "en": "Blow to arm and chest. Your foe cannot defend for a moment. You move to his shield side.",
+            "es": "Golpe al brazo y pecho. Tu enemigo no puede defenderse durante un momento. Te colocas en su lado del escudo."
+          },
+          "textGore": {
+            "en": "Slash to the arm and chest. Your enemy freezes for an instant watching blood start to pour from two places at once. You move to his blind side.",
+            "es": "Tajo al brazo y pecho. Tu enemigo se queda paralizado un instante mirando cómo la sangre empieza a brotar de dos sitios a la vez. Te colocas en su punto ciego."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          },
+          "notation": "+3PV O☉"
+        },
+        "E": {
+          "text": {
+            "en": "Your foe avoids your effort, but you nick him as you recover. He takes a minor wound to the flank and retreats 10 feet.",
+            "es": "Tu enemigo evita tu esfuerzo, pero le haces una muesca en cuanto te recuperas. Recibe una herida leve en el costado y retrocede 3 metros."
+          },
+          "textGore": {
+            "en": "You notch his flank as he retreats. Not deep, but bleeds like a stuck pig. The blood marks a red trail 3 meters long.",
+            "es": "Le haces una muesca en el costado mientras retrocede. No es profunda, pero sangra como un cerdo degollado. La sangre marca un sendero rojo de 3 metros."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1,
+            "bleedPerRound": 1,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+3PV ✦ -10"
+        }
+      }
+    },
+    {
+      "min": 36,
+      "max": 45,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Minor wound to the thigh from the finest of cuts.",
+            "es": "Herida leve en el muslo debido al más fino de los cortes."
+          },
+          "textGore": {
+            "en": "You open his thigh with a razor-fine cut. Blood pulses out rhythmically. Your enemy looks at the wound in disbelief. He's starting to believe.",
+            "es": "Le abres el muslo con un corte finísimo. La sangre sale a pulsos rítmicos. Tu enemigo mira la herida como si no se la creyese. Empieza a creerla."
+          },
+          "effects": {
+            "bleedPerRound": 1
+          },
+          "notation": "gota"
+        },
+        "B": {
+          "text": {
+            "en": "You strike his shin. If he has no greaves, you open a gash in his shin.",
+            "es": "Le golpeas en la espinilla. Si no tiene grebas, le abres una brecha en la espinilla."
+          },
+          "textGore": {
+            "en": "You slash his shin. Without greaves, the tibia peeks through the flesh like a half-gnawed chicken bone. With greaves, just a bruise.",
+            "es": "Le rajas la espinilla. Sin grebas, la tibia queda asomando entre la carne como un hueso de pollo a medio roer. Con grebas, solo un moratón."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 1,
+            "bleedPerRound": 1,
+            "ifArmored": {
+              "hits": 2,
+              "mustParryRounds": 1
+            }
+          },
+          "notation": "con grebas: +2PV ✗. sin grebas: +2PV ✦"
+        },
+        "C": {
+          "text": {
+            "en": "The blow does little more than open a small wound on your foe.",
+            "es": "El golpe no hace más que abrir una pequeña herida en tu enemigo."
+          },
+          "textGore": {
+            "en": "You open a wound that starts bleeding in worrying fashion. It won't kill him, but every drop that falls is a reminder that you're here.",
+            "es": "Le abres una herida que empieza a sangrar de forma preocupante. No va a matarle, pero cada gota que cae es un recordatorio de que estás ahí."
+          },
+          "effects": {
+            "hits": 2,
+            "bleedPerRound": 2
+          },
+          "notation": "+2PV gota"
+        },
+        "D": {
+          "text": {
+            "en": "Your foe parries your attack toward his chest, though you manage to strike the upper portion.",
+            "es": "Tu enemigo para tu ataque hacia su pecho, aunque logras golpearle en la parte superior del mismo."
+          },
+          "textGore": {
+            "en": "You slash across the upper chest. The flesh parts like wet lips revealing shiny red muscle. Blood pours out cheerfully.",
+            "es": "Le rajas la parte superior del pecho. La carne se abre como labios húmedos revelando músculo rojo y brillante. La sangre brota alegre."
+          },
+          "effects": {
+            "hits": 3,
+            "bleedPerRound": 2
+          },
+          "notation": "+3PV gota"
+        },
+        "E": {
+          "text": {
+            "en": "Blow to the upper leg. Armor helps absorb the impact.",
+            "es": "Golpe en la parte superior de la pierna. La armadura ayuda a parar el impacto."
+          },
+          "textGore": {
+            "en": "Slash to the upper leg. The armor helps but doesn't prevent blood from soaking his trousers. Red suits him.",
+            "es": "Tajo en la parte superior de la pierna. La armadura ayuda pero no evita que la sangre empiece a empapar el pantalón. El rojo le queda bien."
+          },
+          "effects": {
+            "hits": 3,
+            "bleedPerRound": 3,
+            "ifArmored": {
+              "hits": 5
+            }
+          },
+          "notation": "con grebas: +5PV. sin grebas: +3PV ✦"
+        }
+      }
+    },
+    {
+      "min": 46,
+      "max": 50,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Blow to the back. Your foe tries to protect himself with a wild swing.",
+            "es": "Golpe en la espalda. Tu enemigo intenta protegerse con un mandoble al aire."
+          },
+          "textGore": {
+            "en": "You open his back as he tries to flee. The blood paints a map of his cowardice on the ground. Desperate wild swings try to keep you at bay.",
+            "es": "Le abres la espalda mientras intenta huir. La sangre dibuja un mapa de su cobardía en el suelo. Mandobles desesperados al aire intentan mantenerte a raya."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -30,
+              "rounds": "mustParry"
+            }
+          },
+          "notation": "+2PV ✗ -30"
+        },
+        "B": {
+          "text": {
+            "en": "Your foe twists awkwardly to avoid your attack. You strike him in the back.",
+            "es": "Tu enemigo gira de forma extraña para evitar tu ataque. Le golpeas en la espalda."
+          },
+          "textGore": {
+            "en": "He spins like a drunk dancer and you slash his back. Fabric and flesh part in unison. A clean cut that would earn applause in a slaughterhouse.",
+            "es": "Gira como un bailarín borracho y le rajas la espalda. La tela y la carne se abren al unísono. Un corte limpio que sacaría aplausos en un matadero."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -30,
+              "rounds": "mustParry"
+            }
+          },
+          "notation": "+4PV ✗ -30"
+        },
+        "C": {
+          "text": {
+            "en": "Blow to the back. He tries to turn so your weapon tears the wound open further. Your foe howls.",
+            "es": "Golpe en la espalda. Intenta girarse por lo que tu arma abre más aún la herida. Tu enemigo aúlla."
+          },
+          "textGore": {
+            "en": "You open his back and when he turns, your blade widens the wound like unzipping a zipper of flesh. Your enemy howls like a hit dog.",
+            "es": "Le abres la espalda y cuando se gira, tu arma agranda la herida como quien abre una cremallera de carne. Tu enemigo aúlla como un perro atropellado."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "bleedPerRound": 1
+          },
+          "notation": "+3PV O☉ gota"
+        },
+        "D": {
+          "text": {
+            "en": "You catch your foe in the lower back. He spins around but loses his balance.",
+            "es": "Alcanzas a tu enemigo en la parte baja de la espalda. Se revuelve pero se desequilibra."
+          },
+          "textGore": {
+            "en": "You slash his lower back. He thrashes but loses balance, spraying blood in a perfect arc like a macabre sprinkler.",
+            "es": "Le rajas la parte baja de la espalda. Se revuelve pero se desequilibra, chorreando sangre en un arco perfecto como un aspersor macabro."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          },
+          "notation": "+3PV O☉ ✦"
+        },
+        "E": {
+          "text": {
+            "en": "Blow to the stomach. He doubles over in pain so you drag your blade across him, slashing again.",
+            "es": "Golpe en el estómago. Se dobla de dolor por lo que tiras de tu espada haciéndole otro tajo."
+          },
+          "textGore": {
+            "en": "You open his stomach like a grain sack. He doubles over in pain and you take the chance to pull the blade, widening the gash. Guts peek out shyly.",
+            "es": "Le abres el estómago como un saco de grano. Se dobla de dolor y tú aprovechas para tirar de la hoja, agrandando el tajo. Las tripas asoman tímidamente."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "bleedPerRound": 3
+          },
+          "notation": "+4PV O☉ ✦"
+        }
+      }
+    },
+    {
+      "min": 51,
+      "max": 55,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Blow to the chest. He staggers backward trying to defend with a pitiful guard.",
+            "es": "Golpe en el pecho. Se tambalea hacia atrás intentando defenderse de ti con una guardia bastante pésima."
+          },
+          "textGore": {
+            "en": "Slash to the chest. The wound bleeds as he retreats with a guard so terrible a scarecrow would fight better.",
+            "es": "Tajo en el pecho. La herida sangra mientras retrocede con una guardia tan pésima que un espantapájaros lucharía mejor."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 1,
+            "bleedPerRound": 1,
+            "penalty": {
+              "value": -25,
+              "rounds": "mustParry"
+            }
+          },
+          "notation": "+2PV ✗ -25 gota"
+        },
+        "B": {
+          "text": {
+            "en": "Quality blow. Minor chest wound. If armored he merely staggers slightly. If not, the wound is telling.",
+            "es": "Golpe de calidad. Herida leve en el pecho. Si tiene armadura sólo se tambalea un poco. Si no, la herida es efectiva."
+          },
+          "textGore": {
+            "en": "You open his chest. With armor, he just staggers. Without it, the wound shows layers of skin, fat, and muscle like a living anatomy diagram.",
+            "es": "Le abres el pecho. Con armadura, solo se tambalea. Sin ella, la herida muestra capas de piel, grasa y músculo como un diagrama anatómico viviente."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 2,
+            "bleedPerRound": 1,
+            "penalty": {
+              "value": -5
+            },
+            "ifArmored": {
+              "hits": 3,
+              "bleedPerRound": 1,
+              "penalty": {
+                "value": -5
+              }
+            }
+          },
+          "notation": "con armadura pectoral: +4PV ✗. sin armadura pectoral: +3PV gota -5"
+        },
+        "C": {
+          "text": {
+            "en": "The blow strikes your foe's chest with force. The wound is not mortal.",
+            "es": "El golpe impacta con fuerza en el pecho de tu enemigo. La herida no es mortal."
+          },
+          "textGore": {
+            "en": "Deep slash to the chest. The flesh parts and blood gushes out soaking everything. Not lethal, but it looks like something from a nightmare.",
+            "es": "Tajo profundo en el pecho. La carne se abre y la sangre sale a borbotones empapando todo. No es mortal, pero parece sacado de una pesadilla."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 1,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+4PV ✗ -10"
+        },
+        "D": {
+          "text": {
+            "en": "Powerful blow to the upper torso. The wound is deep. His guard remains high, incredibly.",
+            "es": "Potente golpe en el torso superior. La herida es profunda. Su guardia sigue alta de manera increíble."
+          },
+          "textGore": {
+            "en": "You sink the blade into his torso. The wound is deep, dark, and hot. The blood comes out thick and smells of iron. His guard stays up, the stubborn bastard.",
+            "es": "Le hundes la hoja en el torso. La herida es profunda, oscura y caliente. La sangre sale espesa y huele a hierro. Su guardia sigue alta, el muy cabrón."
+          },
+          "effects": {
+            "hits": 5,
+            "mustParryRounds": 1,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -15
+            }
+          },
+          "notation": "+5PV ✗ ✦ -15"
+        },
+        "E": {
+          "text": {
+            "en": "You slash your foe with little grace. You are unsure of success until you see the blood flowing from his chest.",
+            "es": "Abres un tajo en tu enemigo con poca gracia. Estás inseguro de éxito hasta que ves la sangre que mana de su pecho."
+          },
+          "textGore": {
+            "en": "You land a graceless but effective slash. You're not sure of the result until you see blood gushing from his chest like a crimson spring. His shirt clings to the wound.",
+            "es": "Le abres un tajo sin gracia pero efectivo. No estás seguro del resultado hasta que ves cómo la sangre brota del pecho como un manantial carmesí. La camisa se pega a la herida."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 2,
+            "bleedPerRound": 4,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+6PV -10"
+        }
+      }
+    },
+    {
+      "min": 56,
+      "max": 60,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You recover from your initial swing by opening a cut on your foe's thigh.",
+            "es": "Te recuperas de tu mandoble inicial abriendo un corte en el muslo de tu enemigo."
+          },
+          "textGore": {
+            "en": "You open his thigh with a clean cut. Blood pours and slides down the leg in a scarlet river. Your enemy limps cursing your name.",
+            "es": "Le abres el muslo con un corte limpio. La sangre brota y se desliza por la pierna en un río escarlata. Tu enemigo cojea maldiciendo tu nombre."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1,
+            "bleedPerRound": 2
+          },
+          "notation": "+3PV ✗ ✦"
+        },
+        "B": {
+          "text": {
+            "en": "The blade's edge makes clear contact. Minor thigh wound.",
+            "es": "El filo de arma entra en contacto con claridad. Herida leve en el muslo."
+          },
+          "textGore": {
+            "en": "The edge enters the thigh cleanly. Muscles separate like curtains of flesh. Blood splashes your boots. Serious wound.",
+            "es": "El filo entra con claridad en el muslo. Los músculos se separan como cortinas de carne. La sangre salpica tus botas. Herida seria."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 2,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -5
+            }
+          },
+          "notation": "+4PV 2✗ ✦"
+        },
+        "C": {
+          "text": {
+            "en": "Attack toward the flank that ultimately strikes your foe's thigh.",
+            "es": "Ataque hacia el costado que finalmente golpea en el muslo de tu enemigo."
+          },
+          "textGore": {
+            "en": "You aimed for the flank and ended up in the thigh. Doesn't matter: the flesh opens and yellowish fat peeks between the wound edges. Grotesque and effective.",
+            "es": "Ibas al costado y terminas en el muslo. Da igual: la carne se abre y la grasa amarillenta asoma entre los bordes de la herida. Grotesco y efectivo."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1,
+            "bleedPerRound": 2
+          },
+          "notation": "+5PV O gota"
+        },
+        "D": {
+          "text": {
+            "en": "The tip of your sword strikes your foe's thigh. You twist the weapon.",
+            "es": "La punta de tu espada impacta en el muslo de tu enemigo. Retuerces el arma."
+          },
+          "textGore": {
+            "en": "Your sword tip sinks into the thigh and you twist it. Muscles tear around the steel. Your enemy screams something incoherent about your ancestors.",
+            "es": "La punta de tu espada se hunde en el muslo y la retuerces. Los músculos se desgarran alrededor del acero. Tu enemigo grita algo incoherente sobre tus ancestros."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 2,
+            "bleedPerRound": 2
+          },
+          "notation": "+6PV -20"
+        },
+        "E": {
+          "text": {
+            "en": "Thigh wound. Your attack penetrates deep, severing a vein.",
+            "es": "Herida en el muslo. Tu ataque penetra bastante, seccionando una vena."
+          },
+          "textGore": {
+            "en": "You sever a vein in his thigh. Blood jets out under pressure, spattering the ground with each beat of his terrified heart. Tick, tock, tick, tock.",
+            "es": "Le seccionas una vena del muslo. La sangre sale a presión, salpicando el suelo con cada latido de su corazón aterrorizado. Tick, tack, tick, tack."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 2,
+            "bleedPerRound": 4,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+6PV -10"
+        }
+      }
+    },
+    {
+      "min": 61,
+      "max": 65,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You feint high and strike low, opening a gash in the back of your foe's leg.",
+            "es": "Finges golpear alto, asestándolo por la parte baja, abriendo una brecha en la parte posterior de la pierna de tu enemigo."
+          },
+          "textGore": {
+            "en": "Feint high, slash low. You open the back of his leg like peeling a fruit. Tendons poke out like pink cords amid the open flesh.",
+            "es": "Finta alta, tajo bajo. Le abres la parte posterior de la pierna como quien pela una fruta. Los tendones asoman como cuerdas rosadas entre la carne abierta."
+          },
+          "effects": {
+            "hits": 3,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+3PV ✦ -10"
+        },
+        "B": {
+          "text": {
+            "en": "You strike the forearm. The wound bleeds surprisingly profusely.",
+            "es": "Impactas en el antebrazo. La herida sangra mucho de manera sorprendente."
+          },
+          "textGore": {
+            "en": "You slash his forearm. The wound gapes showing shiny muscle and blood pours in surprising quantity, splattering the ground like red paint.",
+            "es": "Le rajas el antebrazo. La herida se abre mostrando músculo brillante y la sangre sale en cantidad sorprendente, salpicando el suelo como pintura roja."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 1,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+4PV O ✦ -10"
+        },
+        "C": {
+          "text": {
+            "en": "You catch your foe's forearm, opening a large cut on his arm.",
+            "es": "Alcanzas el antebrazo de tu enemigo, haciéndole un gran corte en su brazo."
+          },
+          "textGore": {
+            "en": "You open his forearm end to end. The skin separates revealing muscle, tendon, and the obscene whiteness of bone shyly peeking out.",
+            "es": "Le abres el antebrazo de punta a punta. La piel se separa revelando músculo, tendón y la blancura obscena del hueso asomando tímidamente."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 1,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+4PV O ✦ -10"
+        },
+        "D": {
+          "text": {
+            "en": "You are lucky to strike your foe's forearm as he recovers from another thrust.",
+            "es": "Tienes suerte al golpear a tu enemigo en el antebrazo mientras se recuperaba de otra estocada."
+          },
+          "textGore": {
+            "en": "You catch his forearm while he's recovering from another thrust. Tendons snap like broken lute strings. His hand starts trembling uncontrollably.",
+            "es": "Le pillas el antebrazo mientras se recuperaba de otra estocada. Los tendones chasquean como cuerdas de laúd rotas. La mano empieza a temblar incontrolablemente."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 2,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+4PV -20 ✦"
+        },
+        "E": {
+          "text": {
+            "en": "Your foe tries to disarm you, paying with a nasty wound to his forearm.",
+            "es": "Tu enemigo intenta desarmarte, pagando con una fea herida en su antebrazo."
+          },
+          "textGore": {
+            "en": "He tries to disarm you and pays with a revolting wound on the forearm. The skin hangs like a torn sleeve and the muscles glisten in the open air, pulsating.",
+            "es": "Intenta desarmarte y paga con una herida repugnante en el antebrazo. La piel cuelga como una manga desgarrada y los músculos brillan al aire libre, palpitando."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 2,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -15
+            }
+          },
+          "notation": "+6PV -20 ✦ -35"
+        }
+      }
+    },
+    {
+      "min": 66,
+      "max": 66,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe blocks your attack with his shield arm. You shatter his shoulder, rendering the arm useless. You have initiative.",
+            "es": "Tu enemigo bloquea tu ataque con su brazo del escudo. Se rompe el hombro y deja inútil su brazo. Tienes la iniciativa."
+          },
+          "textGore": {
+            "en": "You shatter his shield shoulder with a downward slash. The arm dangles at a nauseating angle, severed tendons poking out like bloody spaghetti.",
+            "es": "Le rompes el hombro del escudo con un tajo descendente. El brazo queda colgando en un ángulo nauseabundo, los tendones seccionados asoman como espaguetis ensangrentados."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 3,
+            "attackerBonus": 10
+          },
+          "notation": "+9PV 3O (+10)"
+        },
+        "B": {
+          "text": {
+            "en": "Your strike misses the torso, breaking your foe's elbow. He drops his weapon and that arm is useless.",
+            "es": "Tu golpea falla el torso, rompiendo el codo de tu enemigo. Deja caer el arma y tiene ese brazo inútil."
+          },
+          "textGore": {
+            "en": "You sever his elbow. The forearm flops backward like a broken hinge. He drops his weapon between howls as bone protrudes from the ruined joint.",
+            "es": "Le seccionas el codo. El antebrazo se dobla hacia atrás como una bisagra rota. Suelta el arma entre aullidos mientras el hueso asoma por la articulación destrozada."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 4,
+            "noParryRounds": 2
+          },
+          "notation": "+8PV 4O -2✗"
+        },
+        "C": {
+          "text": {
+            "en": "Your thrust falls short as your foe retreats. You shatter your foe's knee. He falls.",
+            "es": "Tu estocada se queda corta ya que tu enemigo retrocede. Rompes la rodilla de tu enemigo. Cae."
+          },
+          "textGore": {
+            "en": "You destroy his knee with the edge. Ligaments, cartilage, and flesh separate in a wet burst. He falls like a felled tree, screaming.",
+            "es": "Le destrozas la rodilla con el filo. Ligamentos, cartílago y carne se separan en un estallido húmedo. Cae como un árbol talado, gritando."
+          },
+          "effects": {
+            "hits": 6,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": -90
+            }
+          },
+          "notation": "+6PV -90"
+        },
+        "D": {
+          "text": {
+            "en": "You knock your foe unconscious for 6 hours with a blow to the side of the head. If he has no helm, you kill him instantly.",
+            "es": "Dejas inconsciente a tu enemigo durante 6 horas con un golpe en un lado de la cabeza. Si no tiene yelmo lo matas en el acto."
+          },
+          "textGore": {
+            "en": "You split his head open on one side. Without a helm, the brain lies exposed like a bowl of pink porridge and he dies instantly. With a helm, he falls unconscious for 6 hours dreaming of better days.",
+            "es": "Le abres la cabeza por un lado. Sin yelmo, el cerebro queda expuesto como un cuenco de gachas rosadas y muere en el acto. Con yelmo, cae inconsciente 6 horas soñando con días mejores."
+          },
+          "effects": {
+            "hits": 15,
+            "outcome": "incapacitation"
+          },
+          "notation": "+15PV"
+        },
+        "E": {
+          "text": {
+            "en": "You trap your foe's weapon arm and then sever it. Foe falls immediately and expires in 12 rounds. Fine blow!",
+            "es": "Bloqueas el brazo del arma de tu enemigo y después lo seccionas. El enemigo cae inmediatamente y expira en 12 asaltos. ¡Buen golpe!"
+          },
+          "textGore": {
+            "en": "You pin his weapon arm and sever it with one clean slash. The arm drops to the ground still gripping the sword. Your enemy stares at the gushing stump, collapses, and dies in 12 rounds bleeding out like a burst wineskin.",
+            "es": "Le bloqueas el brazo del arma y lo secciones de un tajo limpio. El brazo cae al suelo aún agarrando la espada. Tu enemigo mira el muñón chorreante, cae, y muere en 12 asaltos vaciándose como un odre roto."
+          },
+          "effects": {
+            "hits": 12,
+            "attackerBonus": 10,
+            "outcome": "death"
+          },
+          "notation": "+12PV (+10)"
+        }
+      }
+    },
+    {
+      "min": 67,
+      "max": 70,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The blow strikes near the neck. Your foe is horrified.",
+            "es": "El golpe impacta cerca del cuello. Tu enemigo está horrorizado."
+          },
+          "textGore": {
+            "en": "The slash impacts near the neck. The skin opens and a jet of arterial blood splashes his chin. Your enemy's eyes go wide. He's horrified. And he should be.",
+            "es": "El tajo impacta cerca del cuello. La piel se abre y un chorro de sangre arterial le salpica la barbilla. Tu enemigo pone los ojos como platos. Está horrorizado. Y debería."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 3,
+            "noParryRounds": 3
+          },
+          "notation": "+6PV 3O ✗"
+        },
+        "B": {
+          "text": {
+            "en": "You nearly decapitate your foe with a blow to the neck. Your foe is not pleased.",
+            "es": "Casi consigues decapitar a tu enemigo con un golpe en el cuello. Tu enemigo no está contento."
+          },
+          "textGore": {
+            "en": "You nearly decapitate him. The neck wound is so deep you can see the tendons pulsating. Blood jets out in rhythmic spurts. Your enemy is understandably displeased.",
+            "es": "Casi le decapitas. La herida en el cuello es tan profunda que puedes ver los tendones palpitar. La sangre sale a chorros rítmicos. Tu enemigo está comprensiblemente descontento."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 2,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -5
+            }
+          },
+          "notation": "+7PV 2O ✦ -5"
+        },
+        "C": {
+          "text": {
+            "en": "Slash to the neck that cuts through any garments (and armor) he wore.",
+            "es": "Tajo en el cuello que corta cualquier ropaje (y armadura) que tuviese."
+          },
+          "textGore": {
+            "en": "You open his neck cutting through armor, cloth, skin, and muscle as if they were butter. Tendons glisten in the open air, pulsing with each heartbeat.",
+            "es": "Le abres el cuello cortando armadura, ropa, piel y músculo como si fuesen mantequilla. Los tendones brillan al aire libre, pulsando con cada latido."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 4,
+            "noParryRounds": 2,
+            "attackerBonus": 10
+          },
+          "notation": "+8PV 4O -2✗ (+10)"
+        },
+        "D": {
+          "text": {
+            "en": "You strike your foe in the shoulder, slashing through muscle.",
+            "es": "Golpeas a tu enemigo en el hombro, sajando músculos."
+          },
+          "textGore": {
+            "en": "You slash his shoulder down to the bone. Muscles separate like curtains of flesh. The bone lies exposed, white and obscene. The arm hangs by a thread of skin.",
+            "es": "Le sajas el hombro hasta el hueso. Los músculos se separan como cortinas de carne. El hueso queda expuesto, blanco y obsceno. El brazo cuelga de un hilo de piel."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 3,
+            "penalty": {
+              "value": -20
+            },
+            "attackerBonus": 10
+          },
+          "notation": "+5PV 3O (-20) (+10)"
+        },
+        "E": {
+          "text": {
+            "en": "You sever tendons and crush the bones of your foe's shoulder. The arm is useless.",
+            "es": "Cortas los tendones y machacas los huesos del hombro de tu enemigo. El brazo queda inútil."
+          },
+          "textGore": {
+            "en": "You sever the tendons and crush the shoulder bones. The arm nearly separates completely, dangling from a strip of skin like a bloody pendulum. Useless forever.",
+            "es": "Le seccionas los tendones y machacas los huesos del hombro. El brazo se separa casi del todo, colgando de un jirón de piel como un péndulo sangriento. Inútil para siempre."
+          },
+          "effects": {
+            "stunnedRounds": 4,
+            "bleedPerRound": 2
+          },
+          "notation": "O ✦"
+        }
+      }
+    },
+    {
+      "min": 71,
+      "max": 75,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Blow to the lower leg that severs tendons. Poor bastard.",
+            "es": "Golpe en la parte baja de la pierna que corta tendones. Pobre mamón."
+          },
+          "textGore": {
+            "en": "You open his leg like a fishmonger gutting a sea bream. The severed tendons retract under the skin like frightened worms. He limps. A lot.",
+            "es": "Le abres la pierna como un pescadero abre un besugo. Los tendones cortados se retraen bajo la piel como gusanos asustados. Cojea. Mucho."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 2,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -30
+            }
+          },
+          "notation": "+4PV 2O ✦ -30"
+        },
+        "B": {
+          "text": {
+            "en": "You sever the calf muscles. Your foe is in too much pain to stand.",
+            "es": "Cortas los músculos de la pantorrilla. Tu enemigo está demasiado dolorido como para mantenerse en pie."
+          },
+          "textGore": {
+            "en": "You sever the calf muscles. The leg collapses as if the bones were removed. The pain is so intense he vomits.",
+            "es": "Le seccionas los músculos de la pantorrilla. La pierna se desploma como si le hubiesen quitado los huesos. El dolor es tan intenso que vomita."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "penalty": {
+              "value": -30
+            }
+          },
+          "notation": "+6PV O ✗ -30"
+        },
+        "C": {
+          "text": {
+            "en": "You sever the muscles and tendons of your foe's lower leg. Your foe staggers toward you with guard down.",
+            "es": "Cortas los músculos y tendones de la parte baja de la pierna de tu enemigo. Tu enemigo se tambalea hacia ti con la guardia baja."
+          },
+          "textGore": {
+            "en": "You tear muscles and tendons from the leg. He staggers toward you with his guard down and the leg dragging like a sack of dead meat.",
+            "es": "Le desgarras músculos y tendones de la pierna. Se tambalea hacia ti con la guardia baja y la pierna arrastrando como un fardo de carne muerta."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 2,
+            "mustParryRounds": 2,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -45
+            }
+          },
+          "notation": "+7PV 2O✗ -45"
+        },
+        "D": {
+          "text": {
+            "en": "You sever the muscles and tendons of your foe's lower leg. He cannot stand much longer. His guard is weak.",
+            "es": "Cortas los músculos y tendones de la parte baja de la pierna de tu enemigo. No podrá seguir mucho más en pie. Su guardia es débil."
+          },
+          "textGore": {
+            "en": "You destroy his leg below the knee. Muscles peel from the bone like meat from a boiled shank. His guard is a joke.",
+            "es": "Le destrozas la pierna por debajo de la rodilla. Los músculos se separan del hueso como carne de un hueso hervido. Su guardia es un chiste."
+          },
+          "effects": {
+            "stunnedRounds": 3,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -50
+            }
+          },
+          "notation": "3O -2✗ -50"
+        },
+        "E": {
+          "text": {
+            "en": "You sever the muscles and tendons of your foe's lower leg. Your foe will fall unless he has something to lean on.",
+            "es": "Cortas los músculos y tendones de la parte baja de la pierna de tu enemigo. Tu enemigo caerá si no tiene dónde apoyarse."
+          },
+          "textGore": {
+            "en": "You sever the leg almost completely. It hangs by a scrap of skin and bone. If he can't find something to lean on, he'll drop like a puppet with cut strings.",
+            "es": "Le seccionas la pierna casi por completo. Cuelga de un trozo de piel y hueso. Si no encuentra dónde apoyarse, caerá como una marioneta cortada."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 6,
+            "penalty": {
+              "value": -70
+            }
+          },
+          "notation": "+8PV 6O -70"
+        }
+      }
+    },
+    {
+      "min": 76,
+      "max": 80,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe ducks but you still manage to strike the upper arm. He bleeds like a stuck pig.",
+            "es": "Tu enemigo se agacha pero aún así logras impactar en la parte superior de su brazo. Sangra como un cerdo."
+          },
+          "textGore": {
+            "en": "You open the upper arm. Blood pours like an open faucet, streaming down the elbow to the fingers. It looks like an expressionist painting.",
+            "es": "Le abres la parte superior del brazo. La sangre brota como de un grifo abierto, chorreando por el codo hasta los dedos. Parece un cuadro expresionista."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -25
+            }
+          },
+          "notation": "+5PV 2O✗ ✦ -25"
+        },
+        "B": {
+          "text": {
+            "en": "Your foe moves his shield arm too slowly. You open a cut on his arm.",
+            "es": "Tu enemigo mueve con demasiada lentitud su brazo del escudo. Le haces un corte en el brazo."
+          },
+          "textGore": {
+            "en": "The shield arm takes a deep slash. Muscles open like pages of a bloody book. The shield falls along with any hope.",
+            "es": "El brazo del escudo recibe un tajo profundo. Los músculos se abren como páginas de un libro sangriento. El escudo cae junto con cualquier esperanza."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -30
+            }
+          },
+          "notation": "+6PV 2O✗ ✦ -30"
+        },
+        "C": {
+          "text": {
+            "en": "You strike high and fast. You sever muscles and tendons of your foe's shield arm, rendering it useless.",
+            "es": "Golpeas alto y rápido. Cortas músculos y tendones del brazo del escudo de tu enemigo, dejando el brazo inútil."
+          },
+          "textGore": {
+            "en": "High and fast slash. You sever the muscles and tendons of the shield arm. The arm hangs useless, dripping blood like a broken faucet.",
+            "es": "Tajo alto y rápido. Le seccionas los músculos y tendones del brazo del escudo. El brazo queda colgando, inútil, goteando sangre como un grifo roto."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 6,
+            "bleedPerRound": 4
+          },
+          "notation": "+9PV 6O ✦"
+        },
+        "D": {
+          "text": {
+            "en": "Misjudging, your foe places his shield arm in the path of your sword. You sever tendons. The arm hangs useless.",
+            "es": "Equivocándose, tu enemigo coloca su brazo del escudo en el camino de tu espada. Seccionas tendones. El brazo queda colgando e inútil."
+          },
+          "textGore": {
+            "en": "Your enemy puts his shield arm where he shouldn't. You sever every tendon. The arm hangs like a blood sausage at a market stall.",
+            "es": "Tu enemigo pone el brazo del escudo donde no debía. Le seccionas todos los tendones. El brazo queda colgando como una morcilla en un puesto de mercado."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 4,
+            "noParryRounds": 2
+          },
+          "notation": "+10PV 4O ✦"
+        },
+        "E": {
+          "text": {
+            "en": "Your foe closes to parry your blow. You amputate two fingers and break his shield arm, rendering it useless.",
+            "es": "Tu enemigo se acerca a ti para parar tu golpe. Le amputas dos dedos y rompes el brazo del escudo, dejándolo inútil."
+          },
+          "textGore": {
+            "en": "You amputate two fingers and break the shield arm. The fingers roll on the ground like bloody little sausages. The arm bends at a grotesque angle.",
+            "es": "Le amputas dos dedos y le partes el brazo del escudo. Los dedos ruedan por el suelo como salchichas ensangrentadas. El brazo queda doblado en un ángulo grotesco."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 3,
+            "noParryRounds": 3
+          },
+          "notation": "+12PV 4O✗"
+        }
+      }
+    },
+    {
+      "min": 81,
+      "max": 85,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe dodges right into your attack. You inflict a grievous wound.",
+            "es": "Tu enemigo se aparta a la derecha ante tu ataque. Le haces una herida grave."
+          },
+          "textGore": {
+            "en": "You open his flank top to bottom. Ribs lie exposed between the parted flesh. A lung peeks shyly through the wound. He breathes with difficulty.",
+            "es": "Le abres el costado de arriba abajo. Las costillas quedan al descubierto entre la carne separada. Un pulmón asoma tímidamente por la herida. Respira con dificultad."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 5,
+            "bleedPerRound": 6,
+            "attackerBonus": 20
+          },
+          "notation": "+6PV 5O ✦ (+20)"
+        },
+        "B": {
+          "text": {
+            "en": "Your blade sinks halfway into your foe, opening a horrible wound. Blood flows everywhere.",
+            "es": "El filo de tu arma se introduce hasta la mitad en tu enemigo, abriéndole una horrible herida. La sangre mana hacia todos lados."
+          },
+          "textGore": {
+            "en": "You drive the blade halfway into his torso. When you pull it out, blood pours like a fountain. Guts peek through the wound like curious snakes.",
+            "es": "Le introduces la hoja hasta la mitad del torso. Cuando la sacas, la sangre sale como de una fuente. Las tripas se asoman por la herida como serpientes curiosas."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "bleedPerRound": 6
+          },
+          "notation": "+7PV 2O✗ gota6"
+        },
+        "C": {
+          "text": {
+            "en": "You do your training proud, extending the arc of the thrust. The blow strikes your foe's flank.",
+            "es": "Haces honor a tu entrenamiento, alargando el arco de la estocada. El golpe impacta en el costado de tu enemigo."
+          },
+          "textGore": {
+            "en": "You extend the arc of the slash like a fencing manual says. The result is a wound on the flank so long you could stick your fingers in. Blood splashes everything in a two-meter radius.",
+            "es": "Alargas el arco del tajo como en los libros de esgrima. El resultado es una herida en el costado tan larga que podrías meter los dedos dentro. La sangre salpica todo en un radio de dos metros."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "bleedPerRound": 4,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "+8PV 2O✗ ✦ -20"
+        },
+        "D": {
+          "text": {
+            "en": "You drive your weapon into your foe's stomach. Severe abdominal wound. Your foe pales rapidly from blood loss.",
+            "es": "Introduces tu arma en el estómago de tu enemigo. Herida grave abdominal. Tu enemigo palidece rápidamente ante la pérdida de sangre."
+          },
+          "textGore": {
+            "en": "You slash his stomach open. Viscera peek through the wound while he pales at an alarming rate. Blood pools on the ground beneath his feet.",
+            "es": "Le abres el estómago de un tajo. Las vísceras asoman entre la herida mientras él palidece a una velocidad alarmante. La sangre encharca el suelo bajo sus pies."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 4,
+            "noParryRounds": 2,
+            "bleedPerRound": 8,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+10PV 4O -2✗ ✦ -10"
+        },
+        "E": {
+          "text": {
+            "en": "You sever your opponent's hand. He falls into shock for 12 rounds, at which point he dies.",
+            "es": "Amputas la mano de tu oponente. Cae en shock durante 12 asaltos, momento en el que muere."
+          },
+          "textGore": {
+            "en": "You amputate his hand with a clean slash. The hand falls to the ground still clutching at air. The stump gushes blood in torrents. Goes into shock for 12 rounds then dies.",
+            "es": "Le amputas la mano de un tajo limpio. La mano cae al suelo aún agarrando el aire. El muñón chorra sangre a borbotones. Entra en shock durante 12 asaltos y luego muere."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 12,
+            "noParryRounds": 12,
+            "outcome": "death"
+          },
+          "notation": "+5PV 2O✗"
+        }
+      }
+    },
+    {
+      "min": 86,
+      "max": 90,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe tries to move away from your onslaught but you still reach his flank.",
+            "es": "Tu enemigo intenta alejarse de tu arremetida pero aún así alcanzas su costado."
+          },
+          "textGore": {
+            "en": "You open his flank as he tries to pull away. The wound reveals layers of yellowish fat and red muscle. Blood traces a wet trail behind him.",
+            "es": "Le abres el costado mientras intenta alejarse. La herida deja ver capas de grasa amarillenta y músculo rojo. La sangre traza un sendero húmedo detrás de él."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+8PV 2O✗ ✦ -10"
+        },
+        "B": {
+          "text": {
+            "en": "Blow to the back. Your foe falls backward trying to avoid your thrust; he rises facing the wrong direction.",
+            "es": "Golpe en la espalda. Tu enemigo cae de espaldas intentando evitar tu estocada; se levanta mirando en la dirección equivocada."
+          },
+          "textGore": {
+            "en": "You slash his back from side to side. He falls face-first and gets up looking the wrong way, gushing blood like a broken fountain. The spine gleams amid the open flesh.",
+            "es": "Le rajas la espalda de lado a lado. Cae de bruces y se levanta mirando hacia el lado equivocado, chorreando sangre como una fuente rota. La columna brilla entre la carne abierta."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "bleedPerRound": 3
+          },
+          "notation": "+10PV 3O✗ ✦"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to the back that breaks some bones. Your foe staggers forward before falling. He has serious trouble rising.",
+            "es": "Impacto en la espalda que rompe algunos huesos. Tu enemigo se tambalea hacia delante antes de caer. Tiene graves problemas para ponerse en pie."
+          },
+          "textGore": {
+            "en": "You break his back with a slash that separates muscle from bone. He falls face-first. Tries to rise but the spinal column peeks through the shredded muscles.",
+            "es": "Le rompes la espalda con un tajo que separa músculo del hueso. Cae de bruces. Intenta levantarse pero la columna vertebral asoma entre los músculos desgarrados."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 4,
+            "noParryRounds": 4,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "+9PV O✗ -10"
+        },
+        "D": {
+          "text": {
+            "en": "Your attempt to disarm your foe is more than effective. You sever your opponent's hand. He falls into shock for 6 rounds, then dies.",
+            "es": "El intento de desarmar a tu enemigo es más que efectivo. Amputas la mano de tu oponente. Cae en shock durante 6 asaltos, y después muere."
+          },
+          "textGore": {
+            "en": "You amputate his hand. The stump spits arterial blood in pulsing arcs that paint the ground red. Falls into shock for 6 rounds. Then dies.",
+            "es": "Le amputas la mano. El muñón escupe sangre arterial en arcos pulsátiles que pintan el suelo de rojo. Cae en shock 6 asaltos. Después, muere."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 6,
+            "noParryRounds": 6,
+            "outcome": "death"
+          },
+          "notation": "+6PV 6O✗"
+        },
+        "E": {
+          "text": {
+            "en": "Butcher's slash that severs your foe's leg. He falls unconscious. Dies after 9 rounds.",
+            "es": "Tajo de carnicero que amputa una pierna de tu enemigo. Cae inconsciente. Muere después de 9 asaltos."
+          },
+          "textGore": {
+            "en": "You amputate his leg with a butcher's slash. The limb hits the ground with a wet thud. The stump jets blood under pressure. Falls unconscious and dies in 9 rounds. Magnificent.",
+            "es": "Le amputas la pierna de un tajo de carnicero. El miembro cae al suelo con un golpe húmedo. El muñón chorra sangre a presión. Cae inconsciente y muere en 9 asaltos. Magnífico."
+          },
+          "effects": {
+            "hits": 15,
+            "attackerBonus": 10,
+            "outcome": "death"
+          },
+          "notation": "+15PV (+10)"
+        }
+      }
+    },
+    {
+      "min": 91,
+      "max": 95,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Blow to the head. If he has no helm, you slice off an ear (hearing reduced by half).",
+            "es": "Golpe en la cabeza. Si no tiene yelmo, le cortas una oreja (la capacidad auditiva queda reducida a la mitad)."
+          },
+          "textGore": {
+            "en": "You slash off an ear. The cartilage flies through the air and lands at your feet. Blood streams down his neck. Hearing capacity reduced by half. Without helm, obviously.",
+            "es": "Le cortas una oreja de un tajo. El cartílago vuela por los aires y aterriza a tus pies. La sangre le chorrea por el cuello. La capacidad auditiva se reduce a la mitad. Sin yelmo, claro."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 2,
+            "noParryRounds": 1,
+            "bleedPerRound": 4,
+            "ifArmored": {
+              "hits": 3,
+              "stunnedRounds": 2,
+              "noParryRounds": 2
+            }
+          },
+          "notation": "con yelmo: +3PV 2O✗ -20. sin yelmo: +3PV 3O ✗ ✦"
+        },
+        "B": {
+          "text": {
+            "en": "Blow to the hip with great force. Your foe staggers. His recovery is slow.",
+            "es": "Golpe en la cadera con mucha fuerza. Tu enemigo se tambalea. Su recuperación es lenta."
+          },
+          "textGore": {
+            "en": "You pulverize his hip with a brutal slash. The bone splinters beneath the flesh. He staggers like a drunk in an earthquake. Recovery will be long. If he survives.",
+            "es": "Le trituras la cadera con un tajo brutal. El hueso se astilla bajo la carne. Se tambalea como un borracho en un terremoto. La recuperación va a ser larga. Si sobrevive."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 3,
+            "noParryRounds": 1,
+            "penalty": {
+              "value": -20
+            },
+            "attackerBonus": 10
+          },
+          "notation": "+7PV 3O ✗ -20 (+10)"
+        },
+        "C": {
+          "text": {
+            "en": "Slash to the upper leg. Foe falls immediately and dies after 6 rounds due to shock and hemorrhage.",
+            "es": "Tajo en la parte alta de la pierna. El enemigo cae inmediatamente y muere después de 6 asaltos debido al shock y la hemorragia."
+          },
+          "textGore": {
+            "en": "You sever the femoral artery with a slash to the leg. Blood jets out under pressure like a crimson geyser. He collapses immediately into the growing pool of his own blood. Dies in 6 rounds.",
+            "es": "Le seccionas la arteria femoral con un tajo en la pierna. La sangre sale a presión como un géiser carmesí. Cae inmediatamente al charco creciente de su propia sangre. Muere en 6 asaltos."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "death"
+          },
+          "notation": "+20PV"
+        },
+        "D": {
+          "text": {
+            "en": "Cut to the flank. Dies in 3 rounds due to internal organ damage. Falls unconscious immediately.",
+            "es": "Corte en el costado. Muere en 3 asaltos debido a daño de órganos internos. Cae inconsciente inmediatamente."
+          },
+          "textGore": {
+            "en": "You open his flank down to the internal organs. The liver and intestines peek through the wound like unwanted guests. Falls unconscious and dies in 3 rounds.",
+            "es": "Le abres el costado hasta los órganos internos. El hígado y los intestinos asoman entre la herida como invitados no deseados. Cae inconsciente y muere en 3 asaltos."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 9,
+            "noParryRounds": 9,
+            "outcome": "death"
+          },
+          "notation": "+15PV 9O✗"
+        },
+        "E": {
+          "text": {
+            "en": "You sever your foe's spinal cord. He falls paralyzed from the neck down permanently.",
+            "es": "Secciona la espina dorsal de tu enemigo. Cae paralítico de cuello para abajo permanentemente."
+          },
+          "textGore": {
+            "en": "You sever the spinal cord with a surgical slash. The cord is cut cleanly. He drops like a sack of bones, paralyzed from the neck down. Permanently. Enjoy the view from the ground.",
+            "es": "Le seccionas la espina dorsal con un tajo quirúrgico. La médula queda cortada limpiamente. Cae como un saco de huesos, paralítico de cuello para abajo. Permanentemente. Disfruta de la vista desde el suelo."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "incapacitation"
+          },
+          "notation": "+20PV"
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 99,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The tip of your weapon slices off your foe's nose. Minor wound and permanent scar.",
+            "es": "La punta de tu arma corta la nariz de tu enemigo. Herida leve y cicatriz permanente."
+          },
+          "textGore": {
+            "en": "You cut off his nose. The cartilage separates from the face with a wet sound. Permanent scar and a hole in the face that will impress the village children.",
+            "es": "Le cortas la nariz. El cartílago se separa de la cara con un sonido húmedo. Cicatriz permanente y un agujero en la cara que dejará impresionados a los niños del pueblo."
+          },
+          "effects": {
+            "hits": 2,
+            "stunnedRounds": 6,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -30
+            }
+          },
+          "notation": "+2PV 6O ✦ -20"
+        },
+        "B": {
+          "text": {
+            "en": "You cleave your foe's skull causing massive brain damage. He falls and dies after 6 rounds.",
+            "es": "Abres la cabeza de tu enemigo causándole daño masivo cerebral. Cae y muere después de 6 asaltos."
+          },
+          "textGore": {
+            "en": "You split his skull open like a watermelon. The brain lies partially exposed, pulsating. He falls and dies in 6 rounds with eyes open staring at nothing.",
+            "es": "Le abres el cráneo como una sandía. El cerebro queda parcialmente expuesto, palpitando. Cae y muere en 6 asaltos con los ojos abiertos mirando la nada."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "death"
+          },
+          "notation": "+20PV"
+        },
+        "C": {
+          "text": {
+            "en": "You split your foe's shield and arm in two. He tries to grab his severed arm as he falls. Goes into shock for 12 rounds and dies.",
+            "es": "Partes en dos el escudo y el brazo de tu enemigo, que intenta coger el su brazo amutado mientras cae. entra en shock durante 12 asaltos y muere."
+          },
+          "textGore": {
+            "en": "You split his shield and the arm holding it. The amputated arm drops to the ground still gripping the shield. Your enemy looks at the stump, looks at the arm on the ground, and goes into shock for 12 rounds before dying.",
+            "es": "Le partes el escudo y el brazo que lo sujetaba. El brazo amputado cae al suelo aún agarrando el escudo. Tu enemigo mira el muñón, mira el brazo en el suelo, y cae en shock 12 asaltos antes de morir."
+          },
+          "effects": {
+            "hits": 18,
+            "stunnedRounds": 12,
+            "noParryRounds": 12,
+            "outcome": "death"
+          },
+          "notation": "+18PV 12O✗"
+        },
+        "D": {
+          "text": {
+            "en": "Cut to the flank. Dies in 3 rounds due to internal organ damage. Falls unconscious immediately.",
+            "es": "Corte en el costado. Muere en 3 asaltos debido a daño de órganos internos. Cae inconsciente inmediatamente."
+          },
+          "textGore": {
+            "en": "You open his side from ear to hip. Organs slide out of the body like snakes escaping a sack. Falls unconscious immediately. Dies in 3 rounds.",
+            "es": "Le abres el costado de oreja a cadera. Los órganos se deslizan fuera del cuerpo como serpientes escapando de un saco. Cae inconsciente inmediatamente. Muere en 3 asaltos."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "death"
+          },
+          "notation": "+20PV"
+        },
+        "E": {
+          "text": {
+            "en": "Blow to the head that destroys the brain and makes living rather difficult for the poor devil. He expires instantly.",
+            "es": "Golpe en la cabeza que destruye el cerebro y hace difícil vivir al pobre diablo. Expira en un suspiro (en el acto)."
+          },
+          "textGore": {
+            "en": "You bisect his brain down the middle. The hemispheres separate like pages of a book blown open by the wind. He expires before hitting the ground. Instant and spectacular death.",
+            "es": "Le seccionas el cerebro por la mitad. Los hemisferios se separan como las páginas de un libro abierto por el viento. Expira antes de tocar el suelo. Muerte instantánea y espectacular."
+          },
+          "effects": {
+            "attackerBonus": 10,
+            "outcome": "death"
+          },
+          "notation": "+10PV 12O✗ +10"
+        }
+      }
+    },
+    {
+      "min": 100,
+      "max": 100,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The blow severs the carotid artery and jugular vein, breaking the neck. Dies after 6 rounds of agony.",
+            "es": "El golpe secciona la arteria carótida y la vena yugular, rompiendo el cuello. Muere después de 6 asaltos de agonía."
+          },
+          "textGore": {
+            "en": "You sever the carotid and jugular in a single stroke. Blood sprays in a perfect arc splattering everything within 3 meters. He dies drowning in his own blood after 6 rounds of pure agony.",
+            "es": "Le seccionas la carótida y la yugular de un solo tajo. La sangre sale disparada en un arco perfecto que salpica todo a 3 metros. Muere ahogándose en su propia sangre después de 6 asaltos de pura agonía."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "B": {
+          "text": {
+            "en": "You disembowel your foe, killing him instantly. 25% chance your weapon gets tangled in the entrails for 1 round.",
+            "es": "Destripas a tu enemigo, matándolo en el acto. 25% de probabilidades de que tu arma se enrede en las tripas durante 1 asalto."
+          },
+          "textGore": {
+            "en": "You open his belly from side to side. The guts slide out of the body and pile on the ground in a steaming, slippery heap. Dies instantly. 25% chance your weapon gets tangled in the intestines for 1 round.",
+            "es": "Le abres el vientre de lado a lado. Las tripas se deslizan fuera del cuerpo y caen al suelo en un montón humeante y resbaladizo. Muere en el acto. 25% de probabilidad de que tu arma se enrede en los intestinos durante 1 asalto."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Blow to the full face destroys your foe's eyes. He writhes on his back in pain.",
+            "es": "Golpe en plena cabeza que destruye los ojos de tu enemigo. Se revuelca sobre su espalda de dolor."
+          },
+          "textGore": {
+            "en": "You bisect his face down the middle. The eyes burst like stomped grapes. The helm flies off as he writhes on his back in a pool of blood, vitreous humor, and facial bone fragments.",
+            "es": "Le seccionas la cara por la mitad. Los ojos revientan como uvas pisadas. El yelmo sale volando mientras se revuelca sobre su espalda en un charco de sangre, humor vítreo y fragmentos de hueso facial."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 30,
+            "noParryRounds": 30,
+            "outcome": "death"
+          },
+          "notation": "+5PV 30O✗"
+        },
+        "D": {
+          "text": {
+            "en": "You impale your foe through the heart, destroying it. Dies instantly. 25% chance the weapon is trapped for 2 rounds.",
+            "es": "Impalas a tu enemigo en el corazón, destruyéndolo. Muere en el acto. 25% de probabilidades de que el arma quede atrapada durante 2 asaltos."
+          },
+          "textGore": {
+            "en": "You drive the blade through his heart. The organ splits around the steel. When you withdraw the sword, the heart stops beating. Dies instantly with an expression of absolute surprise frozen on his face. 25% chance the weapon gets stuck for 2 rounds.",
+            "es": "Le atraviesas el corazón con la hoja. El órgano se parte alrededor del acero. Cuando retiras la espada, el corazón deja de latir. Muere en el acto con una expresión de absoluta sorpresa congelada en su rostro. 25% de probabilidad de que el arma quede atrapada 2 asaltos."
+          },
+          "effects": {
+            "hits": 12,
+            "outcome": "death"
+          },
+          "notation": "+20PV"
+        },
+        "E": {
+          "text": {
+            "en": "Unbeatable! Blow to the groin. All vital organs are destroyed immediately. Foe dies after 24 rounds of sheer agony.",
+            "es": "¡Inmejorable! Golpe en la ingle. Todos los órganos vitales quedan destruidos inmediatamente. El enemigo muere después de 24 asaltos de pura agonía."
+          },
+          "textGore": {
+            "en": "You open his groin with an ascending slash. Every vital organ is severed, ruptured, or exposed to the air. Viscera pour out like a cascade of horror. Dies after 24 rounds of the purest, most abject agony you have ever witnessed.",
+            "es": "Le abres la ingle de un tajo ascendente. Todos los órganos vitales quedan seccionados, reventados o expuestos al aire. Las vísceras se derraman como una cascada de horror. Muere después de 24 asaltos de la agonía más pura y abyecta que has presenciado jamás."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 12,
+            "noParryRounds": 12,
+            "attackerBonus": 12,
+            "outcome": "death"
+          },
+          "notation": "+10PV 12O✗ +12"
+        }
+      }
+    }
+  ]
+}

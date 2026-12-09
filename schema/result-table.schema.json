@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "result-table.schema.json",
+  "title": "Result table (criticals, fumbles, maneuvers)",
+  "description": "Roll (rows) x column (severity, weapon class, difficulty...) -> descriptive result with structured effects.",
+  "type": "object",
+  "required": ["id", "slug", "kind", "category", "source", "name", "columns", "rows"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "common.schema.json#/$defs/tableId" },
+    "slug": { "$ref": "common.schema.json#/$defs/slug" },
+    "kind": { "enum": ["critical-table", "fumble-table", "maneuver-table"] },
+    "category": { "type": "string" },
+    "source": { "$ref": "common.schema.json#/$defs/source" },
+    "name": { "$ref": "common.schema.json#/$defs/i18n" },
+    "affects": { "type": "string" },
+    "columns": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "properties": { "id": { "type": "string" }, "label": { "$ref": "common.schema.json#/$defs/i18n" } },
+        "additionalProperties": false
+      }
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          { "$ref": "common.schema.json#/$defs/roll" },
+          {
+            "type": "object",
+            "required": ["results"],
+            "properties": {
+              "results": {
+                "description": "Keyed by column id. A missing key means the column has no entry for this roll.",
+                "type": "object",
+                "additionalProperties": { "$ref": "#/$defs/result" }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "result": {
+      "type": "object",
+      "properties": {
+        "text": { "$ref": "common.schema.json#/$defs/i18n" },
+        "textGore": {
+          "description": "Optional graphic variant of the text, written for this project.",
+          "$ref": "common.schema.json#/$defs/i18n"
+        },
+        "effects": { "$ref": "#/$defs/effects" },
+        "notation": { "description": "Effects in the compact notation of the Spanish edition, e.g. '+6PV 3O ✗'.", "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "effects": {
+      "type": "object",
+      "properties": {
+        "hits": { "type": "integer", "description": "Extra concussion hits." },
+        "stunnedRounds": { "type": "integer" },
+        "mustParryRounds": { "type": "integer" },
+        "noParryRounds": { "type": "integer" },
+        "bleedPerRound": { "type": "integer", "description": "Hits lost per round." },
+        "initiativeLossRounds": { "type": "integer" },
+        "attackerBonus": { "type": "integer", "description": "Bonus to the attacker's next action." },
+        "penalty": {
+          "description": "Activity penalty on the target. rounds absent = until healed.",
+          "type": "object",
+          "properties": {
+            "value": { "type": ["integer", "null"] },
+            "rounds": { "type": ["integer", "string", "null"] }
+          }
+        },
+        "outcome": { "enum": ["death", "incapacitation"] },
+        "ifArmored": { "description": "Effects that replace the above when the struck location is protected.", "$ref": "#/$defs/effects" },
+        "spellLost": { "type": "boolean" },
+        "powerPointsLost": { "type": ["boolean", "integer"] },
+        "spellDeviated": { "type": "boolean" },
+        "spellCapacityLost": { "type": ["boolean", "integer"] },
+        "penaltyValue": { "type": "integer" },
+        "penaltyRounds": { "type": "integer" }
+      }
+    }
+  }
+}

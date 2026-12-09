@@ -1,0 +1,1712 @@
+{
+  "$schema": "../../../schema/result-table.schema.json",
+  "id": "4.1",
+  "slug": "crush",
+  "kind": "critical-table",
+  "category": "physical",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "4.1"
+  },
+  "name": {
+    "es": "Aplastamiento",
+    "en": "Crush"
+  },
+  "columns": [
+    {
+      "id": "A",
+      "label": {
+        "en": "A",
+        "es": "A"
+      }
+    },
+    {
+      "id": "B",
+      "label": {
+        "en": "B",
+        "es": "B"
+      }
+    },
+    {
+      "id": "C",
+      "label": {
+        "en": "C",
+        "es": "C"
+      }
+    },
+    {
+      "id": "D",
+      "label": {
+        "en": "D",
+        "es": "D"
+      }
+    },
+    {
+      "id": "E",
+      "label": {
+        "en": "E",
+        "es": "E"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 1,
+      "max": 5,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Nothing impressive.",
+            "es": "Nada impresionante."
+          },
+          "textGore": {
+            "en": "You've struck the air with the grace of a drunken troll. Your enemy hasn't even flinched. He's probably thinking about what to have for dinner.",
+            "es": "Has golpeado el aire con la gracia de un troll borracho. Tu enemigo ni se ha inmutado. Probablemente está pensando en lo que va a cenar."
+          },
+          "notation": "+0PV"
+        },
+        "B": {
+          "text": {
+            "en": "You nearly drop your weapon.",
+            "es": "Casi dejas caer tu arma."
+          },
+          "textGore": {
+            "en": "The weapon slips from your hands as if they were coated in butter. Your enemy yawns. Literally.",
+            "es": "El arma se te resbala como si tuvieses mantequilla en las manos. Tu enemigo bosteza. Literalmente."
+          },
+          "notation": "+0PV"
+        },
+        "C": {
+          "text": {
+            "en": "Practice more.",
+            "es": "Practica mas."
+          },
+          "textGore": {
+            "en": "Was that an attack or an attempted caress? Go back to the academy, rookie. Your enemy scratches an itch he doesn't have.",
+            "es": "¿Eso ha sido un ataque o un intento de caricia? Vuelve a la academia, novato. Tu enemigo se rasca donde no le pica."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "+1PV"
+        },
+        "D": {
+          "text": {
+            "en": "Blow hampered by clothing.",
+            "es": "Golpe entorpecido por la ropa."
+          },
+          "textGore": {
+            "en": "Your blow bounces off your enemy's clothing as if you'd struck a cushion. He looks at his intact clothes, then looks at you with pity.",
+            "es": "Tu golpe rebota en la ropa de tu enemigo como si hubieses golpeado un cojín. Él se mira la ropa, intacta, y luego te mira a ti con lástima."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        },
+        "E": {
+          "text": {
+            "en": "You destroy one of your foe's stupid ornaments.",
+            "es": " Destrozas uno de los estúpidos adornos de tu enemigo."
+          },
+          "textGore": {
+            "en": "You rip off a decorative ornament. Congratulations, warrior, you've defeated a buckle. Your enemy stares at you with a mix of confusion and contempt.",
+            "es": "Le arrancas un adorno decorativo. Enhorabuena, guerrero, has derrotado una hebilla. Tu enemigo te mira con una mezcla de confusión y desprecio."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "+3PV"
+        }
+      }
+    },
+    {
+      "min": 6,
+      "max": 10,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The blow loses force on the way.",
+            "es": "El golpe pierde fuerza en el camino."
+          },
+          "textGore": {
+            "en": "The blow loses all force before it arrives. You've managed to gently caress your enemy. How tender.",
+            "es": "El golpe pierde toda la fuerza antes de llegar. Has conseguido acariciar suavemente a tu enemigo. Qué tierno."
+          },
+          "notation": "+0PV"
+        },
+        "B": {
+          "text": {
+            "en": "Dull thud.",
+            "es": "Ruido sordo."
+          },
+          "textGore": {
+            "en": "A pathetic 'thunk' sounds. Your enemy examines the point of impact looking for damage. Finds nothing. Neither do you.",
+            "es": "Suena un 'toc' patético. Tu enemigo mira el punto de impacto buscando algún daño. No encuentra nada. Tú tampoco."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "+2PV"
+        },
+        "C": {
+          "text": {
+            "en": "You should have swung the weapon harder.",
+            "es": "Deberias haber abalanzado más el arma."
+          },
+          "textGore": {
+            "en": "If you'd put a little more effort in, maybe you'd have left a bruise. Maybe. Your mother hits harder.",
+            "es": "Si hubieses puesto algo más de ganas, quizás habrías dejado un moratón. Quizás. Tu madre pegaría más fuerte."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "+3PV"
+        },
+        "D": {
+          "text": {
+            "en": "Your foe moves right, then left, and nearly avoids your blow.",
+            "es": "El enemigo se mueve a la derecha, a la izquierda y casi logra evitar tu golpe."
+          },
+          "textGore": {
+            "en": "Your enemy dodges left, right, and nearly avoids your blow. Nearly. You graze him and he laughs. At you.",
+            "es": "Tu enemigo esquiva a izquierda, a derecha, y casi evita tu golpe. Casi. Le rozas y él se ríe. De ti."
+          },
+          "effects": {
+            "hits": 4
+          },
+          "notation": "+4PV"
+        },
+        "E": {
+          "text": {
+            "en": "Though the blow is vigorous it does little damage. You unbalance your foe. You have initiative.",
+            "es": "Aunque el golpe es vigoroso no hace mucho daño. Desequilibras al enemigo. Tienes fa iniciativa."
+          },
+          "textGore": {
+            "en": "A vigorous blow that barely tickles. Your enemy loses his balance for a second. Must be from laughing, not from the impact.",
+            "es": "Un golpe vigoroso que apenas hace cosquillas. Tu enemigo pierde el equilibrio un segundo. Será por la risa, no por el impacto."
+          },
+          "effects": {
+            "hits": 6
+          },
+          "notation": "+6PV"
+        }
+      }
+    },
+    {
+      "min": 11,
+      "max": 15,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe manages to avoid most of your feint. You have initiative.",
+            "es": "El enemigo logra evitar casi toda tu finta. Tienes la iniciativa."
+          },
+          "textGore": {
+            "en": "Your feint is so obvious that even a blind goblin would have dodged it. You have initiative, though you don't deserve it.",
+            "es": "Tu finta es tan obvia que hasta un goblin ciego la habría esquivado. Tienes la iniciativa, aunque no te la mereces."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "+6PV"
+        },
+        "B": {
+          "text": {
+            "en": "Your foe dodges desperately. You have initiative next round.",
+            "es": "Tu enemigo esquiva desesperadamente. Tienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "en": "Your enemy dodges with the desperation of someone who sees something truly dangerous coming. He's wrong: your blow is mediocre. You have initiative.",
+            "es": "Tu enemigo esquiva con la desesperación de quien ve venir algo realmente peligroso. Se equivoca: tu golpe es mediocre. Tienes la iniciativa."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "+3PV"
+        },
+        "C": {
+          "text": {
+            "en": "Really solid blow to the shield side. You have initiative.",
+            "es": "Golpe realmente sólido en el costado del escudo. Tienes la iniciativa."
+          },
+          "textGore": {
+            "en": "Decent impact on the shield side. The thing that's solid here is the shield, not your technique. You have initiative by miracle.",
+            "es": "Impacto decente en el costado del escudo. Lo sólido aquí es el escudo, no tu técnica. Tienes la iniciativa de milagro."
+          },
+          "effects": {
+            "hits": 7
+          },
+          "notation": "+7PV"
+        },
+        "D": {
+          "text": {
+            "en": "Impact near your foe's throat. He will try to avoid your next blow.",
+            "es": "Impacto cercano a la garganta de tu enemigo que intentara evitar tu siguiente golpe."
+          },
+          "textGore": {
+            "en": "You graze his throat and your enemy decides he'd rather not die today. He retreats covering his neck with an awkward expression.",
+            "es": "Le rozas la garganta y tu enemigo decide que prefiere no morir hoy. Retrocede cubriéndose el cuello con cara de circunstancias."
+          },
+          "effects": {
+            "hits": 5,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": 10,
+              "rounds": "mustParry"
+            }
+          },
+          "notation": "+5PV"
+        },
+        "E": {
+          "text": {
+            "en": "Your foe raises an arm to block your blow, injuring himself. Better for you.",
+            "es": "Tu enemigo levanta un brazo para bloquear tu golper, dañándose él mismo. Mejor para ti."
+          },
+          "textGore": {
+            "en": "Your enemy blocks your blow with his own arm. The crunch isn't pleasant. He's screwed himself over. Good for you, lucky bastard.",
+            "es": "Tu enemigo bloquea tu golpe con su propio brazo. El crujido no es agradable. Se ha jodido él solo. Mejor para ti, imbécil con suerte."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 1,
+            "attackerBonus": 5
+          },
+          "notation": "+6PV"
+        }
+      }
+    },
+    {
+      "min": 16,
+      "max": 20,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe falls back 5 feet, out of reach.",
+            "es": "Tu enemigo retrocede 1,5 metros, quedadndo fuera de alcance."
+          },
+          "textGore": {
+            "en": "Your enemy retreats 1.5 meters with a look of disgust. Not from pain, but from how pathetic your technique is. At least you've gained space.",
+            "es": "Tu enemigo retrocede 1,5 metros con cara de asco. No por el dolor, sino por lo patético de tu técnica. Al menos has ganado espacio."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 1
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Trying to preserve his life, your foe falls back 5 feet.",
+            "es": "Intentanfo preserver su vida tu enemigo retrocede 1,5 metros."
+          },
+          "textGore": {
+            "en": "Your enemy retreats 1.5 meters trying to preserve his life. He's overreacting — with that blow you couldn't kill a fat fly.",
+            "es": "Tu enemigo retrocede 1,5 metros intentando preservar su vida. Exagera, con ese golpe no matarías ni a una mosca gorda."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": 10,
+              "rounds": "mustParry"
+            }
+          },
+          "notation": "+4PV_- 0X-10)"
+        },
+        "C": {
+          "text": {
+            "en": "Blow to the waist leaves him off-balance.",
+            "es": "Golpe en la cintura, por lo que queda ladeado."
+          },
+          "textGore": {
+            "en": "Impact to the waist that leaves him tilted like a drunk stumbling out of a tavern. It's not art, but it works.",
+            "es": "Impacto en la cintura que lo deja ladeado como un borracho saliendo de la taberna. No es arte, pero funciona."
+          },
+          "effects": {
+            "hits": 6,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": 20,
+              "rounds": "mustParry"
+            }
+          },
+          "notation": "+6PV_- (K-20)"
+        },
+        "D": {
+          "text": {
+            "en": "Glancing blow takes a strip of skin. You have initiative next round.",
+            "es": "Golpe de refilón que se lleva un trozo de piel. Tienes la iniciativa el siguiente asalto."
+          },
+          "textGore": {
+            "en": "You tear off a strip of skin at an angle. Blood begins to stain his clothes. He looks surprised. So do you.",
+            "es": "Le arrancas un trozo de piel de refilón. La sangre empieza a manchar su ropa. Parece sorprendido. Tú también."
+          },
+          "effects": {
+            "hits": 5,
+            "penalty": {
+              "value": 5
+            }
+          },
+          "notation": "+5PV _- (-5)"
+        },
+        "E": {
+          "text": {
+            "en": "Strong impact breaks your foe's guard, throwing him off balance.",
+            "es": "Fuerte impacto que rompe la guardia de tu enemigo, desequilibrándolo. "
+          },
+          "textGore": {
+            "en": "You break his guard with a brutal impact. He staggers like a rag doll. Strike now or you'll be even more useless than usual.",
+            "es": "Le rompes la guardia con un impacto brutal. Se tambalea como un muñeco de trapo. Aprovecha ahora o serás aún más inútil de lo habitual."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "attackerBonus": 10
+          }
+        }
+      }
+    },
+    {
+      "min": 21,
+      "max": 35,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe tries to avoid your blow. You strike him in the back.",
+            "es": "Tu enemigo intenta evitar tu golpe. Le golpeas por la espalda."
+          },
+          "textGore": {
+            "en": "Your enemy tries to dodge and you hit him in the back like the cowardly opportunist you are. At least it worked.",
+            "es": "Tu enemigo intenta esquivar y le pegas por la espalda como el cobarde oportunista que eres. Al menos ha funcionado."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1,
+            "attackerBonus": 5
+          },
+          "notation": "+3PV - & - (45)"
+        },
+        "B": {
+          "text": {
+            "en": "Your foe loses resolve due to your determined attack.",
+            "es": "Tu enemigo pierde resolución debido a tu decidido ataque."
+          },
+          "textGore": {
+            "en": "Your enemy loses his resolve upon seeing your unhinged psychopath face. He retreats. If he knew how bad you actually are, he'd laugh in your face.",
+            "es": "Tu enemigo pierde la resolución al ver tu cara de psicópata desquiciado. Retrocede. Si supiese lo malo que eres, se reiría en tu cara."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": 20,
+              "rounds": "mustParry"
+            }
+          },
+          "notation": "+4PV_- 0%-20)"
+        },
+        "C": {
+          "text": {
+            "en": "You disorient your foe with a well-placed blow. He is left speechless.",
+            "es": "Desorientas a tu enemigo con un golpe acertado. Se ha quedado sin palabras."
+          },
+          "textGore": {
+            "en": "You land a solid blow that leaves him speechless. Not from the pain — the impact has temporarily dislocated his jaw.",
+            "es": "Le sacudes un buen golpe que lo deja mudo. No por el dolor, es que el impacto le ha descolocado la mandíbula temporalmente."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Your foe leaps trying to avoid your blow. He lands on his back.",
+            "es": "Tu enemigo salta intentando evitar tu golpe. Aterriza de espaldas"
+          },
+          "textGore": {
+            "en": "Your enemy jumps to dodge and lands on his back like a beetle with its legs in the air. The lost dignity hurts more than the blow.",
+            "es": "Tu enemigo salta para esquivarte y aterriza de espaldas como un escarabajo patas arriba. La dignidad duele más que el golpe."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          },
+          "notation": "+4PV - B®"
+        },
+        "E": {
+          "text": {
+            "en": "Powerful blow breaks your foe's ribs. You have initiative next round.",
+            "es": "Fuerte golpe que rompe las costillas de tu enemigo. Tienes la iniciativa el siguiente asalto"
+          },
+          "textGore": {
+            "en": "The crunch of ribs echoes like firewood in a hearth. Your enemy grabs his side while a trickle of blood seeps from his mouth.",
+            "es": "El crujido de las costillas resuena como leña en la chimenea. Tu enemigo se agarra el costado mientras un hilillo de sangre le sale por la boca."
+          },
+          "effects": {
+            "hits": 6,
+            "penalty": {
+              "value": 10
+            }
+          },
+          "notation": "+0PV ~(-10)"
+        }
+      }
+    },
+    {
+      "min": 36,
+      "max": 45,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You shatter your foe's shin. You have initiative.",
+            "es": "Destrozas la espinilla de tu enemigo. Tienes la iniciativa."
+          },
+          "textGore": {
+            "en": "The impact on his shin sounds like wet bone. Your enemy looks down and watches his leg begin to swell at an alarming rate.",
+            "es": "El impacto en la espinilla suena a hueso húmedo. Tu enemigo mira hacia abajo y ve cómo la pierna empieza a hincharse a una velocidad preocupante."
+          },
+          "effects": {
+            "hits": 6,
+            "penalty": {
+              "value": 5
+            },
+            "ifArmored": {
+              "hits": 9
+            }
+          },
+          "notation": "con grebas: +9PV sin grebas +6PV - (-5)"
+        },
+        "B": {
+          "text": {
+            "en": "Blow to your foe's left calf. You have initiative.",
+            "es": "Golpe en la pantorrilla izquierda de tu enemigo. Tienes la iniciativa."
+          },
+          "textGore": {
+            "en": "Left calf. The muscle contracts unnaturally beneath the skin. Your enemy limps like a one-armed pirate... I mean, one-legged.",
+            "es": "Pantorrilla izquierda. El músculo se contrae de forma antinatural bajo la piel. Tu enemigo cojea como un pirata manco... digo, cojo."
+          },
+          "effects": {
+            "hits": 6,
+            "penalty": {
+              "value": 20,
+              "rounds": 2
+            },
+            "ifArmored": {
+              "hits": 9,
+              "mustParryRounds": 2
+            }
+          },
+          "notation": "sin grebas: +6PV - 2(-20)"
+        },
+        "C": {
+          "text": {
+            "en": "You strike your foe in the lower leg. You gain initiative while he struggles to stay on his feet.",
+            "es": "Alcanzas a tu enemigo en la parte baja de la pierna. Ganas la iniciativa mientras intenta mantenerse en pie."
+          },
+          "textGore": {
+            "en": "Impact to the lower leg. Sounds like a melon hitting the floor. Your enemy tries to stay upright with the grace of a newborn foal.",
+            "es": "Impacto en la parte baja de la pierna. Suena como un melón cayendo al suelo. Tu enemigo intenta mantenerse en pie con la gracia de un potro recién nacido."
+          },
+          "effects": {
+            "hits": 9,
+            "penalty": {
+              "value": 25,
+              "rounds": 2
+            }
+          },
+          "notation": "+9PV - 2(-25)"
+        },
+        "D": {
+          "text": {
+            "en": "Light feint to your foe's leg bruises the calf. You have initiative.",
+            "es": "Ligera finta a la pierna de tu enemigo, que magulla la pantorrilla. Tienes la iniciativa"
+          },
+          "textGore": {
+            "en": "Low feint to the leg. The calf turns purple instantly. A fist-sized bruise forms before your eyes like abstract art in living flesh.",
+            "es": "Finta baja a la pierna. La pantorrilla se pone morada al instante. Un moratón del tamaño de un puño se forma ante tus ojos como arte abstracto en carne viva."
+          },
+          "effects": {
+            "hits": 10,
+            "penalty": {
+              "value": 10
+            }
+          },
+          "notation": "+10PV - (-10)"
+        },
+        "E": {
+          "text": {
+            "en": "Blow to the upper leg. Minor fracture. You have initiative.",
+            "es": "Golpe en la parte superior de la pierna. Fractura leve. Tienes la iniciativa."
+          },
+          "textGore": {
+            "en": "Dry impact to the upper leg. A subtle crack is heard. Not fully broken, but every step will be a festival of pain for weeks.",
+            "es": "Impacto seco en la parte superior de la pierna. Se oye un crack sutil. No está rota del todo, pero cada paso será una fiesta de dolor durante semanas."
+          },
+          "effects": {
+            "hits": 12,
+            "penalty": {
+              "value": 10
+            }
+          },
+          "notation": "+12PV - (-10)"
+        }
+      }
+    },
+    {
+      "min": 46,
+      "max": 50,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe falls back from your attack. You strike him in the back.",
+            "es": "Tu enemigo retrocede debido a tu ataque. Le alcanzas en la espalda"
+          },
+          "textGore": {
+            "en": "Your enemy turns to flee and you crush his back. The sound is glorious: a 'CLONK' that echoes across the entire battlefield.",
+            "es": "Tu enemigo gira para huir y le aplastas la espalda. El sonido es glorioso: un 'CLONK' que resuena en todo el campo de batalla."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": 25,
+              "rounds": "mustParry"
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Good blow to the back. Your foe tries to avoid the next blow, losing his rhythm.",
+            "es": "Buen golpe en la espalda. El enemigo intenta evitar otra vez el golpe, perdiendo el compás de lo que hacia."
+          },
+          "textGore": {
+            "en": "You pummel his back as he tries to escape. The poor idiot trips over his own feet trying to get away from you. Cowardice doesn't pay.",
+            "es": "Le machacas la espalda mientras intenta escapar. El pobre idiota tropieza con sus propios pies intentando alejarse de ti. La cobardía no paga."
+          },
+          "effects": {
+            "hits": 6,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": 25,
+              "rounds": "mustParry"
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "He shifts to your shield side, allowing you to strike his back. You have initiative for the next 2 rounds.",
+            "es": "Se ladea a tu costado del escudo pudiéndole golpear en la espalda. Tienes la iniciativa los siguientes 2 asaltos."
+          },
+          "textGore": {
+            "en": "You strike his back and he tilts so far he's staring at the sky. You take the opportunity to smack him again while he spins like a disoriented top.",
+            "es": "Le golpeas en la espalda y se ladea tanto que queda mirando al cielo. Aprovechas para darle otra hostia mientras está girado como una peonza desorientada."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          },
+          "notation": "+5PV - @"
+        },
+        "D": {
+          "text": {
+            "en": "You reach your foe's weapon shoulder. He drops his guard and staggers from your attack.",
+            "es": "Alcanzas a tu enemigo en el hombro del arma. Baja la guardia y se bambolea debido a tu ataque. "
+          },
+          "textGore": {
+            "en": "You wreck his weapon arm shoulder. His arms drop like they're made of rags. He sways staring at his useless arm in disbelief.",
+            "es": "Le destrozas el hombro del arma. Se le caen los brazos como si fuesen de trapo. Se bambolea mirando su brazo inútil con incredulidad."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          },
+          "notation": "+10PV"
+        },
+        "E": {
+          "text": {
+            "en": "Light blow to the lower back. Your foe spins to avoid damage, using his weapon to keep balance.",
+            "es": "Golpe leve en la parte baja de la espalda. Tu enemigo se da la vuelta para evitar el daño y usando su arma para mantener el equilibrio"
+          },
+          "textGore": {
+            "en": "You obliterate his lower back. He spins around like a headless chicken, using his weapon as a cane to keep from falling. Pathetic and glorious in equal measure.",
+            "es": "Le revientas la parte baja de la espalda. Da una vuelta sobre sí mismo como un pollo sin cabeza, usando su arma de bastón para no caerse. Patético y glorioso a partes iguales."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          },
+          "notation": "+15PV - q"
+        }
+      }
+    },
+    {
+      "min": 51,
+      "max": 55,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Blow to the chest. Your foe reels in pain.",
+            "es": "Golpe en el pecho. Tu enemigo se ladea del dolor"
+          },
+          "textGore": {
+            "en": "You crush his chest. He folds like a folding chair and spits out a mixture of saliva and something that probably should have stayed inside his body.",
+            "es": "Le aplastas el pecho. Se dobla como una silla plegable y escupe una mezcla de saliva y algo que probablemente debería estar dentro de su cuerpo."
+          },
+          "effects": {
+            "hits": 5,
+            "penalty": {
+              "value": 25,
+              "rounds": "mustParry"
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Your foe recoils 5 feet from the impact of your attack while trying to defend himself.",
+            "es": "Tu enemigo recula 1,5 metros ante el impacto de tu atake, mientras intenta defenderse."
+          },
+          "textGore": {
+            "en": "Your enemy retreats 1.5 meters from the impact. His attempt at defense is so pathetic you almost feel sorry for him. Almost.",
+            "es": "Tu enemigo retrocede 1,5 metros ante el impacto. Su intento de defensa es tan patético que casi sientes lástima. Casi."
+          },
+          "effects": {
+            "hits": 6,
+            "mustParryRounds": 2
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Hard blow to the chest. The armor does not help much.",
+            "es": "Ruro golpe en el pecho, la armadura no ayuda demasiado."
+          },
+          "textGore": {
+            "en": "Dry blow to the chest that makes his ribs ring like an out-of-tune xylophone. His armor does nothing against your brutality.",
+            "es": "Golpe seco en el pecho que le hace sonar las costillas como un xilófono desafinado. La armadura no le sirve de nada contra tu brutalidad."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1,
+            "penalty": {
+              "value": 10
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Blow to the ribs. The pain forces him to raise his arms, preventing him from turning.",
+            "es": "Golpe en las costillas. El dolor le obliga a levantar los brazos, evitando que pueda darse la vuelta."
+          },
+          "textGore": {
+            "en": "The ribs creak under the impact. The pain is so intense he raises his arms to the sky as if imploring the gods. The gods don't answer.",
+            "es": "Las costillas crujen bajo el impacto. El dolor es tan intenso que levanta los brazos al cielo como implorando a los dioses. Los dioses no responden."
+          },
+          "effects": {
+            "hits": 10,
+            "penalty": {
+              "value": 15
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Blow to the chest. He tries to catch his breath and survive your onslaught.",
+            "es": "Golpe en el pecho. Intenta recuperar el aliento y sobrevivir a tu acometida."
+          },
+          "textGore": {
+            "en": "You cave in his chest. He's left gasping with eyes wide as saucers, trying to remember how breathing works. Spoiler: he won't remember anytime soon.",
+            "es": "Le hundes el pecho. Se queda sin aire y con los ojos como platos mientras intenta recordar cómo se respiraba. Spoiler: no va a recordarlo pronto."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 2,
+            "penalty": {
+              "value": 15
+            }
+          }
+        }
+      }
+    },
+    {
+      "min": 56,
+      "max": 60,
+      "results": {
+        "A": {
+          "text": {
+            "en": "A blow to your foe's waist sends a piece of equipment flying. He falls back.",
+            "es": "Un golpe a la cintura de tu enemigo que envía volando una pieza de equipo. Retrocede."
+          },
+          "textGore": {
+            "en": "You hit him in the waist and a piece of equipment goes flying like a metallic bird. Your enemy watches his favorite possession sail away with a funeral expression.",
+            "es": "Le pegas en la cintura y una pieza de equipo sale volando como un pájaro metálico. Tu enemigo mira cómo se aleja su posesión favorita con cara de funeral."
+          },
+          "effects": {
+            "hits": 5,
+            "penalty": {
+              "value": 25,
+              "rounds": "mustParry"
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "The blow passes under the shield arm, impacting your foe's thigh. Severe bruise.",
+            "es": "El golpe pasa por debajo det brazo del escudo, impactando en el muslo de tu enemigo. Gran magulladura."
+          },
+          "textGore": {
+            "en": "The blow sneaks under his shield arm and crushes his thigh. The bruise is already a sickly purple. Tomorrow it'll be black.",
+            "es": "El golpe se cuela bajo el brazo del escudo y le machaca el muslo. La magulladura ya es de un morado enfermizo. Mañana será negro."
+          },
+          "effects": {
+            "hits": 6,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": 5
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "The blow grazes the left thigh and lands with force on the right.",
+            "es": "El golpe pasa rozando el muslo izquierdo acabando en el derecho donde impacta con protencia."
+          },
+          "textGore": {
+            "en": "You graze the left thigh and end up burying the weapon in the right one. Double helping of pain. Your enemy wonders why he has two legs if he can't defend either.",
+            "es": "Rozas el muslo izquierdo y terminas hundiendo el arma en el derecho. Doble ración de dolor. Tu enemigo se pregunta por qué tiene dos piernas si no puede defender ninguna."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 1,
+            "penalty": {
+              "value": 5
+            },
+            "attackerBonus": 10
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You miss the arm but strike his thigh. He stumbles and drops something.",
+            "es": "Fallas el brazo de tu enemigo golpeando en su muslo. Tropieza y deja caer algo."
+          },
+          "textGore": {
+            "en": "You were aiming for the arm but hit the thigh. Doesn't matter, same result: he stumbles, drops something, and curses your name and your entire bloodline.",
+            "es": "Ibas a por el brazo pero le has dado en el muslo. Da igual, el resultado es el mismo: tropieza, suelta algo y maldice tu nombre y el de toda tu estirpe."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 1,
+            "penalty": {
+              "value": 10
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Blow to your foe's right thigh causes him to lose his footing momentarily.",
+            "es": "Golpe en el muslo derecho de tu enemigo que le hace perder pie durante un momento."
+          },
+          "textGore": {
+            "en": "You destroy his right thigh. The muscle contracts in a visible spasm beneath the skin. Your enemy loses his footing and his face is a poem of pure agony.",
+            "es": "Le destrozas el muslo derecho. El músculo se contrae en un espasmo visible bajo la piel. Tu enemigo pierde pie y su cara es un poema de dolor puro."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "penalty": {
+              "value": 10
+            }
+          }
+        }
+      }
+    },
+    {
+      "min": 61,
+      "max": 65,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Blow to the weapon forearm.",
+            "es": "Golpe en el antebrazo det arma."
+          },
+          "textGore": {
+            "en": "You crush his weapon arm forearm. His jaw drops from pain before the weapon drops from his hand. The flesh begins to swell instantly.",
+            "es": "Le machacas el antebrazo del arma. Se le cae la mandíbula del dolor antes de que se le caiga el arma. La carne empieza a hincharse al instante."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1,
+            "ifArmored": {
+              "hits": 8,
+              "mustParryRounds": 1
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Solid blow to your foe's forearm. The pain is real.",
+            "es": "Golpe sólido en el antebrazo de tu enemigo. El dolor es real."
+          },
+          "textGore": {
+            "en": "Solid impact to the forearm. You can watch the skin change color in real time. The pain is so real even you feel it a little. A little.",
+            "es": "Impacto sólido en el antebrazo. Puedes ver cómo la piel cambia de color en tiempo real. El dolor es tan real que hasta tú lo sientes un poco. Un poco."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 1,
+            "penalty": {
+              "value": 10
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "You catch your foe with a half-feint, disarming him. His weapon falls behind him.",
+            "es": "Alcanzas a tu enemigo en una media finta, desarmándolo. Su arma cae detrás suyo."
+          },
+          "textGore": {
+            "en": "A half-feint and you send his weapon flying to hell. The sword clatters behind him with a jingle that sounds like absolute defeat.",
+            "es": "Una media finta y le mandas el arma a tomar por saco. La espada cae detrás de él con un tintineo que suena a derrota absoluta."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 1
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Blow to the forearm tears clothing but not skin, though the arm is bruised.",
+            "es": "Golpe en el antebrazo, destrozas la ropa pero no la piel, aunque magullas el brazo."
+          },
+          "textGore": {
+            "en": "You pulverize his forearm. The clothing shreds apart revealing swollen, bruised flesh. The arm begins to hang grotesquely.",
+            "es": "Le trituras el antebrazo. La ropa se hace trizas revelando carne hinchada y amoratada. El brazo empieza a colgar de forma grotesca."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "penalty": {
+              "value": 10
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You strike your foe's weapon arm with titanic impact. He drops his weapon and staggers.",
+            "es": "Golpeas el brazo del arma de tu enemigo con un impacto titánico. Deja caer el arma y se bambolea."
+          },
+          "textGore": {
+            "en": "You pulverize his weapon arm with an impact that makes even the spectators flinch. The weapon goes flying, the arm hangs limp, and he sways drooling from pain.",
+            "es": "Le pulverizas el brazo del arma con un impacto que hace temblar hasta a los espectadores. El arma sale volando, el brazo queda colgando y él se bambolea babeando de dolor."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1,
+            "penalty": {
+              "value": 15
+            }
+          }
+        }
+      }
+    },
+    {
+      "min": 66,
+      "max": 66,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You fracture your foe's weapon shoulder, leaving the arm nearly useless. He drops his shield if he had one.",
+            "es": "Fractuas el hombro del arma de tu enemigo, dejando el brazo casi inútil. Deja caer el escudo si tenía uno."
+          },
+          "textGore": {
+            "en": "You shatter his weapon arm shoulder. The arm dangles like a useless pendulum of meat. If he had a shield, it clatters to the ground with a 'clang' that sounds like surrender.",
+            "es": "Le fracturas el hombro del arma. El brazo queda colgando como un péndulo de carne inútil. Si tenía escudo, cae al suelo con un 'clang' que suena a rendición."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": null,
+              "rounds": "mustParry"
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "You twist the elbow backward, snapping it and leaving the arm useless. Your foe drops his weapon, staggers, and howls in pain.",
+            "es": "Tuerces el codo hacia atrás, rompiéndolo y dejando el brazo inútil. Tu enemigo deja caer el arma, se ladea y aúlla de dolor."
+          },
+          "textGore": {
+            "en": "You bend his elbow in a direction elbows were never meant to bend. The crunch is nauseating. The arm hangs at an impossible angle while he howls like a wounded animal.",
+            "es": "Le doblas el codo hacia donde los codos no deberían doblarse. El crujido es nauseabundo. El brazo queda en un ángulo imposible mientras aúlla como un animal herido."
+          },
+          "effects": {
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "outcome": "incapacitation"
+          }
+        },
+        "C": {
+          "text": {
+            "en": "You do it for him. Your blow lands on your foe's knee, which buckles. Your foe falls heavily.",
+            "es": "Lo haces por él. Tu golpe aterriza en la rolilla de tu enemigo que cede. Tu enemigo cae pesadamente."
+          },
+          "textGore": {
+            "en": "You crush his knee. A wet crunch followed by a 'pop'. The knee buckles sideways and your enemy collapses like a sack of rotten potatoes.",
+            "es": "Le aplastas la rodilla. Se oye un crujido húmedo seguido de un 'pop'. La rodilla cede hacia un lado y tu enemigo se desploma como un saco de patatas putrefactas."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": 90
+            },
+            "outcome": "incapacitation"
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Masterful strike to the head. If unhelmed, he dies. If helmed, he falls unconscious for 4 hours.",
+            "es": "Golpe maestro en la cabeza. Si no lleva yelmo muere. Si tiene cae inconsciente durante 4 horas"
+          },
+          "textGore": {
+            "en": "You crush his skull. Without a helm, the brain is exposed like a bowl of pink porridge. With a helm, the impact knocks him unconscious for 4 hours dreaming of a better life.",
+            "es": "Le aplastas el cráneo. Sin yelmo, el cerebro queda expuesto como un cuenco de gachas rosadas. Con yelmo, el impacto le deja inconsciente 4 horas soñando con una vida mejor."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": 50
+            },
+            "outcome": "death"
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You crush what was once your foe's head. He dies instantly. If helmed, you destroy the helm as well. You drip blood and brain matter.",
+            "es": "Aplastas lo que una vez fue la cabeza de tu enemigo, muere en el acto. Si tiene yelmo tabién lo destrozas. Goteas sangre y trozos de cerebro."
+          },
+          "textGore": {
+            "en": "Where there was once a head there is now a shapeless mass of bone, hair, and grey matter. The helm, if he had one, is now part of the puree. Blood and brain chunks drip from your weapon. Delicious.",
+            "es": "Donde antes había una cabeza ahora hay una masa informe de hueso, pelo y materia gris. El yelmo, si lo tenía, es ahora parte del puré. Goteas sangre y trozos de cerebro de tu arma. Delicioso."
+          },
+          "effects": {
+            "hits": 15,
+            "attackerBonus": 10,
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 67,
+      "max": 70,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Solid blow to the chest that knocks the wind out of your foe.",
+            "es": "Golpe sólido en el pecho que entrecorta la respiración de tu enemigo."
+          },
+          "textGore": {
+            "en": "You cave in his chest with an impact that cuts off his breathing dead. His mouth opens like a fish out of water. He gapes. No air comes in. His eyes roll back.",
+            "es": "Le hundes el pecho con un impacto que le corta la respiración en seco. Abre la boca como un pez fuera del agua. Boquea. No entra aire. Se le ponen los ojos en blanco."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 3,
+            "noParryRounds": 1
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Boom! The impact strikes the upper chest. Your foe stumbles.",
+            "es": "¡Bloom! El impacto golpe en la parte superior del pecho. Tu enemigo tropieza."
+          },
+          "textGore": {
+            "en": "BOOM! The impact to the upper chest sounds like a war drum. Your enemy stumbles backwards with bulging eyes and a thread of blood running from his nose.",
+            "es": "¡BOOM! El impacto en la parte superior del pecho suena como un tambor de guerra. Tu enemigo tropieza hacia atrás con los ojos desorbitados y un hilo de sangre saliendo por la nariz."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": 10
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Blow to the chest that causes serious trouble.",
+            "es": "Golpe en el pecho que causa muchos problemas."
+          },
+          "textGore": {
+            "en": "The chest visibly caves in under the impact. Multiple crunches are heard. Your enemy spits blood and looks at you with eyes that say 'you've properly fucked me'.",
+            "es": "El pecho se hunde visiblemente bajo el impacto. Se oyen crujidos múltiples. Tu enemigo escupe sangre y te mira con ojos que dicen 'me has jodido bien'."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 3,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": 10
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Blow to the shoulder.",
+            "es": "Golpe en el hombro."
+          },
+          "textGore": {
+            "en": "You explode his shoulder. The bone fractures with a wet, revolting sound. The arm hangs at an angle that anatomy does not sanction.",
+            "es": "Le revientas el hombro. El hueso se fractura con un sonido húmedo y repugnante. El brazo queda colgando en un ángulo que la anatomía no contempla."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": 20
+            },
+            "ifArmored": {
+              "hits": 6,
+              "stunnedRounds": 1,
+              "noParryRounds": 1
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Blow to the shield arm. If he had a shield, it breaks. If not, the arm breaks.",
+            "es": "Golpe en el brazo del escudo, si tenía uno se rompe. Si no se rompe el brazo."
+          },
+          "textGore": {
+            "en": "You pulverize his shield arm. If he had a shield, it's now a flying disc of splintered wood. If he didn't, the arm is broken in three places and hangs like a wet rag.",
+            "es": "Le trituras el brazo del escudo. Si tenía escudo, ahora es un disco volador de madera astillada. Si no lo tenía, el brazo está roto por tres sitios y cuelga como un trapo mojado."
+          }
+        }
+      }
+    },
+    {
+      "min": 71,
+      "max": 75,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The blow strikes your foe in the lower leg.",
+            "es": "El golpe alcanza a tu enemigo en la parte haja de la pierna."
+          },
+          "textGore": {
+            "en": "You crush his lower leg. The tibia protests with a sickening crunch. Every step from now on will be a festival of agony.",
+            "es": "Le machacas la parte baja de la pierna. La tibia protesta con un crujido enfermizo. Cada paso que dé a partir de ahora será un festival de agonía."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": 20
+            }
+          },
+          "notation": "+5PV _- 28 - (-20)"
+        },
+        "B": {
+          "text": {
+            "en": "Blow to your foe's right Achilles tendon. That hurts!",
+            "es": "Golpe en el talón de Aqui qiles derecho de tu enemigo. ¡Cómo duele eso!"
+          },
+          "textGore": {
+            "en": "You pulverize his Achilles tendon. The foot goes limp like a dead fish. Your enemy lets out a shriek that would make an orc cry.",
+            "es": "Le pulverizas el tendón de Aquiles. El pie se queda flácido como un pez muerto. Tu enemigo suelta un alarido que haría llorar a un orco."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 1,
+            "penalty": {
+              "value": 35
+            }
+          },
+          "notation": "+10PV - 289 - @ - (-35)"
+        },
+        "C": {
+          "text": {
+            "en": "Blow that sprains your foe's knee.",
+            "es": "Golpe que provoca un esguince en la rodilla de tu enemigo."
+          },
+          "textGore": {
+            "en": "You destroy his knee. The ligaments sound like harp strings snapping one by one. The leg buckles sideways in a nauseating fashion.",
+            "es": "Le destrozas la rodilla. Los ligamentos suenan como cuerdas de arpa rompiéndose una a una. La pierna se dobla hacia un lado de forma nauseabunda."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": 40
+            }
+          },
+          "notation": "+1OPV - 2688 - (-40)"
+        },
+        "D": {
+          "text": {
+            "en": "The blow lands with a crack, fracturing the femur. Severe cartilage damage.",
+            "es": "El golpe aterriza con un ¡crack! fracturando el fémur. Daño grave en los cartílagos."
+          },
+          "textGore": {
+            "en": "CRACK! The femur snaps like a dry branch. The cartilage turns to mush. Your enemy falls howling as the bone pokes obscenely against the stretched skin.",
+            "es": "¡CRACK! El fémur se parte como una rama seca. Los cartílagos se convierten en papilla. Tu enemigo cae aullando mientras el hueso asoma obscenamente bajo la piel estirada."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": 50
+            }
+          },
+          "notation": "+10PV - 282 - (-50)"
+        },
+        "E": {
+          "text": {
+            "en": "Blow to your foe's hip fractures it. Help! Your foe has fallen and cannot get up.",
+            "es": "Golpe en la cadera de tu enemigo que la fractura. ¡Socorro! Tu enemigo se ha caído y no puede levantarse."
+          },
+          "textGore": {
+            "en": "You pulverize his hip. A wet burst followed by the most pathetic scream you've ever heard. He falls, tries to rise like a crushed insect, and falls again. He won't walk anymore.",
+            "es": "Le pulverizas la cadera. Se oye un estallido húmedo seguido del grito más patético que has oído en tu vida. Cae, intenta levantarse como un insecto aplastado, y vuelve a caer. No va a caminar más."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": 75
+            },
+            "outcome": "incapacitation"
+          },
+          "notation": "+15PV 38 - (-75)"
+        }
+      }
+    },
+    {
+      "min": 76,
+      "max": 80,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Blow to your foe's shield arm destroys it. If no shield, the arm breaks.",
+            "es": "Golpe en el brazo del escudo de tu enemigo que lo destroza. Si no tiene escudo le rompe  el brazo."
+          },
+          "textGore": {
+            "en": "You destroy his shield arm along with the shield. If he had no shield, you've turned his arm into an accordion of broken bones. The crunching is music to your ears.",
+            "es": "Le destrozas el brazo del escudo junto con el escudo. Si no tenía escudo, le has convertido el brazo en un acordeón de huesos rotos. El crujido es música para tus oídos."
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Blow to the shield arm breaks the wrist, leaving the hand useless. He drops the shield.",
+            "es": "Golpe en el brazo del escudo que le rompe la  muñeca, dejando la mano inútil. Deja caer el escudo."
+          },
+          "textGore": {
+            "en": "You crush his shield arm wrist. The tiny carpal bones pop like popcorn under your weapon. The hand dangles uselessly while the shield crashes to the ground.",
+            "es": "Le trituras la muñeca del brazo del escudo. Los huesecillos del carpo estallan como palomitas de maíz bajo tu arma. La mano queda colgando, inútil, mientras el escudo cae con estrépito."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 1
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Blow to the weapon arm. A metal piece of armor bends, leaving the arm useless until that piece is removed.",
+            "es": "Golpe en el brazo del arma. Un trozo metálico de la proteccién se dobla dejando el brazo inútil hasta que se retire ese trozo de armadura."
+          },
+          "textGore": {
+            "en": "You crush his weapon arm against his own armor. The metal bends, trapping the arm in a cage of pain. He won't move it until someone pries that scrap off him.",
+            "es": "Le aplastas el brazo del arma contra su propia armadura. El metal se dobla, atrapando el brazo en una jaula de dolor. No podrá moverlo hasta que alguien le saque esa chatarra."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "penalty": {
+              "value": 50
+            }
+          },
+          "notation": "+9PV - - (-50)"
+        },
+        "D": {
+          "text": {
+            "en": "The impact breaks the weapon arm, hurling your foe's weapon 5 feet away. The arm is useless. Tendon damage.",
+            "es": "El impacto rompe el brazo del arma, lanzando el arma de tu enemigo a 1,5 metros. El brazo queda inútil. Daño en los tendones."
+          },
+          "textGore": {
+            "en": "You snap his weapon arm in half. The weapon flies 1.5 meters. The arm bends at a revolting angle, the bone pressing against the skin like a tent pole of flesh.",
+            "es": "Le partes el brazo del arma por la mitad. El arma sale volando 1,5 metros. El brazo queda doblado en un ángulo repugnante, con el hueso marcando bajo la piel como una tienda de campaña de carne."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          },
+          "notation": "+8PV -"
+        },
+        "E": {
+          "text": {
+            "en": "You twist your foe's arm and elbow as if it were rope. The joint is destroyed and the arm useless. He should have stayed in bed.",
+            "es": "Das lavuelta al brazo y codo de tu enemigo como fuese de cuerda. La articulacidn queda destrozada y el brazo inútil. El enemigo debería haberse quedado en la cama."
+          },
+          "textGore": {
+            "en": "You twist his arm and elbow as if they were made of clay. The joints burst in a symphony of wet crunches. The arm looks like a twisted churro of flesh and bone. He should have stayed in bed.",
+            "es": "Le retuerces el brazo y el codo como si fuesen de plastilina. Las articulaciones estallan en una sinfonía de crujidos húmedos. El brazo queda como un churro retorcido de carne y hueso. Debería haberse quedado en la cama."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          },
+          "notation": "+9PV - 2828)"
+        }
+      }
+    },
+    {
+      "min": 81,
+      "max": 85,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Blow to your foe's side sends him 5 feet to your right.",
+            "es": "Golpe en el costado de tu enemigo que lo envia a 1,5 metros a tu derecha."
+          },
+          "textGore": {
+            "en": "You send him flying 1.5 meters to your right with a blow to the flank. He lands with a wet sound and lies there, trying to remember his own name.",
+            "es": "Le mandas volando 1,5 metros a tu derecha con un golpe en el costado. Aterriza con un sonido húmedo y queda ahí tirado, intentando recordar su nombre."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": 20
+            }
+          },
+          "notation": "+10PV - 268 -"
+        },
+        "B": {
+          "text": {
+            "en": "The blow resounds. Your foe's ribs fracture in response. That hurts.",
+            "es": "El golpe resuena. Las costillas de tu enemigo se fracturan en respuesta. Eso duele."
+          },
+          "textGore": {
+            "en": "The ribs crunch like dry branches under your weapon. The sound echoes across the battlefield. Your enemy vomits blood while clutching his destroyed flank.",
+            "es": "Las costillas crujen como ramas secas bajo tu arma. El sonido resuena en el campo de batalla. Tu enemigo vomita sangre mientras se agarra el costado destrozado."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": 25
+            }
+          },
+          "notation": "+12PV - - (-25)"
+        },
+        "C": {
+          "text": {
+            "en": "Your foe howls before the impact lands squarely. Ribs shatter.",
+            "es": "Tu enemigo aúlla antes del impacto que llega pero bien. Las costillas se rompen."
+          },
+          "textGore": {
+            "en": "Your enemy screams BEFORE the impact. He knows what's coming. And it comes hard. The ribs shatter like crackers and the fragments drive into his flesh from the inside.",
+            "es": "Tu enemigo aúlla ANTES del impacto. Sabe lo que viene. Y viene bien. Las costillas se parten como galletas y los fragmentos se clavan en la carne desde dentro."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": 40
+            }
+          },
+          "notation": "+12PV - - (40"
+        },
+        "D": {
+          "text": {
+            "en": "The impact lands on your foe's side. He crashes to the ground hard. Victory is near.",
+            "es": "El impacto aterriza en el costado de tu enemico que cae al suelo con dureza. La victoria está próxima"
+          },
+          "textGore": {
+            "en": "You cave in his flank with a devastating impact. He drops to the ground like a sack of broken bones. Victory smells like fresh blood and someone else's vomit.",
+            "es": "Le hundes el costado con un impacto devastador. Cae al suelo como un saco de huesos rotos. La victoria huele a sangre fresca y vómito ajeno."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "attackerBonus": 10
+          },
+          "notation": "+15PV_- - (+10)"
+        },
+        "E": {
+          "text": {
+            "en": "Blow to the armpit shatters ribs and destroys internal organs. Your foe dies after 3 rounds.",
+            "es": "Golpe en la axila que rompe costilla y destruye órganos internos. Tu enemigo muere pués de 3 asaltos."
+          },
+          "textGore": {
+            "en": "You crush his armpit, destroying ribs and bursting internal organs. Blood gushes from his mouth and nose. He has 3 rounds to make peace with his gods.",
+            "es": "Le aplastas la axila, destrozando costillas y reventando órganos internos. La sangre brota a borbotones por la boca y la nariz. Tiene 3 asaltos para hacer las paces con sus dioses."
+          },
+          "effects": {
+            "hits": 30,
+            "outcome": "death"
+          },
+          "notation": "+30PV"
+        }
+      }
+    },
+    {
+      "min": 86,
+      "max": 90,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You strike your foe in the lower back. Muscle and cartilage damage.",
+            "es": "Golpeas a tu enemigo en la parte baja de la espalda. Daño en músculos y cartílagos."
+          },
+          "textGore": {
+            "en": "You destroy his lower back. Muscles tear beneath the skin and cartilage turns to jelly. Every movement is an exquisite torture.",
+            "es": "Le destrozas la parte baja de la espalda. Los músculos se desgarran bajo la piel y los cartílagos se convierten en gelatina. Cada movimiento es una tortura exquisita."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": 25
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Your foe makes a mistake and pays for it. You put him on his backside with a well-placed blow. Tendons are crushed.",
+            "es": "Tu enemigo comete un fallo y paga por ello. Lo  pones de culo con un golpe bien situado. Los tendones quedan aplastados."
+          },
+          "textGore": {
+            "en": "You burst his kidneys with a precise blow. He collapses ass-first to the ground with his tendons reduced to pulp. He has a long life of pain ahead if he survives today.",
+            "es": "Le revientas los riñones con un golpe certero. Se desploma de culo al suelo con los tendones hechos papilla. Le queda una larga vida de dolor si sobrevive a hoy."
+          },
+          "effects": {
+            "stunnedRounds": 4,
+            "noParryRounds": 4
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Powerful blow sends your foe crashing onto his back. Bones break and muscles tear.",
+            "es": "Golpe poderoso que hace caer a tu enemigo de espaldas. Los huesos se rompen y los músculs se desgarran."
+          },
+          "textGore": {
+            "en": "Devastating impact that sends him flying backwards. The bones sound like a pearl necklace breaking. Muscles tear in directions that anatomy does not approve of.",
+            "es": "Impacto devastador que lo lanza de espaldas. Los huesos suenan como un collar de perlas rompiéndose. Los músculos se desgarran en direcciones que la anatomía no aprueba."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 6,
+            "penalty": {
+              "value": 50
+            }
+          },
+          "notation": "+20PV - 68 - (-50)"
+        },
+        "D": {
+          "text": {
+            "en": "Blow to the neck. If he has a neck guard, he is paralyzed from the neck down. If not, he dies in 2 rounds.",
+            "es": "Golpe en el cuello. Si tiene un protector queda paralizado de cuello para abajo. Si no, muere en 2 asaltos."
+          },
+          "textGore": {
+            "en": "You crush his neck. With a neck guard, he's paralyzed from the neck down, watching a world he can no longer touch. Without one, the trachea collapses and he drowns in his own blood in 2 rounds.",
+            "es": "Le aplastas el cuello. Con protector, queda paralizado de cuello para abajo, mirando el mundo que ya no podrá tocar. Sin protector, la tráquea colapsa y muere ahogándose en su propia sangre en 2 asaltos."
+          },
+          "effects": {
+            "hits": 25,
+            "outcome": "death"
+          },
+          "notation": "+25PV"
+        },
+        "E": {
+          "text": {
+            "en": "Blow to the neck shatters bone and severs an artery. He cannot breathe. He is incapacitated and dies of asphyxiation after 12 rounds.",
+            "es": "Golpe en et cuello que destroza el hueso y secciona una arteria. No puede respirar. Queda inactivo y se muere de asfixia después de 12 asaltos"
+          },
+          "textGore": {
+            "en": "You pulverize his neck. The bone crumbles and an artery bursts like a garden hose. Blood spurts in rhythmic jets while he gapes like a fish. He drowns in his own blood over 12 interminable rounds.",
+            "es": "Le trituras el cuello. El hueso se pulveriza y una arteria revienta como una manguera. La sangre sale a chorros rítmicos mientras boquea como un pez. Se ahoga en su propia sangre durante 12 asaltos interminables."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 91,
+      "max": 95,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You break your foe's nose.",
+            "es": "Rompes la nariz de tu enemigo."
+          },
+          "textGore": {
+            "en": "You crush his nose. The cartilage sinks with a wet 'crunch'. Blood gushes from both nostrils like twin fountains of misery.",
+            "es": "Le aplastas la nariz. El cartílago se hunde con un 'crunch' húmedo. La sangre le brota por los orificios como dos fuentes gemelas de miseria."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "ifArmored": {
+              "hits": 10,
+              "stunnedRounds": 2,
+              "noParryRounds": 2
+            }
+          },
+          "notation": "sin protecci6n en la nariz: +15PV - £8)"
+        },
+        "B": {
+          "text": {
+            "en": "Blow to the head. If unhelmed, he falls into a coma for 3 weeks.",
+            "es": "Golpe en la cabeza. Si no tiene yelmo cae en coma durante 3 semanas."
+          },
+          "textGore": {
+            "en": "You crush his skull through the helm. Without a helm, the brain swells like a balloon and he enters a 3-week coma. He might wake up. He might not. Probably not.",
+            "es": "Le aplastas el cráneo a través del yelmo. Sin yelmo, el cerebro se hincha como un globo y entra en coma 3 semanas. Puede que despierte. Puede que no. Probablemente no."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 12
+          },
+          "notation": "+20PV - 126"
+        },
+        "C": {
+          "text": {
+            "en": "Blow to the thigh. Compound fracture severs an artery. He crashes to the ground and dies in 12 rounds.",
+            "es": "Golpe en el muslo. Fractura multiple que secciona una arteria. Cae con dureza al suelo y muere en 12 asaltos."
+          },
+          "textGore": {
+            "en": "You pulverize his thigh. The femur shatters into several pieces that sever the femoral artery. Blood jets out under pressure like a crimson geyser. He falls and bleeds out in 12 rounds.",
+            "es": "Le pulverizas el muslo. El fémur se parte en varios trozos que seccionan la arteria femoral. La sangre sale a presión como un géiser carmesí. Cae y se desangra en 12 asaltos."
+          },
+          "effects": {
+            "hits": 9,
+            "outcome": "death"
+          },
+          "notation": "+9PV"
+        },
+        "D": {
+          "text": {
+            "en": "The impact lands on the shield shoulder. The arm fractures. Your foe dies from shock and hemorrhage after 9 rounds.",
+            "es": "El impacto aterriza sobre el hombro del escudo. El brazo se fractura. Tu enemigo muere del shock y de la hemorragia después de 9 asaltos. asaltos."
+          },
+          "textGore": {
+            "en": "You pulverize his shield shoulder. The arm fractures at multiple points. Bone fragments pierce veins and arteries from the inside. Dies from shock and hemorrhage in 9 rounds.",
+            "es": "Le pulverizas el hombro del escudo. El brazo se fractura en múltiples puntos. Los fragmentos de hueso perforan venas y arterias por dentro. Muere del shock y la hemorragia en 9 asaltos."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Impact to the back. A bone penetrates vital organs. Your foe falls and dies in 6 rounds.",
+            "es": "Impacto en la espalda. Un hueso penetra en órganos vitales. Tu enemigo cae y muere en 6 asaltos."
+          },
+          "textGore": {
+            "en": "You crush his back. A vertebra fragment drives into the lung like a bone dagger. He falls face down, spitting foamy blood. Dies in 6 rounds staring at the ground.",
+            "es": "Le aplastas la espalda. Un fragmento de vértebra se clava en el pulmón como una daga de hueso. Cae boca abajo, escupiendo sangre espumosa. Muere en 6 asaltos mirando al suelo."
+          },
+          "effects": {
+            "hits": 25,
+            "outcome": "death"
+          },
+          "notation": "+25PV"
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 99,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Blow to the head. If unhelmed, he dies. If helmed, he falls unconscious.",
+            "es": "Golpe en la cabeza. Si no tiene yelmo, muere. Si tiene yelmo, cae inconsciente."
+          },
+          "textGore": {
+            "en": "You crush his skull. Without a helm, bone fragments pierce the brain and he dies with his eyes rolled back. With a helm, he falls unconscious dreaming of his childhood, which will never return.",
+            "es": "Le aplastas el cráneo. Sin yelmo, los fragmentos de hueso perforan el cerebro y muere con los ojos en blanco. Con yelmo, cae inconsciente soñando con su infancia, que ya nunca volverá."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "death"
+          },
+          "notation": "+20PV 6&8"
+        },
+        "B": {
+          "text": {
+            "en": "Impact to the chest drives the sternum into the heart. Your foe collapses and dies in 6 rounds.",
+            "es": "Impacto en el pecho que envia el esternón dentro del corazón. El enemigo cae y muerte en 6 asaltos"
+          },
+          "textGore": {
+            "en": "You drive the sternum directly into the heart. The organ explodes like a ripe fruit. Your enemy falls with an expression of absolute disbelief. Dies in 6 rounds coughing up black blood.",
+            "es": "Le hundes el esternón directamente en el corazón. El órgano explota como una fruta madura. Tu enemigo cae con una expresión de absoluta incredulidad. Muere en 6 asaltos escupiendo sangre negra."
+          },
+          "effects": {
+            "attackerBonus": 20
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Blow to your foe's abdomen destroys several organs. The poor wretch dies after 6 rounds of inactivity and agony.",
+            "es": "Golpe en el abdomen de tu enemigo que desuye varios órganos. El pobre diablo muere después de 6 asaltos de inactividad y agonía."
+          },
+          "textGore": {
+            "en": "You obliterate his abdomen. Organs compress, tear, and shut down one by one. The poor bastard falls writhing, vomiting bile and blood. 6 rounds of pure agony before it's finally over.",
+            "es": "Le revientas el abdomen. Los órganos se comprimen, se desgarran y dejan de funcionar uno a uno. El pobre diablo cae retorciéndose, vomitando bilis y sangre. 6 asaltos de agonía pura antes de que por fin se acabe."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You destroy your foe's ribcage. He grabs your arm, looks into your eyes, and collapses, dying after 3 rounds.",
+            "es": "Destruyes la caja toracica de tu enemigo. Te coge el brazo, te mira a los ojos y cae, muriendo después de 3 asaltos."
+          },
+          "textGore": {
+            "en": "You crush his ribcage. The ribs fold inward like the gates of hell opening. He grabs your arm, looks into your eyes with dilated pupils, and falls. 3 more rounds and the suffering ends.",
+            "es": "Le aplastas la caja torácica. Las costillas se pliegan hacia dentro como las puertas del infierno abriéndose. Te coge del brazo, te mira a los ojos con las pupilas dilatadas, y cae. 3 asaltos más y dejará de sufrir."
+          },
+          "effects": {
+            "attackerBonus": 25,
+            "outcome": "death"
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Blow to the face. If wearing a visor, it is driven into the face causing death in 10 rounds. You still have half your round remaining.",
+            "es": "Golpe en la cara. Si lleva visor, éste se introduce en la cara causando ta muerte en 10 Asaltos. Aún te queda la mitad del asalto."
+          },
+          "textGore": {
+            "en": "You crush his face. If he's wearing a visor, the metal drives into the skull like a cookie cutter for bloody cookies. Dies in 10 rounds with his face turned into a mask of metal and flesh. You still have half a round to enjoy the show.",
+            "es": "Le aplastas la cara. Si lleva visor, el metal se introduce en el cráneo como un molde para galletas sangrientas. Muere en 10 asaltos con el rostro convertido en una máscara de metal y carne. Aún te queda media ronda para disfrutar del espectáculo."
+          },
+          "effects": {
+            "hits": 30,
+            "attackerBonus": 20,
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 100,
+      "max": 100,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You crush the jaw, sending bone fragments into the brain. Dies instantly.",
+            "es": "- Aplastas la mandibula mandando fragmentos de hueso hacia el cerebro. Muere en el acto."
+          },
+          "textGore": {
+            "en": "You crush his jaw. Bone fragments shoot into the brain like osseous shrapnel. Dies instantly with his mouth open in a macabre grin of broken teeth and blood.",
+            "es": "Le aplastas la mandíbula. Los fragmentos de hueso salen disparados hacia el cerebro como metralla ósea. Muere en el acto con la boca abierta en una sonrisa macabra de dientes rotos y sangre."
+          },
+          "effects": {
+            "hits": 50,
+            "attackerBonus": 20,
+            "outcome": "death"
+          },
+          "notation": "+50PV - (420)"
+        },
+        "B": {
+          "text": {
+            "en": "A blow that snaps the neck in two. Your foe is paralyzed from the shoulders down.",
+            "es": "Golpe que parte en dos el cuello. Tu enemigo queda paralizado de hombros hacia abajo."
+          },
+          "textGore": {
+            "en": "You snap his neck in two. The vertebrae burst like chestnuts in a fire. Paralyzed from the shoulders down, he stares at you with eyes full of pure terror while pissing himself.",
+            "es": "Le partes el cuello en dos. Las vértebras estallan como castañas en el fuego. Queda paralizado de hombros para abajo, mirándote con ojos llenos de terror puro mientras se orina encima."
+          },
+          "effects": {
+            "hits": 25,
+            "stunnedRounds": 15,
+            "outcome": "incapacitation"
+          },
+          "notation": "+25PV - 15h"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to the forehead. You destroy your foe's eyes, sending his helm flying and him spinning like a top.",
+            "es": "= Golpe en la frente. Destruyes los ojos de tu enemigo enviando su yelmo por los aires y a él Te dando vueltas como una peonza."
+          },
+          "textGore": {
+            "en": "You crush his forehead. The eyes pop out of their sockets like boiled eggs. The helm goes spinning through the air while your enemy whirls like a deranged top spraying blood everywhere.",
+            "es": "Le aplastas la frente. Los ojos le salen de las órbitas como huevos cocidos. El yelmo sale disparado girando por los aires mientras tu enemigo da vueltas como una peonza desquiciada chorreando sangre."
+          },
+          "effects": {
+            "hits": 30,
+            "stunnedRounds": 24,
+            "noParryRounds": 24,
+            "outcome": "incapacitation"
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Impact to the heart stops it cold. He dies. You consider yourself a lethal being. Well done! You are ready to exterminate anyone.",
+            "es": "Impacto en el corazón que lo detiene. Muere. Te consideras un ser mortífero. ¡Buen trabajo! Estás preparado para exterminar a quien sea."
+          },
+          "textGore": {
+            "en": "You crush his heart through the ribcage. The organ stops like a broken clock. Dies instantly with an expression of eternal surprise. You look at your hands: you are death incarnate.",
+            "es": "Le aplastas el corazón a través de la caja torácica. El órgano se detiene como un reloj roto. Muere en el acto con una expresión de sorpresa eterna. Te miras las manos: eres la muerte encarnada."
+          },
+          "effects": {
+            "hits": 25,
+            "outcome": "death"
+          },
+          "notation": "+25PV"
+        },
+        "E": {
+          "text": {
+            "en": "The blow pulverizes the hip. Your foe falls. He tries to stand. Falls again and dies in 6 rounds.",
+            "es": "El golpe que reduce a polvo la cadera. Tu enemigo cae. Intenta onerse de pie. Cae otra vez y muere en 6 asaltos"
+          },
+          "textGore": {
+            "en": "You reduce his hip to bone dust. He falls like a puppet with its strings cut. Tries to stand. The leg bends at an impossible angle. Falls again. Dies in 6 rounds crawling across the ground leaving a trail of blood, viscera, and lost dignity.",
+            "es": "Le reduces la cadera a polvo de hueso. Cae como un títere al que le han cortado los hilos. Intenta ponerse de pie. La pierna se dobla en un ángulo imposible. Cae otra vez. Muere en 6 asaltos arrastrándose por el suelo dejando un reguero de sangre, vísceras y dignidad perdida."
+          },
+          "effects": {
+            "hits": 35,
+            "stunnedRounds": 2,
+            "penalty": {
+              "value": 30,
+              "rounds": 6
+            },
+            "outcome": "death"
+          },
+          "notation": "+35PV - 208 - 6-30)"
+        }
+      }
+    }
+  ]
+}

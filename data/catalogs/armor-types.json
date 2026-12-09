@@ -1,0 +1,147 @@
+{
+  "$schema": "../../schema/catalog.schema.json",
+  "kind": "catalog",
+  "id": "armor-types",
+  "items": [
+    {
+      "id": 1,
+      "label": {
+        "en": "No Armor (Skin)",
+        "es": "Sin Armadura (Piel)"
+      }
+    },
+    {
+      "id": 2,
+      "label": {
+        "en": "Robes",
+        "es": "Ropajes"
+      }
+    },
+    {
+      "id": 3,
+      "label": {
+        "en": "Light Hide",
+        "es": "Cuero Ligero"
+      }
+    },
+    {
+      "id": 4,
+      "label": {
+        "en": "Heavy Hide",
+        "es": "Cuero Pesado"
+      }
+    },
+    {
+      "id": 5,
+      "label": {
+        "en": "Leather Jerkin",
+        "es": "Jubón de Cuero"
+      }
+    },
+    {
+      "id": 6,
+      "label": {
+        "en": "Reinforced Leather",
+        "es": "Cuero Reforzado"
+      }
+    },
+    {
+      "id": 7,
+      "label": {
+        "en": "Leather Coat",
+        "es": "Coraza de Cuero"
+      }
+    },
+    {
+      "id": 8,
+      "label": {
+        "en": "Studded Leather",
+        "es": "Cuero Tachonado"
+      }
+    },
+    {
+      "id": 9,
+      "label": {
+        "en": "Ring Mail",
+        "es": "Cota de Anillas"
+      }
+    },
+    {
+      "id": 10,
+      "label": {
+        "en": "Scale Mail",
+        "es": "Cota de Escamas"
+      }
+    },
+    {
+      "id": 11,
+      "label": {
+        "en": "Chain Mail",
+        "es": "Cota de Mallas"
+      }
+    },
+    {
+      "id": 12,
+      "label": {
+        "en": "Chain Hauberk",
+        "es": "Camisote de Mallas"
+      }
+    },
+    {
+      "id": 13,
+      "label": {
+        "en": "Metal Breastplate",
+        "es": "Peto Metálico"
+      }
+    },
+    {
+      "id": 14,
+      "label": {
+        "en": "Metal Brigandine",
+        "es": "Brigandina Metálica"
+      }
+    },
+    {
+      "id": 15,
+      "label": {
+        "en": "Half Plate",
+        "es": "Media Armadura de Placas"
+      }
+    },
+    {
+      "id": 16,
+      "label": {
+        "en": "Three-Quarter Plate",
+        "es": "Tres Cuartos de Placas"
+      }
+    },
+    {
+      "id": 17,
+      "label": {
+        "en": "Full Chain & Plate",
+        "es": "Cota y Placas Completa"
+      }
+    },
+    {
+      "id": 18,
+      "label": {
+        "en": "Full Plate",
+        "es": "Armadura Completa de Placas"
+      }
+    },
+    {
+      "id": 19,
+      "label": {
+        "en": "Full Plate & Shield",
+        "es": "Placas Completa y Escudo"
+      }
+    },
+    {
+      "id": 20,
+      "label": {
+        "en": "Full Plate & Lg Shield",
+        "es": "Placas Completa y Escudo Grande"
+      }
+    }
+  ]
+}

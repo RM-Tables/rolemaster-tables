@@ -1,0 +1,1497 @@
+{
+  "$schema": "../../../schema/result-table.schema.json",
+  "id": "4.2",
+  "slug": "martial-sweeps",
+  "kind": "critical-table",
+  "category": "physical",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "4.2"
+  },
+  "name": {
+    "es": "Artes Marciales - Barridos",
+    "en": "Martial Arts - Sweeps"
+  },
+  "columns": [
+    {
+      "id": "A",
+      "label": {
+        "en": "A",
+        "es": "A"
+      }
+    },
+    {
+      "id": "B",
+      "label": {
+        "en": "B",
+        "es": "B"
+      }
+    },
+    {
+      "id": "C",
+      "label": {
+        "en": "C",
+        "es": "C"
+      }
+    },
+    {
+      "id": "D",
+      "label": {
+        "en": "D",
+        "es": "D"
+      }
+    },
+    {
+      "id": "E",
+      "label": {
+        "en": "E",
+        "es": "E"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 1,
+      "max": 5,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Acrobatic but nothing more.",
+            "es": "Acrobático pero nada más."
+          },
+          "textGore": {
+            "es": "Acrobático. Y una mierda. Has intentado un barrido y has acabado mirando el suelo. Patético."
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Are you trying to sweep yourself? Fortunately you miss.",
+            "es": "¿Estás intentando un barrido sobre ti mismo? Por suerte fallas."
+          },
+          "textGore": {
+            "es": "Te has hecho un barrido a ti mismo, campeón. Ni el maestro de artes marciales más borracho del mundo haría algo así."
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Clever strike that exposes the care label and washing instructions on your foe's garments.",
+            "es": "Golpe astuto que expone la etiqueta y las instrucciones de lavado de las ropas de tu enemigo."
+          },
+          "textGore": {
+            "es": "Le has arrancado la etiqueta de la ropa. Brutal. Seguro que tiembla. O se ríe. Definitivamente se ríe."
+          },
+          "effects": {
+            "hits": 1
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You have forgotten you are a martial arts adept and attacked like a rank 1 novice.",
+            "es": "Has olvidado que eres un adepto de las artes marciales y has atacado como un adepto de rango 1."
+          },
+          "textGore": {
+            "es": "Adepto de rango 1 hubiera hecho lo mismo con los ojos cerrados. Reconsidera tu carrera."
+          },
+          "effects": {
+            "hits": 2
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Your attack looks deadly but you fail in execution.",
+            "es": "Tu ataque parece mortal pero fallas en la ejecución."
+          },
+          "textGore": {
+            "es": "Parece mortal. Solo parece. Como tú: apariencias sin sustancia."
+          },
+          "effects": {
+            "hits": 3
+          }
+        }
+      }
+    },
+    {
+      "min": 6,
+      "max": 10,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You rip your trousers and lose the opportunity.",
+            "es": "Rompes tus pantalones y pierdes la oportunidad."
+          },
+          "textGore": {
+            "es": "Te has roto los pantalones y has perdido la oportunidad. Glorioso. Enmarcable."
+          },
+          "effects": {
+            "hits": 1
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Your attack is less than a feeble grapple attempt.",
+            "es": "Tu ataque es menos que una intento vano de agarre."
+          },
+          "textGore": {
+            "es": "Eso no era un barrido, era un abrazo fallido. Dedícate a otra cosa."
+          },
+          "effects": {
+            "hits": 1
+          }
+        },
+        "C": {
+          "text": {
+            "en": "You end up throwing a punch after missing the sweep.",
+            "es": "Acabas dando un puñetazo después de fallar el barrido."
+          },
+          "textGore": {
+            "es": "Acabas dando un puñetazo de consolación después de fallar el barrido. Ni el puñetazo mola."
+          },
+          "effects": {
+            "hits": 2
+          }
+        },
+        "D": {
+          "text": {
+            "en": "It looks as if you are practicing. Your foe is unimpressed.",
+            "es": "Parece como si te estuvieses entrenando. Tu enemigo está serio."
+          },
+          "textGore": {
+            "es": "Parece entrenamiento. Para él. Tú eres su saco de prácticas gratis."
+          },
+          "effects": {
+            "hits": 2
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Knee strike to the thigh that unbalances your foe. You have initiative.",
+            "es": "Golpe de rodilla contra el muslo que desequilibra a tu enemigo. Tienes la iniciativa."
+          },
+          "textGore": {
+            "es": "Rodillazo en el muslo que funciona. Anótalo, porque hoy es lo mejor que vas a hacer."
+          },
+          "effects": {
+            "hits": 4
+          }
+        }
+      }
+    },
+    {
+      "min": 11,
+      "max": 15,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You gain a better position and initiative next round.",
+            "es": "Obtienes una posición mejor y la iniciativa del próximo asalto."
+          },
+          "textGore": {
+            "es": "Mejor posición. Fantástico. Sigues sin haberle hecho nada pero al menos estás bien colocado."
+          },
+          "effects": {
+            "hits": 1
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Your attack is deflected but you gain initiative next round.",
+            "es": "Tu ataque es desviado pero obtienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "es": "Tu ataque falla pero obtienes la iniciativa. Lo cual es lo único que has obtenido hoy."
+          },
+          "effects": {
+            "hits": 3
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Your physical prowess greatly surprises your foe. He responds slowly. You have initiative.",
+            "es": "Tu forma física sorprende a tu enemigo sobremanera. Responde con lentitud. Tienes la iniciativa."
+          },
+          "textGore": {
+            "es": "Tu forma física le sorprende. A ti también te sorprende que eso haya funcionado."
+          },
+          "effects": {
+            "attackerBonus": 20
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Your foe backs away slightly from your advance and adopts a defensive posture.",
+            "es": "Tu enemigo se aleja un poco ante tu envite y adopta cierta posición defensiva."
+          },
+          "textGore": {
+            "es": "Se aleja un poco. Un paso. Eso es todo lo que has conseguido. Un. Paso."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 1
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You grab clothing that tears away. You lose the chance for a good throw.",
+            "es": "Realizas una presa contra una ropa que se desgarra. Pierdes la oportunidad de realizar un buen lanzamiento."
+          },
+          "textGore": {
+            "es": "La ropa se desgarra y pierdes el lanzamiento. Enhorabuena, has destruido su vestuario sin hacer daño."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "attackerBonus": 10
+          }
+        }
+      }
+    },
+    {
+      "min": 16,
+      "max": 20,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your attack drives your foe to seek shelter behind his weapon.",
+            "es": "Tu ataque hace que tu enemigo busque refugio detrás de su arma."
+          },
+          "textGore": {
+            "es": "Se esconde detrás del arma. De ti. Un maestro de artes marciales le hace esconderse detrás del arma. Genial."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 1
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Your foe is dazzled by your physical prowess. He tries to avoid your rush.",
+            "es": "Tu enemigo está deslumbrado con tu forma física. Intenta evitar tu arremetida."
+          },
+          "textGore": {
+            "es": "Debe parar con -10. Empieza a parecer que sabes lo que haces. Empieza."
+          },
+          "effects": {
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -10,
+              "rounds": 1
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Your foe pushes you back clearly as he retreats. He loses his balance in the process.",
+            "es": "Tu enemigo retrocede empujándote con claridad. Se desequilibra en el proceso."
+          },
+          "textGore": {
+            "es": "Retrocede, se desequilibra, -20 mientras para. Ya vamos cogiendo el ritmo."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -20,
+              "rounds": 1
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Your attack causes your foe to strike himself lightly. You are pleased with the result.",
+            "es": "Tu ataque provoca que tu enemigo se golpee a sí mismo ligeramente. Te agrada el resultado."
+          },
+          "textGore": {
+            "es": "Se golpea a sí mismo. Ni siquiera has tenido que hacer el trabajo tú solo. Eficiente."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 1
+          }
+        },
+        "E": {
+          "text": {
+            "en": "A short blow and a forceful punch clear the way for you to continue attacking.",
+            "es": "Un golpe corto y un puñetazo con fuerza te dejan el camino libre para poder seguir atacando."
+          },
+          "textGore": {
+            "es": "Aturdido y sin poder parar. Dos efectos de un solo golpe. Vox Machina aprobaría esto."
+          },
+          "effects": {
+            "hits": 2,
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          }
+        }
+      }
+    },
+    {
+      "min": 21,
+      "max": 35,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe leaps backward from your attempts. He needs some time to recover.",
+            "es": "Tu enemigo salta hacia atrás ante tus intentos. Necesita cierto tiempo para recuperarse."
+          },
+          "textGore": {
+            "es": "Salta hacia atrás con -10 mientras para. Empieza a respetar tu barrido. Tarde, pero empieza."
+          },
+          "effects": {
+            "hits": 2,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -10,
+              "rounds": 1
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "You nearly grapple and kick him. Your foe escapes and keeps you at bay.",
+            "es": "Casi logras apresarle y darle una patada. Tu enemigo escapa y te mantiene a raya."
+          },
+          "textGore": {
+            "es": "Escapa pero con -20 mientras para. Se va pero se va jodido. Eso cuenta."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -20,
+              "rounds": 1
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "A strike is not a sweep. Your foe sways momentarily then recovers.",
+            "es": "Un golpe no es un barrido. Tu enemigo se balancea un momento para luego recuperarse."
+          },
+          "textGore": {
+            "es": "Se balancea y se aturde. Clásico barrido de nivel medio. Sin florituras, sin dramas."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 1
+          }
+        },
+        "D": {
+          "text": {
+            "en": "The sweep nearly takes your foe off his feet. He drops to one knee but struggles to rise fully.",
+            "es": "El barrido casi hace perder pie a tu enemigo. Se deja caer sobre una rodilla, pero lucha por levantarse del todo."
+          },
+          "textGore": {
+            "es": "Aturdido y sin poder parar. Está de rodillas y confundido. Así se hace."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 1,
+            "noParryRounds": 1
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Sweep. Your foe takes a while to recover his balance. You recover and prepare for another opportunity.",
+            "es": "Barrido. Tu enemigo tarda un rato en recuperar el equilibrio. Te recuperas te preparas para otra oportunidad."
+          },
+          "textGore": {
+            "es": "Aturdido dos asaltos. Tómate tu tiempo, no va a ningún lado."
+          },
+          "effects": {
+            "stunnedRounds": 2
+          }
+        }
+      }
+    },
+    {
+      "min": 36,
+      "max": 45,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your sweep is little more than a light kick. Your foe steps back one pace.",
+            "es": "Tu barrido es poco menos que una ligera patada. Tu enemigo retrocede un paso."
+          },
+          "textGore": {
+            "es": "Retrocede con -20 mientras para. Un paso hacia la humillación total. Vamos bien."
+          },
+          "effects": {
+            "hits": 3,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -20,
+              "rounds": 1
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "The sweep bruises your foe's leg. He limps noticeably.",
+            "es": "El barrido magulla la pierna de tu enemigo, que cojea claramente."
+          },
+          "textGore": {
+            "es": "Cojea claramente con -25 durante tres asaltos. La pierna ya no le obedece. Pobre."
+          },
+          "effects": {
+            "hits": 4,
+            "penalty": {
+              "value": -25,
+              "rounds": 3
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Sweep. Your foe tries to avoid your rush but does not fully succeed. Bruises on the leg. You have initiative.",
+            "es": "Barrido. Tu enemigo sale para evitar tu arremetida pero no lo consigue del todo. Magulladuras en la pierna. Tienes la iniciativa."
+          },
+          "textGore": {
+            "es": "Magulladuras y -10 permanente. No cae pero recordará este barrido cada vez que llueva."
+          },
+          "effects": {
+            "penalty": {
+              "value": -10
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "The sweep strikes the calf. Your foe does not fall but has a nasty bruise. It hurts.",
+            "es": "El barrido golpea en la pantorrilla. Tu enemigo no cae pero tiene una bonita magulladura. Duele."
+          },
+          "textGore": {
+            "es": "-20 permanente en la pantorrilla. Pequeño pero para siempre. Como una buena cicatriz."
+          },
+          "effects": {
+            "hits": 5,
+            "penalty": {
+              "value": -20
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "The sweep forces your foe to drop to one knee. He frees himself and rises painfully. You intended to bruise him and you have succeeded.",
+            "es": "El barrido hace que tu enemigo tenga que apoyarse en una rodilla. Se libera y se pone en pie con dolor. Has intentado un golpe para provocar una magulladura y lo has conseguido."
+          },
+          "textGore": {
+            "es": "De rodillas con -20 permanente. Ahí está. Esa es la postura que buscabas."
+          },
+          "effects": {
+            "hits": 5,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -20
+            }
+          }
+        }
+      }
+    },
+    {
+      "min": 46,
+      "max": 50,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe leaps at your advance. He strikes you in defense.",
+            "es": "Tu enemigo salta ante tu envite. Te golpea en defensa."
+          },
+          "textGore": {
+            "es": "Te golpea en defensa pero con -25 mientras para. Hasta su contraataque le cuesta."
+          },
+          "effects": {
+            "hits": 4,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -25,
+              "rounds": 1
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Your sweep pushes your foe onto his side. He recovers in an instant.",
+            "es": "Tu barrido empuja a tu enemigo sobre su costado. Se recupera en un santiamén."
+          },
+          "textGore": {
+            "es": "Se recupera rápido pero aturdido un momento. Suficiente para lo que necesitas."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Sweep that does not topple your foe. You seek a better position while your opponent recovers.",
+            "es": "Barrido que no hace caer a tu enemigo. Intentas buscar una posición mejor mientras tu oponente se recupera."
+          },
+          "textGore": {
+            "es": "Aturdido dos asaltos. Dos asaltos enteros para hacer lo que quieras. No los desperdicies."
+          },
+          "effects": {
+            "hits": 4,
+            "stunnedRounds": 2
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Your foe's foot gives way. He recovers admirably but not completely.",
+            "es": "El pie de tu enemigo deja de sostenerse. Consigue recuperarse admirablemente pero no del todo."
+          },
+          "textGore": {
+            "es": "Aturdido y debe parar. La pierna no le aguanta. El orgullo tampoco."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1,
+            "mustParryRounds": 1
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You nearly disarm your foe. He crouches to recover his weapon. You have the advantage. Finish him.",
+            "es": "Casi desarmas a tu enemigo. Se agacha para recuperar su arma. Tienes ventaja. Acaba con él."
+          },
+          "textGore": {
+            "es": "Aturdido, sin poder parar, desarmado en cuclillas. Homelander sonreiría ante esto."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          }
+        }
+      }
+    },
+    {
+      "min": 51,
+      "max": 55,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe must retreat 1 meter to avoid your sweep.",
+            "es": "Tu enemigo debe retroceder 1 metros para evitar tu barrido."
+          },
+          "textGore": {
+            "es": "Debe retroceder con -30 mientras para. Cada paso hacia atrás es una victoria tuya."
+          },
+          "effects": {
+            "hits": 5,
+            "mustParryRounds": 1,
+            "penalty": {
+              "value": -30,
+              "rounds": 1
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "The throw knocks the wind out of your foe. You fail to render him unconscious.",
+            "es": "El lanzamiento deja sin respiración a tu enemigo. No logras dejarlo inconsciente."
+          },
+          "textGore": {
+            "es": "Sin respiración y aturdido. No inconsciente, pero lo suficientemente cerca."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 1
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Solid hold that trips your foe. Your next move fails, but who is perfect?",
+            "es": "Presa estable que hace tropezar a tu enemigo. Tu siguiente movimiento falla pero, ¿quién es perfecto?"
+          },
+          "textGore": {
+            "es": "Aturdido dos asaltos. Tu siguiente movimiento falla, sí, pero él está en el suelo."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 2
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You intervene and manage to grapple your foe. The impact breaks some ribs, though you fail to bring him down as planned.",
+            "es": "Intervienes y consigues apresar a tu enemigo. El impacto rompe algunas costillas, aunque no consigues lanzarlo al suelo como tenías planeado."
+          },
+          "textGore": {
+            "es": "Aturdido con costillas rotas y -20 permanente. Eso ya no se cura del todo."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 1,
+            "penalty": {
+              "value": -20
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You send your foe stumbling 1.5 meters in the direction you choose. He does not fall but looks as though he wants to.",
+            "es": "Haces tropezar a tu enemigo durante 1,5 metros en la dirección que desees. No llega a caer pero parece como si quisiera hacerlo."
+          },
+          "textGore": {
+            "es": "Aturdido tres asaltos enteros. Tres. Asaltos. Puedes hacerle el menú completo."
+          },
+          "effects": {
+            "stunnedRounds": 3
+          }
+        }
+      }
+    },
+    {
+      "min": 56,
+      "max": 60,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You attempt to throw your foe but he breaks free. He remains off balance.",
+            "es": "Intentas lanzar a tu enemigo, pero se libera. Queda desequilibrado."
+          },
+          "textGore": {
+            "es": "Aturdido y desequilibrado. No es el lanzamiento que querías pero funciona."
+          },
+          "effects": {
+            "hits": 6,
+            "stunnedRounds": 1
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Hold on the weapon hand that dislocates a finger. Your foe manages to keep his weapon in place.",
+            "es": "Presa en la mano del arma que disloca un dedo. Tu enemigo consigue mantener el arma en su lugar."
+          },
+          "textGore": {
+            "es": "Dedo dislocado, aturdido, -10 permanente. Pequeño pero el dedo duele una barbaridad."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "penalty": {
+              "value": -10
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Your attack lowers your foe's guard. You find an opening to strike.",
+            "es": "Tu ataque hace bajar la guardia de tu enemigo. Encuentras un punto por el que atacar."
+          },
+          "textGore": {
+            "es": "Le bajas la guardia y tienes ventaja táctica. El campo está abierto, no seas idiota."
+          },
+          "effects": {
+            "attackerBonus": 20
+          }
+        },
+        "D": {
+          "text": {
+            "en": "The sweep nearly topples your foe. He drops his guard trying not to fall.",
+            "es": "El barrido casi derriba a tu enemigo. Tu enemigo baja la guardia intentando no caer."
+          },
+          "textGore": {
+            "es": "Aturdido y sin poder parar. La guardia abajo, el cuerpo expuesto. Es tu momento."
+          },
+          "effects": {
+            "hits": 7,
+            "noParryRounds": 1
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Your sweep is effective as your foe staggers. Why he does not fall remains a mystery.",
+            "es": "Tu barrido es efectivo ya que tu enemigo se tambalea. El porqué no llega a caer es un misterio."
+          },
+          "textGore": {
+            "es": "Aturdido tres asaltos. Se tambalea como un borracho. ¿Qué estás esperando?"
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 3
+          }
+        }
+      }
+    },
+    {
+      "min": 61,
+      "max": 65,
+      "results": {
+        "A": {
+          "text": {
+            "en": "You manage to bring your foe down but he rises quickly. Your killing blow misses.",
+            "es": "Logras hacer caer a tu enemigo pero se levanta con rapidez. Tu golpe mortal falla."
+          },
+          "textGore": {
+            "es": "Cae pero se levanta rápido. Aturdido un momento. La próxima vez que caiga no se levanta."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 1
+          }
+        },
+        "B": {
+          "text": {
+            "en": "You seize your foe's weapon arm, stretching and wrenching it violently. He breaks free but is badly bruised.",
+            "es": "Haces presa en el brazo del arma de tu enemigo, estirándolo y volteándolo bruscamente. Tu enemigo se libera aunque queda muy magullado."
+          },
+          "textGore": {
+            "es": "Aturdido con -20 permanente en el brazo. Ese brazo ya no será lo mismo."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1,
+            "penalty": {
+              "value": -20
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Your sweep ends with an arm-pull throw attempt. He is disarmed. However, his arm remains in its socket.",
+            "es": "Tu barrido acaba con un intento de lanzar a tu enemigo estirando del brazo. Queda desarmado. Sin embargo, su brazo sigue en su sitio."
+          },
+          "textGore": {
+            "es": "Desarmado y aturdido. Sin arma, sin opciones, con cara de no entender qué ha pasado."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 1
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You attempt a throw. Your foe evades it but you snatch his weapon as he blocks with it.",
+            "es": "Intentas un lanzamiento. Tu enemigo logra evitarlo pero logras robarle el arma cuando te bloquea con ella."
+          },
+          "textGore": {
+            "es": "Le robas el arma mientras intenta bloquearte. Aturdido dos asaltos. Eficiencia pura."
+          },
+          "effects": {
+            "stunnedRounds": 2
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Excellent throw that sends your foe to the ground on his weapon arm, disarming him. He must roll over to rise. This will be entertaining.",
+            "es": "Excelente lanzamiento que envía a tu enemigo al suelo sobre el brazo del arma, quedando desarmado. Debe rodar sobre sí mismo para levantarse. Esto será divertido."
+          },
+          "textGore": {
+            "es": "Al suelo, desarmado, aturdido tres asaltos. Rodando en el barro. Esto ya es arte."
+          },
+          "effects": {
+            "stunnedRounds": 3
+          }
+        }
+      }
+    },
+    {
+      "min": 66,
+      "max": 66,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The throw dislocates your foe's shield arm shoulder. He does not fall but his shoulder aches badly.",
+            "es": "El lanzamiento disloca el hombro del brazo del escudo de tu enemigo. No llega a caer pero su hombro está dolorido."
+          },
+          "textGore": {
+            "es": "Hombro dislocado, aturdido y sin poder parar tres asaltos, -50 permanente. El hombro ya no gira bien. Para siempre."
+          },
+          "effects": {
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": -50
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Ingenious throw. You send your foe spinning. He is disarmed and immobilized.",
+            "es": "Ingeniosa proyección. Tienes a tu enemigo dando vueltas sobre sí mismo. Queda desarmado e inmovilizado."
+          },
+          "textGore": {
+            "es": "Da vueltas, queda desarmado e inmovilizado. Parece un trompo humano. Un trompo indefenso."
+          },
+          "effects": {
+            "hits": 9
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Shin strike that sweeps your foe's legs upward. He crashes down on both knees. Both shatter. He collapses helpless.",
+            "es": "Impacto en las espinillas que barre las piernas de tu enemigo hacia arriba. Tu enemigo cae sobre sus rodillas. Ambas se rompen. Cae indefenso."
+          },
+          "textGore": {
+            "es": "Rodillas rotas, aturdido seis asaltos, sin poder parar, -80 permanente. Cae como un árbol talado. Espectacular."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 6,
+            "noParryRounds": 6,
+            "penalty": {
+              "value": -80
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You use your body to lift your foe and hurl him to the ground. He strikes headfirst. If helmed, he is stunned and out of combat. If not, he is paralyzed from the waist down.",
+            "es": "Usas tu cuerpo para levantar a tu enemigo y lanzarlo contra el suelo. Golpea primero con su cabeza. Si tiene yelmo, queda fuera de combate. Si no, queda paralizado de cintura hacia abajo."
+          },
+          "textGore": {
+            "es": "Cabeza contra el suelo, aturdido cuatro, sin poder parar, -90 permanente. Con yelmo queda fuera. Sin yelmo queda paralítico. El yelmo es su mejor amigo hoy."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 4,
+            "noParryRounds": 4,
+            "penalty": {
+              "value": -90
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Perfect throw that sends your foe flying over your shoulder. He lands as you wish, within 3 meters. He dies on impact if you desire. Otherwise, he falls unconscious.",
+            "es": "Lanzamiento perfecto que hace volar a tu enemigo por encima de tu hombro. Cae como tu quieres que lo haga, a menos de 3 metros. Si lo deseas muere ante el impacto. Si no, cae inconsciente."
+          },
+          "textGore": {
+            "es": "Vuela por encima de tu hombro y muere. O cae inconsciente. Tú decides. Eso es poder."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 67,
+      "max": 70,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Hard hit, but little more than a throw attempt. Your foe is left off balance.",
+            "es": "Con dureza, pero poco más que un intento de lanzamiento. Tu enemigo queda desequilibrado."
+          },
+          "textGore": {
+            "es": "Al suelo, aturdido dos asaltos. No es glamuroso pero funciona. Como Butcher: sin elegancia, con resultados."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 2
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Powerful throw. Your foe ends up behind you, confused. You have initiative for 6 rounds.",
+            "es": "Potente lanzamiento. Tu enemigo queda detrás de ti, confundido. Tienes la iniciativa durante 6 asaltos."
+          },
+          "textGore": {
+            "es": "Potente lanzamiento, queda detrás de ti confundido. Ni siquiera sabe dónde estás. Perfecto."
+          },
+          "effects": {
+            "hits": 8
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Glancing kick to your foe's face. As you bring it down you strike his side. He staggers back 1.5 meters trying to recover.",
+            "es": "Patada de refilón a la cara de tu enemigo. Al bajarla golpeas en el costado. Retrocede 1,5 metros intentando recuperarse."
+          },
+          "textGore": {
+            "es": "Aturdido dos asaltos con -10 permanente. La cara golpea el costado. La costilla le recordará este día."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "penalty": {
+              "value": -10
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You make it look easy. You throw your foe to the ground, shattering his collarbone. The arm fractures and is useless.",
+            "es": "Haces que parezca fácil. Lanzas a tu enemigo al suelo rompiéndose la clavícula. El brazo se fractura y queda inútil."
+          },
+          "textGore": {
+            "es": "Clavícula rota, aturdido, -20 permanente. El brazo ya no levanta bien. Permanente."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 2,
+            "penalty": {
+              "value": -20
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "He lands on his shield arm. If he has a shield it breaks. If not, the arm fractures and is useless.",
+            "es": "Aterriza sobre el brazo del escudo. Si tiene escudo se rompe. Si no se fractura el brazo y queda inútil."
+          },
+          "textGore": {
+            "es": "Con escudo se rompe el escudo. Sin escudo se rompe el brazo. De cualquier forma algo se rompe. Satisfactorio."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -20
+            },
+            "ifArmored": {
+              "hits": 20,
+              "stunnedRounds": 2,
+              "noParryRounds": 2,
+              "penalty": {
+                "value": -20
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "min": 71,
+      "max": 75,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The fall bruises your foe's thigh. He rises to his feet immediately.",
+            "es": "La caída magulla el muslo de tu enemigo. Se levanta sobre sus pies inmediatamente."
+          },
+          "textGore": {
+            "es": "Aturdido, sin poder parar, -5 permanente. Se levanta pero renqueando. Siempre renqueando ya."
+          },
+          "effects": {
+            "hits": 2,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -5
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "The fall tears ligaments in your foe's leg. He rises with difficulty.",
+            "es": "La caída provoca desgarros en los ligamentos de la pierna de tu enemigo. Se levanta con dificultad."
+          },
+          "textGore": {
+            "es": "Ligamentos desgarrados, aturdido, -10 permanente. La pierna le falla en los momentos importantes. Para siempre."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 1,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -10
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "You bring your foe to the ground and pin his leg, forcing it to strike the floor. A muscle tears as he tries to free himself.",
+            "es": "Haces caer a tu enemigo al suelo y le inmovilizas la pierna intentando que golpee el suelo. Se desgarra un músculo en un intento de liberarse."
+          },
+          "textGore": {
+            "es": "Aturdido, sin poder parar, -25 permanente. El músculo sajado no regenera bien. Le acompañará."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -25
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You help your foe slam into the ground hard. Leg fracture. He rolls away from you to free the broken leg.",
+            "es": "Ayudas a tu enemigo a golpear el suelo con dureza. Fractura en la pierna. Rueda lejos de ti para liberar la pierna rota."
+          },
+          "textGore": {
+            "es": "Fractura en la pierna, aturdido, sin poder parar, -30 permanente. Rueda lejos. La pierna rota no le permite seguir."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -30
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You knock your foe down; he falls and breaks his hip. You exploit that spot to press your advantage.",
+            "es": "Derriba a tu enemigo, que cae y se rompe la cadera. Te cebas sobre ese sitio para conseguir ventaja."
+          },
+          "textGore": {
+            "es": "Cadera rota, aturdido, sin poder parar, -40 permanente. La cadera ya no articula bien. Nunca más."
+          },
+          "effects": {
+            "hits": 2,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -40
+            }
+          }
+        }
+      }
+    },
+    {
+      "min": 76,
+      "max": 80,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe lands on his shield side. If he has a shield it breaks. If not, his arm is dislocated.",
+            "es": "Tu enemigo cae sobre el costado del escudo. Si tiene escudo se rompe. Si no, se disloca el brazo."
+          },
+          "textGore": {
+            "es": "Cae de costado, aturdido, -10 permanente. El escudo se rompe o el brazo se disloca. Cualquiera de los dos va bien."
+          },
+          "effects": {
+            "hits": 2,
+            "stunnedRounds": 2,
+            "penalty": {
+              "value": -10
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Your foe breaks his fall with his weapon hand. He dislocates two fingers on landing.",
+            "es": "Tu enemigo para la caída con la mano del arma. Se disloca dos dedos en el aterrizaje."
+          },
+          "textGore": {
+            "es": "Dos dedos dislocados, aturdido, -25 permanente. Los dedos suenan al doblarse mal. Ese sonido no se olvida."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "penalty": {
+              "value": -25
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "You throw your adversary to the ground and mount him. He bucks you off but lands on his weapon arm, dislocating the shoulder.",
+            "es": "Tiras al suelo a tu adversario y te pones encima de él. Se te sacude pero queda apoyado sobre su brazo del arma, dislocándole el hombro."
+          },
+          "textGore": {
+            "es": "Hombro dislocado, debe parar seis asaltos con -40 permanente. Seis asaltos inmovilizado. Haz algo útil con ellos."
+          },
+          "effects": {
+            "hits": 6,
+            "mustParryRounds": 6,
+            "penalty": {
+              "value": -40
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "You hurl your foe with deadly force. He lands on his back and fractures his weapon arm shoulder.",
+            "es": "Lanzas a tu enemigo con fuerza mortífera. Cae sobre su espalda y se fractura el hombro del arma."
+          },
+          "textGore": {
+            "es": "Hombro fracturado, aturdido, sin poder parar, -20 permanente. Cae sobre su espalda y ya no se levanta igual."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -20
+            }
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You throw your foe backward. He stumbles 3 meters before landing on his elbow. Joint shattered. The arm is useless.",
+            "es": "Lanzas a tu enemigo de espaldas. Tropieza durante 3 metros hasta que cae sobre su codo. Articulación rota. El brazo queda inútil."
+          },
+          "textGore": {
+            "es": "Codo sobre el suelo, articulación rota, aturdido cuatro, sin poder parar. El brazo queda inútil. Arquitectura humana desmontada."
+          },
+          "effects": {
+            "stunnedRounds": 4,
+            "noParryRounds": 1
+          }
+        }
+      }
+    },
+    {
+      "min": 81,
+      "max": 85,
+      "results": {
+        "A": {
+          "text": {
+            "en": "The sweep unbalances your foe, placing you in a better position for your next attack.",
+            "es": "El barrido desequilibra tu enemigo colocándote en una mejor posición para tu próximo ataque."
+          },
+          "textGore": {
+            "es": "Aturdido tres asaltos con +25 para ti. Tres asaltos libres y ventaja táctica. Homelander lo llamaría demasiado fácil."
+          },
+          "effects": {
+            "hits": 3,
+            "stunnedRounds": 3,
+            "attackerBonus": 25
+          }
+        },
+        "B": {
+          "text": {
+            "en": "The sweep sends your foe 3 meters to the side. If he wears a cloak he falls. If not, he ends up facing the wrong direction.",
+            "es": "El barrido envía a tu enemigo 3 metros hacia en lado. Si tiene capa cae. Si no, queda encarado en la dirección equivocada."
+          },
+          "textGore": {
+            "es": "Tres metros rodando, aturdido, sin poder parar. Si lleva capa cae. Si no, mira en la dirección equivocada. De cualquier forma está perdido."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          }
+        },
+        "C": {
+          "text": {
+            "en": "The sweep staggers your foe. You close to gain a better position. Your foe is unaware of his predicament.",
+            "es": "El barrido hace tambalearse a tu enemigo. Te acercas para conseguir una posición mejor. Tu enemigo no se da cuenta de la situación."
+          },
+          "textGore": {
+            "es": "Aturdido, sin poder parar, y encima con +30 para ti. No sabe dónde estás ni qué ha pasado. Tú sí."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "attackerBonus": 30
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Your flying hold lands on the weapon hand, tearing muscles and tendons in his wrist. He drops his weapon. Arm useless.",
+            "es": "Tu presa voladora aterriza sobre la mano del arma, desgarrando músculos y tendones de su muñeca. Deja caer el arma. Brazo inútil."
+          },
+          "textGore": {
+            "es": "Muñeca destrozada, brazo inútil, desarmado. No hace falta más. Ya está hecho."
+          },
+          "effects": {
+            "hits": 10
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You execute a running throw. You carry him a good 3 meters before slamming him face-first into the ground. His scream fills his mouth with dirt. You try not to laugh.",
+            "es": "Realizas un lanzamiento a la carrera. Lo cargas durante unos buenos 3 metros para caer sobre su cara. Al gritar se llena la boca de tierra. Intentas no reírte."
+          },
+          "textGore": {
+            "es": "Cara contra el suelo desde tres metros de altura, aturdido seis, sin poder parar. Al gritar traga tierra. Intentas no reírte. Fallas."
+          },
+          "effects": {
+            "hits": 5,
+            "stunnedRounds": 6,
+            "noParryRounds": 6
+          }
+        }
+      }
+    },
+    {
+      "min": 86,
+      "max": 90,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe lands on his back. He rolls over and rises. Muscles bruised. The damage is done.",
+            "es": "Tu enemigo aterriza sobre su espalda. Rueda sobre sí mismo y se levanta. Músculos magullados. El daño ya está hecho."
+          },
+          "textGore": {
+            "es": "Aturdido, sin poder parar, -20 permanente. Se levanta pero diferente. Siempre diferente ya."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -20
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Your foe crashes onto his back, realizing he is in danger. The impact tears tendons and breaks bones.",
+            "es": "Tu enemigo cae sobre su espalda, dándose cuenta que está en peligro. El impacto desgarra tendones y rompe huesos."
+          },
+          "textGore": {
+            "es": "Tendones rotos, aturdido, sin poder parar, -25 permanente. El impacto suena a algo que no debería sonar así."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -25
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "Attack against the legs; you slam your foe to the ground. He will always remember this moment. One vertebra fractured.",
+            "es": "Ataque contra las piernas; lanzas a tu enemigo contra el suelo. Siempre recordará este momento. Fractura de una vértebra."
+          },
+          "textGore": {
+            "es": "Vértebra fracturada, aturdido tres, sin poder parar, -50 permanente. Siempre lo recordará. En cada paso. Para siempre."
+          },
+          "effects": {
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": -50
+            }
+          }
+        },
+        "D": {
+          "text": {
+            "en": "The sweep brings your foe down, placing you atop him with a hold on his extended leg. You wrench your foe and may break his leg if you wish.",
+            "es": "El barrido hace caer a tu enemigo, colocándote sobre él, con una presa en la pierna estrábica. Retuerces a tu enemigo y puedes romperle la pierna si lo deseas."
+          },
+          "textGore": {
+            "es": "Aturdido dieciséis asaltos, sin poder parar seis. Dieciséis asaltos. Puedes irte a comer y volver."
+          },
+          "effects": {
+            "stunnedRounds": 16,
+            "noParryRounds": 6
+          }
+        },
+        "E": {
+          "text": {
+            "en": "The throw sends your foe flying into an available object within 3 meters. Both are knocked out of combat and stunned.",
+            "es": "El lanzamiento manda volando a tu enemigo contra un objeto disponible a menos de 3 metros. Ambos quedan fuera de combate y aturdidos."
+          },
+          "textGore": {
+            "es": "Contra un objeto sólido, aturdido tres, sin poder parar. Ambos aturdidos. Pero tú te recuperas antes. Siempre."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 3,
+            "noParryRounds": 3
+          }
+        }
+      }
+    },
+    {
+      "min": 91,
+      "max": 95,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Your foe breaks his nose against an object he carries as you hurl him through the air. He is knocked down and left dazed.",
+            "es": "Tu enemigo se rompe la nariz contra un objeto que lleva cuando lo lanzas por los aires. Es derribado y queda confundido."
+          },
+          "textGore": {
+            "es": "Nariz rota contra su propio equipo, aturdido, sin poder parar, -25 permanente. La nariz ya no es simétrica."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -25
+            }
+          }
+        },
+        "B": {
+          "text": {
+            "en": "The fall breaks ribs and disarms your foe. He tumbles away. He tries to rise facing the wrong direction.",
+            "es": "La caída rompe costillas y deja desarmado a tu enemigo. Cae rodando. Intenta levantarse en la dirección equivocada."
+          },
+          "textGore": {
+            "es": "Costillas rotas, aturdido doce, sin poder parar doce, -30 permanente. Doce asaltos. Completamente a tu merced."
+          },
+          "effects": {
+            "stunnedRounds": 12,
+            "noParryRounds": 12,
+            "penalty": {
+              "value": -30
+            }
+          }
+        },
+        "C": {
+          "text": {
+            "en": "The sweep brings your foe down, placing you atop him with a hold on his outstretched leg. You wrench your foe and may break his leg if you wish.",
+            "es": "El barrido hace caer a tu enemigo, colocándote sobre él, con una presa en la pierna estirada. Retuerces a tu enemigo y puedes romperle la pierna si lo deseas."
+          },
+          "textGore": {
+            "es": "Pierna retorcida, aturdido quince, sin poder parar quince. Incapacitado. Quince asaltos mirando al techo preguntándose qué salió mal."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 15,
+            "noParryRounds": 15,
+            "outcome": "incapacitation"
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Your attack shatters your foe's ribs. You slam him to the ground on his stomach and drive his own fractured ribs into him. He dies after 6 rounds.",
+            "es": "Tu ataque rompe las costillas de tu enemigo. Lo lanzas al suelo sobre su estómago y lo empujas con sus propias costillas fracturadas. Muere después de 6 asaltos."
+          },
+          "textGore": {
+            "es": "Costillas propias hundiéndose hacia adentro. Incapacitado. La física trabajando en su contra."
+          },
+          "effects": {
+            "hits": 10,
+            "outcome": "incapacitation"
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Cunning spinning throw that sends your foe flying as you guide him to the ground. He falls unconscious and is disarmed.",
+            "es": "Astuto lanzamiento giratorio que hace volar a tu enemigo, mientras le ayudas a caer al suelo. Cae inconsciente y queda desarmado."
+          },
+          "textGore": {
+            "es": "Inconsciente y desarmado. Cae sin saber cómo. Sin drama. Solo el suelo y el silencio."
+          },
+          "effects": {
+            "outcome": "incapacitation"
+          }
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 99,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Excellent throw that sends your foe over his own head. If unhelmed, he is knocked unconscious.",
+            "es": "Excelente proyección que envía a tu enemigo sobre su cabeza. Si no tiene yelmo queda inconsciente."
+          },
+          "textGore": {
+            "es": "Aturdido nueve asaltos. Incapacitado. Sin yelmo queda inconsciente. Con yelmo también, básicamente."
+          },
+          "effects": {
+            "stunnedRounds": 9,
+            "outcome": "incapacitation"
+          }
+        },
+        "B": {
+          "text": {
+            "en": "With a single blow you disarm your foe, knock him unconscious, and kick his back. You are still not Bruce Lee.",
+            "es": "Con un sólo golpe desarmas a tu enemigo, lo dejas inconsciente y le pateas la espalda. Aún no eres Bruce Lee."
+          },
+          "textGore": {
+            "es": "Desarme, paliza e inconsciente. Veinte puntos de daño. Aún no eres Bruce Lee, pero casi."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "incapacitation"
+          }
+        },
+        "C": {
+          "text": {
+            "en": "You hurl your foe against any solid surface you choose. Skull fracture. If helmed, he falls into a coma. If not, he dies after 1 round.",
+            "es": "Lanzas a tu enemigo contra la superficie sólida que desees. Fractura craneal. Si tiene yelmo cae en coma. Si no tiene, muere después de 1 asalto."
+          },
+          "textGore": {
+            "es": "Fractura craneal. En coma con yelmo. Muere sin él. El yelmo es la diferencia entre coma y muerte. Interesante."
+          },
+          "effects": {
+            "outcome": "incapacitation"
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Your attack shatters your foe's ribs. You slam him to the ground on his stomach and drive his own fractured ribs into him. He dies after 6 rounds.",
+            "es": "Tu ataque rompe las costillas de tu enemigo. Lo lanzas al suelo sobre su estómago y lo empujas con sus propias costillas fracturadas. Muere después de 6 asaltos."
+          },
+          "textGore": {
+            "es": "Costillas hacia adentro, estómago hacia afuera. Muere en seis asaltos. Lento y consciente de lo que pasa."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "E": {
+          "text": {
+            "en": "You seize your foe firmly, sweep his feet, then drop your full weight onto him on the ground. The impact snaps his neck; he dies instantly.",
+            "es": "Apresas a tu enemigo con firmeza, le barres los pies y entonces te dejas caer sobre él en el suelo. El impacto le rompe el cuello; muere en el acto."
+          },
+          "textGore": {
+            "es": "Le rompes el cuello y mueres en el acto. Con +25 para ti. Hasta muerto te da ventaja. Respeto."
+          },
+          "effects": {
+            "attackerBonus": 25,
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 100,
+      "max": 100,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Exquisite throw. Your foe falls unconscious into a controlled hold. You may finish him or keep him immobile and helpless.",
+            "es": "Lanzamiento primoroso. Tu enemigo cae inconsciente en la presa controlada. Puedes acabar con él o mantenerlo inmóvil e indefenso."
+          },
+          "textGore": {
+            "es": "Inconsciente en la presa. Puedes acabar con él o guardarlo. Como un trofeo viviente."
+          },
+          "effects": {
+            "outcome": "incapacitation"
+          }
+        },
+        "B": {
+          "text": {
+            "en": "Fabulous throw that sends your foe flying. His neck snaps on impact and he dies after rolling 5 meters. All who witness this regard you as a mighty warrior.",
+            "es": "Fabuloso lanzamiento que hace volar a tu enemigo. Se rompe el cuello con el impacto y muere después de rodar 5 metros. Ante los ojos de los que te han visto hacerlo eres un poderoso guerrero."
+          },
+          "textGore": {
+            "es": "El cuello se rompe en el impacto. Muere rodando cinco metros. Los testigos no lo olvidarán. Tú tampoco."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "C": {
+          "text": {
+            "en": "You bring your foe down with your knee in his back. You shatter his spine, leaving him paralyzed from the shoulders down. You assume a stance of mortal danger.",
+            "es": "Haces caer a tu enemigo con la rodilla en su espalda. Le rompes la columna y lo dejas paralítico de hombros hacia abajo. Asumes una postura de peligro mortal."
+          },
+          "textGore": {
+            "es": "Rodilla en la espalda, columna rota, paralítico de hombros abajo. Asumes la postura de quien acaba de ganar para siempre."
+          },
+          "effects": {
+            "outcome": "incapacitation"
+          }
+        },
+        "D": {
+          "text": {
+            "en": "Your foe charges you in a desperate move. A brutal hold from below breaks his back against the ground with your throw. He is paralyzed from the neck down.",
+            "es": "Tu enemigo arremete contra ti en un movimiento desesperado. Una presa brutal desde abajo le rompe la espalda contra el suelo con tu lanzamiento. Queda paralizado de cuello hacia abajo."
+          },
+          "textGore": {
+            "es": "Usa su propio impulso contra él. La espalda contra el suelo. Paralítico de cuello abajo. Poético."
+          },
+          "effects": {
+            "outcome": "incapacitation"
+          }
+        },
+        "E": {
+          "text": {
+            "en": "Using only half the round, you hurl your foe flying against any solid surface you choose. He dies instantly from multiple wounds.",
+            "es": "Usando sólo la mitad del asalto, lanzas a tu enemigo volando contra la superficie sólida que desees. Muere en el acto debido a heridas múltiples."
+          },
+          "textGore": {
+            "es": "Medio asalto. Solo necesitas medio asalto. Muere ante la superficie sólida que eliges. Eres un arma."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        }
+      }
+    }
+  ]
+}

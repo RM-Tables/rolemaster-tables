@@ -1,0 +1,1067 @@
+{
+  "$schema": "../../../schema/result-table.schema.json",
+  "id": "15.8.1",
+  "slug": "creature-critical",
+  "kind": "critical-table",
+  "category": "large-creature-spell",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "15.8.1"
+  },
+  "name": {
+    "es": "Aciertos Críticos contra Criaturas",
+    "en": "Creature Criticals"
+  },
+  "columns": [
+    {
+      "id": "large-normal",
+      "label": {
+        "en": "Large Creatures - Normal",
+        "es": "Criaturas Grandes - Normal"
+      }
+    },
+    {
+      "id": "large-special",
+      "label": {
+        "en": "Large Creatures - Special",
+        "es": "Criaturas Grandes - Especial"
+      }
+    },
+    {
+      "id": "super-large-normal",
+      "label": {
+        "en": "Super-Large Creatures - Normal",
+        "es": "Criaturas Supergrandes - Normal"
+      }
+    },
+    {
+      "id": "super-large-special",
+      "label": {
+        "en": "Super-Large Creatures - Special",
+        "es": "Criaturas Supergrandes - Especial"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 1,
+      "max": 5,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "The spell barely tickles it.",
+            "es": "El hechizo apenas le hace cosquillas."
+          },
+          "textGore": {
+            "en": "The spell strikes and the creature... yawns. Literally. According to Aldric's studies on nerve response in greater beasts, it hasn't even registered the stimulus. Pathetic.",
+            "es": "El hechizo impacta y la criatura... bosteza. Literalmente. Según los estudios de Aldric sobre respuestas nerviosas en bestias mayores, ni siquiera ha registrado el estímulo. Patético."
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "Good impact. The creature notices.",
+            "es": "Buen impacto. La criatura lo nota."
+          },
+          "textGore": {
+            "en": "An arcane flash against the beast's hide. The creature tilts its head with curiosity, like someone watching a particularly clumsy firefly. Technically, you've got its attention. Congratulations.",
+            "es": "Un destello arcano contra la piel de la bestia. La criatura ladea la cabeza con curiosidad, como quien observa una luciérnaga particularmente torpe. Técnicamente, has conseguido su atención. Enhorabuena."
+          },
+          "effects": {
+            "hits": 5
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "The creature does not even flinch.",
+            "es": "La criatura ni se inmuta."
+          },
+          "textGore": {
+            "en": "Was that a spell or a caress? The beast is confused, not hurt. Aldric's texts mention this species uses similar stimuli during courtship. Interesting choice.",
+            "es": "¿Eso era un hechizo o una caricia? La bestia está confusa, no herida. Los textos de Aldric mencionan que esta especie usa estímulos similares durante el cortejo. Interesante elección."
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "A faint shudder runs through the beast.",
+            "es": "Un leve estremecimiento recorre a la bestia."
+          },
+          "textGore": {
+            "en": "A faint shudder runs through the beast. The arcane zoology treatises would classify this as an 'involuntary tickle response'. Not as damage.",
+            "es": "Un leve estremecimiento recorre a la bestia. Los tratados de zoología arcana clasificarían esto como 'respuesta involuntaria al cosquilleo'. No como daño."
+          },
+          "effects": {
+            "hits": 3
+          }
+        }
+      }
+    },
+    {
+      "min": 6,
+      "max": 10,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "The spell strikes but without serious consequences.",
+            "es": "El hechizo le alcanza pero sin consecuencias graves."
+          },
+          "textGore": {
+            "en": "The spell strikes squarely and the creature... scratches itself. Like a particularly ambitious mosquito bit it. Aldric's manuscripts describe higher pain thresholds in specimens of this size.",
+            "es": "El hechizo le alcanza de lleno y la criatura... se rasca. Como si le hubiera picado un mosquito particularmente ambicioso. Los manuscritos de Aldric describen umbrales de dolor más altos en especímenes de este tamaño."
+          },
+          "effects": {
+            "hits": 1
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "Accurate impact against the creature.",
+            "es": "Impacto certero contra la criatura."
+          },
+          "textGore": {
+            "en": "Accurate impact that leaves a scorched mark on the beast's hide. Fascinating: according to the compendiums, this species' dermal layer will regenerate that mark within hours. All your effort, erased by basic biology.",
+            "es": "Impacto certero que deja una marca chamuscada en la piel de la bestia. Fascinante: según los compendios, la capa dérmica de esta especie regenerará esa marca en horas. Todo tu esfuerzo, borrado por biología básica."
+          },
+          "effects": {
+            "hits": 9
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "Barely a scratch on its thick hide.",
+            "es": "Apenas un rasguño en su gruesa piel."
+          },
+          "textGore": {
+            "en": "Barely a scratch on its thick hide. The creature looks at you with what can only be described as disappointment. Aldric's bestiaries warn that this look precedes a counterattack. Good luck.",
+            "es": "Apenas un rasguño en su gruesa piel. La criatura te mira con lo que solo puede describirse como decepción. Los bestiarios de Aldric advierten que esta mirada precede al contraataque. Suerte."
+          },
+          "effects": {
+            "hits": 1
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "The spell leaves a visible mark.",
+            "es": "El hechizo deja una marca visible."
+          },
+          "textGore": {
+            "en": "The spell leaves a visible mark oozing blackish ichor. Interesting. According to the treatises, that fluid is toxic on contact. Not to the beast, of course. To you, if it gets close enough.",
+            "es": "El hechizo deja una marca visible que supura un icor negruzco. Interesante. Según los tratados, ese fluido es tóxico al contacto. No para la bestia, claro. Para ti, si se acerca lo suficiente."
+          },
+          "effects": {
+            "hits": 5
+          }
+        }
+      }
+    },
+    {
+      "min": 11,
+      "max": 20,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "The spell strikes squarely.",
+            "es": "El hechizo impacta de lleno."
+          },
+          "textGore": {
+            "en": "The spell strikes squarely and this time the creature grunts. Aldric's texts would classify that grunt as 'minor annoyance', the bestial equivalent of stepping on a pebble barefoot.",
+            "es": "El hechizo impacta de lleno y esta vez la criatura gruñe. Los textos de Aldric clasificarían ese gruñido como 'molestia menor', el equivalente bestial a pisar una piedra con el pie descalzo."
+          },
+          "effects": {
+            "hits": 3
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "Solid blow. The creature grunts.",
+            "es": "Golpe contundente. La criatura gruñe."
+          },
+          "textGore": {
+            "en": "Solid blow. The creature shakes its head and a thread of dark blood runs down its snout. According to the anatomical compendiums, you've hit a minor irrigation zone. Congratulations, you gave it a nosebleed.",
+            "es": "Golpe contundente. La criatura sacude la cabeza y un hilo de sangre oscura le recorre el morro. Según los compendios anatómicos, has alcanzado una zona de irrigación menor. Felicidades, le sangra la nariz."
+          },
+          "effects": {
+            "hits": 12
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "The creature blinks from the impact.",
+            "es": "La criatura parpadea por el impacto."
+          },
+          "textGore": {
+            "en": "The creature blinks from the impact. This species has three-layered eyelids according to Aldric. You've penetrated the first. At this rate, in three more spells you'll have caused mild ocular irritation.",
+            "es": "La criatura parpadea por el impacto. Los párpados de esta especie tienen tres capas según Aldric. Has penetrado la primera. A este ritmo, en tres hechizos más le habrás causado una ligera irritación ocular."
+          },
+          "effects": {
+            "hits": 2
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "The spell reverberates against its body.",
+            "es": "El hechizo resuena contra su cuerpo."
+          },
+          "textGore": {
+            "en": "The spell reverberates against its body and the scales at the impact point crack. A viscous, yellowish fluid seeps through the fissures. The treatises identify it as subcutaneous lymph. It smells exactly as bad as you imagine.",
+            "es": "El hechizo resuena contra su cuerpo y las escamas del punto de impacto se agrietan. Un fluido viscoso y amarillento se filtra entre las fisuras. Los tratados lo identifican como linfa subcutánea. Huele exactamente tan mal como imaginas."
+          },
+          "effects": {
+            "hits": 9
+          }
+        }
+      }
+    },
+    {
+      "min": 21,
+      "max": 30,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "Good impact. The creature staggers back.",
+            "es": "Buen impacto. La criatura retrocede."
+          },
+          "textGore": {
+            "en": "Good impact. The creature steps back leaving a trail of thick blood on the ground. According to the bestiaries, that blood has exceptional coagulating properties. It doesn't bleed, it drips. And what drips is already healing.",
+            "es": "Buen impacto. La criatura retrocede un paso y deja un rastro de sangre espesa en el suelo. Según los bestiarios, esa sangre tiene propiedades coagulantes excepcionales. No sangra, gotea. Y lo que gotea, ya está cicatrizando."
+          },
+          "effects": {
+            "hits": 5
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "The spell shakes it with force.",
+            "es": "El hechizo le sacude con fuerza."
+          },
+          "textGore": {
+            "en": "The spell shakes it with force and something cracks beneath the skin. This species' bones are of remarkable density according to Aldric. That one cracked is... academically exciting. For the beast, simply painful.",
+            "es": "El hechizo le sacude con fuerza y algo cruje bajo la piel. Los huesos de esta especie son de una densidad notable según Aldric. Que uno cruja es... académicamente emocionante. Para la bestia, simplemente doloroso."
+          },
+          "effects": {
+            "hits": 15
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "The beast begins to feel the damage.",
+            "es": "La bestia empieza a notar el daño."
+          },
+          "textGore": {
+            "en": "The beast begins to feel the damage. It licks the wound and the saliva, which according to the compendiums contains regenerative enzymes, is already sealing the open flesh. A spectacle of biological efficiency that makes your spell seem even more irrelevant.",
+            "es": "La bestia empieza a notar el daño. Se lame la herida y la saliva, que según los compendios contiene enzimas regenerativas, ya está sellando la carne abierta. Un espectáculo de eficiencia biológica que hace que tu hechizo parezca aún más irrelevante."
+          },
+          "effects": {
+            "hits": 3
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "Considerable impact. Something cracks.",
+            "es": "Impacto considerable. Algo cruje."
+          },
+          "textGore": {
+            "en": "Considerable impact. Something cracks and a section of skin peels away revealing pulsating dark red muscle beneath. Aldric's treatises describe that muscle layer as 'practically impenetrable'. Practically.",
+            "es": "Impacto considerable. Algo cruje y una sección de piel se desprende revelando músculo rojo oscuro palpitante debajo. Los tratados de Aldric describen esa capa muscular como 'prácticamente impenetrable'. Prácticamente."
+          },
+          "effects": {
+            "hits": 12
+          }
+        }
+      }
+    },
+    {
+      "min": 31,
+      "max": 40,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "Solid impact. The creature is shaken.",
+            "es": "Impacto sólido. La criatura se resiente."
+          },
+          "textGore": {
+            "en": "Solid impact. The creature is shaken and a visible crack opens in its flank. The blood that flows is so thick it barely moves, coagulating almost on contact with air. According to Aldric's texts, this species can lose liters without consequence.",
+            "es": "Impacto sólido. La criatura se resiente y una grieta visible se abre en su costado. La sangre que brota es tan espesa que apenas fluye, coagulando casi al contacto con el aire. Según los textos de Aldric, esta especie puede perder litros sin consecuencia."
+          },
+          "effects": {
+            "hits": 7
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "The spell strikes with force. It staggers back.",
+            "es": "El hechizo le golpea con fuerza. Retrocede."
+          },
+          "textGore": {
+            "en": "The spell strikes with force and the beast staggers back leaving a pool of dark blood. A chunk of scale flies off and embeds itself in the ground like a dagger. The compendiums mention shed scales don't regenerate. Real progress, finally.",
+            "es": "El hechizo le golpea con fuerza y la bestia retrocede dejando un charco de sangre oscura. Un trozo de escama sale despedido y se clava en el suelo como una daga. Los compendios mencionan que las escamas desprendidas no regeneran. Progreso real, por fin."
+          },
+          "effects": {
+            "hits": 18
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "The beast growls in pain.",
+            "es": "La bestia gruñe de dolor."
+          },
+          "textGore": {
+            "en": "The beast growls in pain and a thread of bloody drool hangs from its jaws. The lower jaw teeth have misaligned from the impact. According to Aldric, this will affect its chewing capacity. Perhaps it won't devour you whole. Perhaps.",
+            "es": "La bestia gruñe de dolor y un hilillo de baba sanguinolenta le cuelga de las fauces. Los dientes de la mandíbula inferior se han desalineado por el impacto. Según Aldric, eso afectará su capacidad de masticar. Quizás no te devore entero. Quizás."
+          },
+          "effects": {
+            "hits": 5
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "Good impact against the creature.",
+            "es": "Buen impacto contra la criatura."
+          },
+          "textGore": {
+            "en": "Good impact against the creature. The front paw claws crack and one of them dangles, held only by a bloody tendon. The tendon stretches obscenely with each movement. Fascinating from an anatomical perspective.",
+            "es": "Buen impacto contra la criatura. Las garras de la pata delantera se agrietan y una de ellas cuelga, sujeta solo por un tendón sangriento. El tendón se estira obscenamente con cada movimiento. Fascinante desde el punto de vista anatómico."
+          },
+          "effects": {
+            "hits": 15
+          }
+        }
+      }
+    },
+    {
+      "min": 41,
+      "max": 50,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "The spell deals real damage.",
+            "es": "El hechizo le hace daño real."
+          },
+          "textGore": {
+            "en": "The spell deals real damage. A deep wound opens revealing layers of tissue that Aldric's treatises had only described in theory. The muscle contracts spasmodically, exposing a glimpse of yellowish bone beneath.",
+            "es": "El hechizo le hace daño real. Una herida profunda se abre y revela capas de tejido que los tratados de Aldric solo habían descrito en teoría. El músculo se contrae espasmódicamente, exponiendo un destello de hueso amarillento debajo."
+          },
+          "effects": {
+            "hits": 10
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "Devastating impact. The creature roars.",
+            "es": "Impacto devastador. La criatura ruge."
+          },
+          "textGore": {
+            "en": "Devastating impact. The creature roars and a section of its belly opens, spilling intestinal fluid that reeks of concentrated death. Viscera peek out briefly before the abdominal muscles contract. According to the compendiums, that's a containment reflex. Temporary.",
+            "es": "Impacto devastador. La criatura ruge y una sección de su vientre se abre derramando un fluido intestinal que apesta a muerte concentrada. Las vísceras asoman brevemente antes de que los músculos abdominales se contraigan. Según los compendios, eso es un reflejo de contención. Temporal."
+          },
+          "effects": {
+            "hits": 20
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "The beast sways slightly.",
+            "es": "La bestia se tambalea levemente."
+          },
+          "textGore": {
+            "en": "The beast sways slightly and one of its hind legs gives way. The thighbone protrudes through the torn flesh, white and splintered. Aldric's bestiaries never documented an open fracture in this species. Congratulations on the academic discovery.",
+            "es": "La bestia se tambalea levemente y una de sus patas traseras cede. El hueso del muslo asoma entre la carne desgarrada, blanco y astillado. Los bestiarios de Aldric jamás documentaron una fractura abierta en esta especie. Enhorabuena por el descubrimiento académico."
+          },
+          "effects": {
+            "hits": 7
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "The spell penetrates its natural defenses.",
+            "es": "El hechizo penetra sus defensas naturales."
+          },
+          "textGore": {
+            "en": "The spell penetrates its natural defenses and blood spurts under pressure from an exposed artery. The jet reaches meters, painting the ground blackish red. The treatises mention this species' blood pressure is four times human. It shows.",
+            "es": "El hechizo penetra sus defensas naturales y la sangre brota a presión desde una arteria expuesta. El chorro alcanza metros de distancia, pintando el suelo de rojo negruzco. Los tratados mencionan que la presión arterial de esta especie es cuatro veces la humana. Se nota."
+          },
+          "effects": {
+            "hits": 18
+          }
+        }
+      }
+    },
+    {
+      "min": 51,
+      "max": 65,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "The spell strikes with brutal force.",
+            "es": "El hechizo impacta con fuerza brutal."
+          },
+          "textGore": {
+            "en": "The spell strikes with brutal force. The skin tears like old parchment and the ribs are exposed, moving with each agonized breath. Between them, organs pulsate visibly. Aldric's texts describe this species' respiratory system as 'redundant'. Let's test that theory.",
+            "es": "El hechizo impacta con fuerza brutal. La piel se desgarra como pergamino viejo y las costillas quedan expuestas, moviéndose con cada respiración agónica. Entre ellas, los órganos palpitan visibles. Los textos de Aldric describen el sistema respiratorio de esta especie como 'redundante'. Vamos a probar esa teoría."
+          },
+          "effects": {
+            "hits": 13
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "The creature roars in pain from the impact.",
+            "es": "La criatura ruge de dolor por el impacto."
+          },
+          "textGore": {
+            "en": "The creature roars in pain and the roar carries blood and fragments of lung tissue. A wound in the torso exposes the internal cavity where something pink and moist expands and contracts frantically. According to the compendiums, that's the secondary lung compensating. Fascinating to observe live.",
+            "es": "La criatura ruge de dolor y el rugido arrastra sangre y fragmentos de tejido pulmonar. Una herida en el torso expone la cavidad interna donde algo rosado y húmedo se expande y contrae frenéticamente. Según los compendios, es el pulmón secundario compensando. Fascinante observarlo en vivo."
+          },
+          "effects": {
+            "hits": 25
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "The beast staggers for the first time.",
+            "es": "La bestia se tambalea por primera vez."
+          },
+          "textGore": {
+            "en": "The beast staggers for the first time. One eye has burst from the impact pressure and the vitreous fluid runs down its cheek like an obscene tear. Aldric's bestiaries mention this species can function with one eye. Let's see.",
+            "es": "La bestia se tambalea por primera vez. Un ojo ha reventado por la presión del impacto y el fluido vítreo le recorre la mejilla como una lágrima obscena. Los bestiarios de Aldric mencionan que esta especie puede funcionar con un solo ojo. Veamos."
+          },
+          "effects": {
+            "hits": 10
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "The spell tears a roar of pain from it.",
+            "es": "El hechizo le arranca un rugido de dolor."
+          },
+          "textGore": {
+            "en": "The spell tears a roar of pain that shakes the ground. From its open flank hang strips of muscle and skin like bloody curtains. A rib fragment protrudes from the flesh, gleaming and wet. The treatises never described the exact color of this species' periosteum. Now we know: dark red.",
+            "es": "El hechizo le arranca un rugido de dolor que hace temblar el suelo. De su flanco abierto cuelgan tiras de músculo y piel como cortinas sangrientas. Un fragmento de costilla asoma entre la carne, brillante y mojado. Los tratados nunca describieron el color exacto del periostio de esta especie. Ahora lo sabemos: rojo oscuro."
+          },
+          "effects": {
+            "hits": 20
+          }
+        }
+      }
+    },
+    {
+      "min": 66,
+      "max": 66,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "The strike pierces the foe's mouth, knocking it down and leaving it in a coma for 1 month.",
+            "es": "El golpe atraviesa la boca del adversario, derribándole y haciendo que permanezca en coma durante 1 mes."
+          },
+          "textGore": {
+            "en": "The strike pierces the beast's mouth, knocking it down. The lower jaw has dislocated and hangs grotesquely, exposing the swollen tongue and pulsating throat. According to Aldric's treatises, this species' oral cavity shouldn't be able to deform like this. And yet. Coma for 1 month.",
+            "es": "El golpe atraviesa la boca de la bestia, derribándola. La mandíbula inferior se ha desencajado y cuelga grotescamente, exponiendo la lengua hinchada y la garganta palpitante. Según los tratados de Aldric, la cavidad oral de esta especie no debería poder deformarse así. Y sin embargo. Coma durante 1 mes."
+          },
+          "effects": {
+            "hits": 30,
+            "outcome": "incapacitation"
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "Well-placed blow to the head, destroying the foe's brain cavity. It falls to the ground.",
+            "es": "Golpe bien colocado contra la cabeza, destruyendo la cavidad cerebral del adversario, que cae al suelo."
+          },
+          "textGore": {
+            "en": "Well-placed blow to the head. The foe's brain cavity is destroyed with a wet, definitive sound. The skull opens like ripe fruit and the brain matter, pinkish grey and veined with burst vessels, spills across the ground. Aldric's compendiums estimated this species' brain volume at three liters. Seems accurate. It falls to the ground.",
+            "es": "Golpe bien colocado contra la cabeza. La cavidad cerebral del adversario se destruye con un sonido húmedo y definitivo. El cráneo se abre como una fruta madura y la masa encefálica, gris rosácea y veteada de vasos rotos, se derrama por el suelo. Los compendios de Aldric estimaban el volumen cerebral de esta especie en tres litros. Parece correcto. Cae al suelo."
+          },
+          "effects": {
+            "outcome": "death",
+            "attackerBonus": 10
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "The strike renders the foe unconscious. When it recovers, it fights at -75 due to a shattered shoulder.",
+            "es": "El golpe deja inconsciente al adversario. Cuando se recupere, luchará con un -75 por tener un hombro fragmentado."
+          },
+          "textGore": {
+            "en": "The strike renders the beast unconscious. But the truly remarkable thing is the shoulder: shattered into at least seven visible pieces, with bone splinters perforating the skin from inside like teeth growing in the wrong place. The bestiaries didn't document this bone density. Fights at -75 when it wakes. If it wakes.",
+            "es": "El golpe deja inconsciente a la bestia. Pero lo verdaderamente notable es el hombro: fragmentado en al menos siete piezas visibles, con astillas de hueso perforando la piel desde dentro como dientes naciendo en el lugar equivocado. Los bestiarios no documentaban esta densidad ósea. Luchará con un -75 cuando despierte. Si despierta."
+          },
+          "effects": {
+            "hits": 25,
+            "outcome": "incapacitation",
+            "penaltyValue": -75
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "The strike destroys the foe's lungs. It falls to the ground.",
+            "es": "El golpe destruye los pulmones del adversario, que cae al suelo."
+          },
+          "textGore": {
+            "en": "The strike destroys the beast's lungs. Both. Simultaneously. A wet sucking sound emerges from the open torso as the thoracic cavity collapses upon itself. Fragments of alveolar tissue are expelled through the mouth like pink foam. Aldric's treatises considered this species' lungs 'practically indestructible'. Revision needed. It falls to the ground.",
+            "es": "El golpe destruye los pulmones de la bestia. Ambos. Simultáneamente. Un sonido de succión húmeda emerge del torso abierto mientras la cavidad torácica se colapsa sobre sí misma. Fragmentos de tejido alveolar salen expulsados por la boca como espuma rosada. Los tratados de Aldric consideraban los pulmones de esta especie 'prácticamente indestructibles'. Revisión necesaria. Cae al suelo."
+          },
+          "effects": {
+            "hits": 30,
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 67,
+      "max": 70,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "Powerful impact against the creature.",
+            "es": "Impacto contundente contra la criatura."
+          },
+          "textGore": {
+            "en": "Powerful impact against the creature. A shield-sized section of skin detaches and falls to the ground with a wet sound. Beneath, the exposed muscle trembles and bleeds. Aldric's texts call this 'traumatic delamination'. A clinical term for something truly revolting.",
+            "es": "Impacto contundente contra la criatura. Una sección de piel del tamaño de un escudo se desprende y cae al suelo con un sonido húmedo. Debajo, el músculo expuesto tiembla y sangra. Los textos de Aldric llaman a esto 'deslaminación traumática'. Un término clínico para algo verdaderamente repugnante."
+          },
+          "effects": {
+            "hits": 15
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "The spell strikes with tremendous violence.",
+            "es": "El hechizo le golpea con violencia tremenda."
+          },
+          "textGore": {
+            "en": "The spell strikes with tremendous violence. Three claws fly off, pulling tendons that stretch like bloodied harp strings before snapping. The paw is useless, dragging along the ground leaving a red furrow. According to the compendiums, this species' tendons withstand tons of traction. Withstood.",
+            "es": "El hechizo le golpea con violencia tremenda. Tres garras salen despedidas arrancando tendones que se estiran como cuerdas de arpa ensangrentadas antes de romperse. La pata queda inútil, arrastrándose por el suelo dejando un surco rojo. Según los compendios, los tendones de esta especie resisten toneladas de tracción. Resistían."
+          },
+          "effects": {
+            "hits": 30
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "The beast reels from the blow.",
+            "es": "La bestia acusa el golpe."
+          },
+          "textGore": {
+            "en": "The beast reels from the blow. A horn snaps at its base and the fracture exposes the internal nerve canal, a pinkish conduit that pulses and bleeds. According to Aldric's bestiaries, this species' horns are directly connected to the central nervous system. That explains the screaming.",
+            "es": "La bestia acusa el golpe. Un cuerno se parte por la base y la fractura expone el canal nervioso interior, un conducto rosado que pulsa y sangra. Según los bestiarios de Aldric, los cuernos de esta especie están directamente conectados al sistema nervioso central. Eso explica el aullido."
+          },
+          "effects": {
+            "hits": 12
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "Devastating impact. The creature staggers back.",
+            "es": "Impacto devastador. La criatura retrocede."
+          },
+          "textGore": {
+            "en": "Devastating impact. The creature staggers back and its large intestines partially slide out of an abdominal wound, dragging across the ground like grey, pulsating serpents. The treatises describe this species' intestinal peristalsis as 'vigorous'. Vigorous is an understatement.",
+            "es": "Impacto devastador. La criatura retrocede y sus intestinos gruesos se deslizan parcialmente fuera de una herida abdominal, arrastrándose por el suelo como serpientes grises y palpitantes. Los tratados describen el peristaltismo intestinal de esta especie como 'vigoroso'. Vigoroso es quedarse corto."
+          },
+          "effects": {
+            "hits": 25
+          }
+        }
+      }
+    },
+    {
+      "min": 71,
+      "max": 80,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "The spell shakes it entirely.",
+            "es": "El hechizo le sacude entero."
+          },
+          "textGore": {
+            "en": "The spell shakes it entirely. The spinal column cracks audibly and a vertebra displaces, creating a grotesque bulge under the skin. Aldric's texts document that this species' vertebrae are the size of a human fist. You can see the exact shape through the taut skin.",
+            "es": "El hechizo le sacude entero. La columna vertebral cruje audiblemente y una vértebra se desplaza, creando un bulto grotesco bajo la piel. Los textos de Aldric documentan que las vértebras de esta especie son del tamaño de un puño humano. Puedes ver la forma exacta bajo la piel tensa."
+          },
+          "effects": {
+            "hits": 20
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "Minor wound.",
+            "es": "Herida leve."
+          },
+          "textGore": {
+            "en": "A wound in the flank that doesn't seem serious until the blood starts flowing. And doesn't stop. One liter, two, three. The pool spreads. According to the compendiums, you've severed the mesenteric artery, which in this species has the diameter of a human thumb. The beast bleeds slowly and knows it.",
+            "es": "Herida en el costado que no parece grave hasta que la sangre empieza a brotar. Y no para. Un litro, dos, tres. El charco se extiende. Según los compendios, has seccionado la arteria mesentérica, que en esta especie tiene el diámetro de un pulgar humano. La bestia se desangra lentamente y lo sabe."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 3,
+            "initiativeLossRounds": 6
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "The beast shudders from the impact.",
+            "es": "La bestia se estremece por el impacto."
+          },
+          "textGore": {
+            "en": "The beast shudders from the impact and vomits a mass of coagulated blood mixed with fragments of what Aldric's bestiaries would identify as hepatic tissue. This species' liver has four lobes. At least one just failed.",
+            "es": "La bestia se estremece por el impacto y vomita una masa de sangre coagulada mezclada con fragmentos de lo que los bestiarios de Aldric identificarían como tejido hepático. El hígado de esta especie tiene cuatro lóbulos. Al menos uno acaba de fallar."
+          },
+          "effects": {
+            "hits": 15
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "The spell tears a howl from it.",
+            "es": "El hechizo le arranca un aullido."
+          },
+          "textGore": {
+            "en": "The spell tears a howl from it that becomes a gurgle as blood fills its throat. A fang has shattered and the fragment has pierced the palate, protruding through the snout like an obscene horn. The treatises mention this species' dental hardness. They don't mention what happens when that hardness turns against itself.",
+            "es": "El hechizo le arranca un aullido que se convierte en gorgoteo cuando la sangre le llena la garganta. Un colmillo se ha partido y el fragmento ha perforado el paladar, asomando por el morro como un cuerno obsceno. Los tratados mencionan la dureza dental de esta especie. No mencionan lo que ocurre cuando esa dureza se vuelve contra sí misma."
+          },
+          "effects": {
+            "hits": 25
+          }
+        }
+      }
+    },
+    {
+      "min": 81,
+      "max": 90,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "Strong blow that causes the foe to stagger.",
+            "es": "Fuerte golpe que hace que el adversario se tambalee."
+          },
+          "textGore": {
+            "en": "Strong blow that causes the beast to stagger. The left front leg bends at an angle that Aldric's anatomy classifies as 'incompatible with locomotor function'. The bone has pierced the skin and gleams, white and wet, in the light.",
+            "es": "Fuerte golpe que hace que la bestia se tambalee. La pata delantera izquierda se dobla en un ángulo que la anatomía de Aldric califica de 'incompatible con la función locomotora'. El hueso ha atravesado la piel y brilla, blanco y mojado, bajo la luz."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 3,
+            "initiativeLossRounds": 6
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "Strong blow.",
+            "es": "Fuerte golpe."
+          },
+          "textGore": {
+            "en": "Strong blow. The jaw splits and the lower teeth are exposed from outside, embedded in gums that bleed profusely. The tongue, without mandibular support, hangs flaccid and grotesque. The compendiums never illustrated this angle of oral anatomy.",
+            "es": "Fuerte golpe. La mandíbula se parte y los dientes inferiores quedan expuestos desde fuera, incrustados en encías que sangran profusamente. La lengua, sin soporte mandibular, cuelga flácida y grotesca. Los compendios jamás ilustraron este ángulo de la anatomía bucal."
+          },
+          "effects": {
+            "hits": 25,
+            "stunnedRounds": 3,
+            "noParryRounds": 1
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "Serious impact. The beast is truly wounded.",
+            "es": "Impacto serio. La bestia está herida de verdad."
+          },
+          "textGore": {
+            "en": "Serious impact. The beast is truly wounded. A section of the back has caved in where the vertebrae gave way, creating a depression that fills with blood like a macabre fountain. Aldric's bestiaries didn't contemplate that this species' spinal structure could collapse like this.",
+            "es": "Impacto serio. La bestia está herida de verdad. Una sección del lomo se ha hundido donde las vértebras han cedido, creando una depresión que se llena de sangre como una fuente macabra. Los bestiarios de Aldric no contemplaban que la estructura espinal de esta especie pudiera colapsar así."
+          },
+          "effects": {
+            "hits": 20
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "The spell strikes with overwhelming force.",
+            "es": "El hechizo le golpea con fuerza abrumadora."
+          },
+          "textGore": {
+            "en": "The spell strikes with overwhelming force. The impact tears off a section of tail that flies in a bloody arc, scattering caudal vertebrae like beads from a broken necklace. The stump pumps blood rhythmically. The treatises documented that the tail contains major arteries. Documented.",
+            "es": "El hechizo le golpea con fuerza abrumadora. El impacto le arranca una sección de la cola que sale volando en un arco sangriento, derramando vértebras caudales como cuentas de un collar roto. El muñón bombea sangre rítmicamente. Los tratados documentan que la cola contiene arterias principales. Documentaban."
+          },
+          "effects": {
+            "hits": 30
+          }
+        }
+      }
+    },
+    {
+      "min": 91,
+      "max": 95,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "Strike to the leg.",
+            "es": "Golpe en la pierna."
+          },
+          "textGore": {
+            "en": "Strike to the leg that fractures the femur. The bone, as thick as a human arm according to Aldric's texts, protrudes through the torn flesh at an impossible angle. The bone marrow, yellowish and fatty, spills from the wound. The beast tries to bear weight and the leg folds like a rag.",
+            "es": "Golpe en la pierna que fractura el fémur. El hueso, del grosor de un brazo humano según los textos de Aldric, asoma entre la carne desgarrada en un ángulo imposible. La médula ósea, amarillenta y grasa, se derrama por la herida. La bestia intenta apoyarse y la pata se dobla como un trapo."
+          },
+          "effects": {
+            "hits": 20,
+            "noParryRounds": 2
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "Strike to the leg that shatters the bone. It now fights at -30.",
+            "es": "Golpe contra la pierna que rompe el hueso. A partir de ahora luchará con un -30."
+          },
+          "textGore": {
+            "en": "Strike to the leg that shatters the bone into multiple fragments. The splinters perforate the skin from inside, creating a constellation of wounds that bleed simultaneously. The Achilles tendon, severed, retracts upward like a rubber band, forming a bulge under the skin. It now fights at -30.",
+            "es": "Golpe contra la pierna que rompe el hueso en múltiples fragmentos. Las astillas perforan la piel desde dentro creando una constelación de heridas que sangran simultáneamente. El tendón de Aquiles, seccionado, se retrae hacia arriba como una goma elástica, formando un bulto bajo la piel. Luchará con un -30."
+          },
+          "effects": {
+            "noParryRounds": 2,
+            "penaltyValue": -30
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "Brutal impact. The beast staggers.",
+            "es": "Impacto brutal. La bestia se tambalea."
+          },
+          "textGore": {
+            "en": "Brutal impact. The beast staggers and one eye partially exits its socket, held by the optic nerve stretching like a bloody cable. According to Aldric's bestiaries, this species' optic nerve measures nearly a span. Now you can verify it personally.",
+            "es": "Impacto brutal. La bestia se tambalea y un ojo sale parcialmente de su cuenca, sostenido por el nervio óptico que se estira como un cable sanguinolento. Según los bestiarios de Aldric, el nervio óptico de esta especie mide casi un palmo. Ahora puedes verificarlo personalmente."
+          },
+          "effects": {
+            "hits": 30
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "Strike to the leg.",
+            "es": "Golpe en la pierna."
+          },
+          "textGore": {
+            "en": "Strike to the leg that destroys the knee joint. The kneecap flies off like a bony projectile and the leg bends backward with a resonating crack. The ligaments, exposed and torn, hang like blood-soaked ribbons. Aldric's treatises considered this joint 'the most robust in the animal kingdom'.",
+            "es": "Golpe en la pierna que destroza la articulación de la rodilla. La rótula sale despedida como un proyectil óseo y la pierna se dobla hacia atrás con un crujido que resuena. Los ligamentos, expuestos y desgarrados, cuelgan como cintas empapadas en sangre. Los tratados de Aldric consideraban esta articulación 'la más robusta del reino animal'."
+          },
+          "effects": {
+            "hits": 25,
+            "noParryRounds": 2
+          }
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 98,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "Terrible blow that crushes the foe's neck and shatters its spine. It falls to the ground.",
+            "es": "Golpe terrible que aplasta el cuello del adversario y le destroza la columna vertebral. Cae al suelo."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "A horrific blow drives the foe's jawbone into its brain.",
+            "es": "Un golpe espantoso, que hace que la mandíbula del adversario penetre en su cerebro."
+          },
+          "effects": {
+            "outcome": "death",
+            "attackerBonus": 15
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "The strike crushes the foe's skull. It falls to the ground.",
+            "es": "El golpe aplasta el cráneo del adversario. Cae al suelo."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "The strike pierces the foe's thoracic cavity, destroying its heart.",
+            "es": "El golpe acierta en la cavidad torácica del adversario, destruyendo su corazón."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 99,
+      "max": 100,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "Superb blow drives one of the foe's ribs into its heart. It falls to the ground.",
+            "es": "Golpe muy bueno que hace que una de las costillas del adversario se clave en su corazón. Cae al suelo."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "The foe's carotid artery and jugular vein are severed. It falls to the ground.",
+            "es": "La arteria carótida y la vena yugular del adversario son seccionadas. Cae al suelo."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "The strike destroys the foe's eyes, permanently blinding it.",
+            "es": "El golpe destruye los ojos del adversario, que queda cegado de forma permanente."
+          },
+          "effects": {
+            "stunnedRounds": 12,
+            "penaltyValue": -95
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "The strike pierces the foe's ear, causing severe brain damage.",
+            "es": "El golpe atraviesa la oreja del adversario, causando graves daños al cerebro."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 101,
+      "max": 150,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "Very strong blow.",
+            "es": "Golpe muy fuerte."
+          },
+          "effects": {
+            "hits": 30,
+            "noParryRounds": 3
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "Terrible blow.",
+            "es": "Golpe terrible."
+          },
+          "effects": {
+            "hits": 35,
+            "noParryRounds": 5
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "Strong blow.",
+            "es": "Fuerte golpe."
+          },
+          "effects": {
+            "hits": 30,
+            "noParryRounds": 2
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "Strike to the foe's flank.",
+            "es": "Golpe en un costado del adversario."
+          },
+          "effects": {
+            "hits": 35,
+            "noParryRounds": 3
+          }
+        }
+      }
+    },
+    {
+      "min": 151,
+      "max": 175,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "Strike to the flank. Several ribs broken.",
+            "es": "Golpe en un costado. Rotura de varias costillas."
+          },
+          "effects": {
+            "noParryRounds": 5,
+            "penaltyValue": -20
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "Strike to the flank that shatters several bones.",
+            "es": "Golpe en un costado que fragmenta varios huesos."
+          },
+          "effects": {
+            "hits": 35,
+            "noParryRounds": 6,
+            "penaltyValue": -25
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "Strike to the flank. Several bones broken.",
+            "es": "Golpe contra un costado. Varios huesos rotos."
+          },
+          "effects": {
+            "noParryRounds": 4,
+            "penaltyValue": -20
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "Strike to the chest. Broken bones cause the foe to fight at -20. The wound causes blood loss.",
+            "es": "Golpe contra el pecho. Los huesos rotos hacen que el adversario luche con un -20. La herida le hace perder sangre."
+          },
+          "effects": {
+            "penaltyValue": -20,
+            "bleedPerRound": 5
+          }
+        }
+      }
+    },
+    {
+      "min": 176,
+      "max": 200,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "It falls to the ground. Serious thigh wound.",
+            "es": "Cae al suelo. Importante herida en el muslo."
+          },
+          "effects": {
+            "hits": 35,
+            "bleedPerRound": 10,
+            "penaltyValue": -35
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "It falls to the ground unconscious. The broken bones and wound are severe. When it recovers, it fights at -50.",
+            "es": "Cae al suelo inconsciente. Los huesos rotos y la herida son graves. Cuando se recupere, luchará con un -50."
+          },
+          "effects": {
+            "bleedPerRound": 10,
+            "penaltyValue": -50,
+            "outcome": "incapacitation"
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "Massive impact. The beast roars in agony.",
+            "es": "Impacto masivo. La bestia ruge de agonía."
+          },
+          "effects": {
+            "hits": 30
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "It falls to the ground. Serious wound.",
+            "es": "Cae al suelo. Herida importante."
+          },
+          "effects": {
+            "hits": 40,
+            "bleedPerRound": 10,
+            "penaltyValue": -50
+          }
+        }
+      }
+    },
+    {
+      "min": 201,
+      "max": 250,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "The blow leaves the foe in a coma for 3 months, also causing permanent paralysis.",
+            "es": "El golpe hace que el adversario esté en coma durante 3 meses, causándole además una parálisis permanente."
+          },
+          "effects": {
+            "hits": 50,
+            "outcome": "incapacitation"
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "The blow drives the foe back 3 m and crushes its neck. The creature dies.",
+            "es": "El golpe hace que el adversario retroceda 3 m y se aplaste el cuello. La criatura muere."
+          },
+          "effects": {
+            "hits": 50,
+            "outcome": "death"
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "The foe is permanently paralyzed from the neck down.",
+            "es": "El adversario está paralizado del cuello para abajo de forma permanente."
+          },
+          "effects": {
+            "hits": 40,
+            "outcome": "incapacitation"
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "The blow destroys the foe's nervous system. It falls to the ground.",
+            "es": "El golpe destruye el sistema nervioso del adversario, que se cae al suelo."
+          },
+          "effects": {
+            "hits": 50,
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 251,
+      "max": null,
+      "results": {
+        "large-normal": {
+          "text": {
+            "en": "The blow causes the foe's bladder to rupture.",
+            "es": "El golpe hace que la vejiga del adversario explote."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "large-special": {
+          "text": {
+            "en": "The blow crushes the foe's skull.",
+            "es": "El golpe aplasta el cráneo del adversario."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "super-large-normal": {
+          "text": {
+            "en": "The blow strikes the foe's chest, driving a bone shard through its heart.",
+            "es": "El golpe acierta en el pecho del adversario, haciendo que un trozo de hueso atraviese su corazón."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "super-large-special": {
+          "text": {
+            "en": "Strike to the foe's head.",
+            "es": "Golpe contra la cabeza del adversario."
+          },
+          "effects": {
+            "outcome": "death",
+            "attackerBonus": 20
+          }
+        }
+      }
+    }
+  ]
+}

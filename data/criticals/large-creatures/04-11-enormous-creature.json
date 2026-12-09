@@ -1,0 +1,1438 @@
+{
+  "$schema": "../../../schema/result-table.schema.json",
+  "id": "4.11",
+  "slug": "enormous-creature",
+  "kind": "critical-table",
+  "category": "large-creature",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "4.11"
+  },
+  "name": {
+    "es": "Criticos Fisicos - Criaturas Enormes",
+    "en": "Physical Criticals - Enormous Creatures"
+  },
+  "columns": [
+    {
+      "id": "normal",
+      "label": {
+        "en": "Normal",
+        "es": "Normal"
+      }
+    },
+    {
+      "id": "magic",
+      "label": {
+        "en": "Magic",
+        "es": "Mágica"
+      }
+    },
+    {
+      "id": "mithril",
+      "label": {
+        "en": "Mithril",
+        "es": "Mithril"
+      }
+    },
+    {
+      "id": "holy",
+      "label": {
+        "en": "Holy",
+        "es": "Sagrada"
+      }
+    },
+    {
+      "id": "slaying",
+      "label": {
+        "en": "Slaying",
+        "es": "Exterminio"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 1,
+      "max": 5,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "You strike the beast with terrible force. Your weapon breaks in half.",
+            "es": "Golpes con fuerza terrible a la bestia. Tu arma se rompe por la mitad."
+          },
+          "textGore": {
+            "es": "Tu arma se parte por la mitad contra la bestia. El metal vuela en pedazos. Diez puntos de daño y sin arma. Brillante estrategia."
+          },
+          "effects": {
+            "hits": 10
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "Your weapon flies from your hand. It takes 2 rounds to recover it.",
+            "es": "Tu arma sale disparada de tu mano. Tardas 2 asaltos en recuperarla."
+          },
+          "textGore": {
+            "es": "El arma sale disparada de tu mano como un juguete. Dos asaltos buscándola mientras la bestia te observa. Patético."
+          },
+          "effects": {
+            "hits": 10
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "Your blow is powerful. You fumble the rest of the round. Roll on the appropriate fumble table.",
+            "es": "Tu golpe es poderoso. Pifias el resto del asalto. Haz una tirada en la tabla de pifia apropiada."
+          },
+          "textGore": {
+            "es": "El mithril aguanta pero tú no. Diez puntos y pifias el resto del asalto. El metal es más duro que tu técnica."
+          },
+          "effects": {
+            "hits": 10
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "Your blow is powerful but your grip is wretched. The recoil from your strike to your foe's chest sends you stumbling backward.",
+            "es": "Tu golpe es poderoso pero tu agarre penoso. El retroceso de tu golpe en el pecho de tu enemigo te envía tropezando hacia atrás."
+          },
+          "textGore": {
+            "es": "El poder sagrado rebota contra ti. El retroceso te envía tropezando. Diez puntos a la bestia, vergüenza eterna para ti."
+          },
+          "effects": {
+            "hits": 10
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "The recoil from your strike to your foe's chest sends you stumbling backward.",
+            "es": "El retroceso de tu golpe en el pecho de tu enemigo te envía tropezando hacia atrás."
+          },
+          "textGore": {
+            "es": "El arma exterminadora te rechaza como a un novato. El retroceso te manda hacia atrás. Diez puntos y una lección."
+          },
+          "effects": {
+            "hits": 10
+          }
+        }
+      }
+    },
+    {
+      "min": 6,
+      "max": 10,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "Your weapon's ornamentation shatters on impact against your foe's flank.",
+            "es": "La decoración de tu arma salta con el impacto en el costado de tu enemigo."
+          },
+          "textGore": {
+            "es": "La decoración del arma salta hecha añicos. Dos puntos y el arma más fea. Al menos ya no es tan llamativa."
+          },
+          "effects": {
+            "hits": 2
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "Your weapon strikes at a bad angle. Roll for weapon breakage. Good luck.",
+            "es": "Tu arma golpe en un mal ángulo. Tira por rotura del arma. Que tengas suerte."
+          },
+          "textGore": {
+            "es": "Mal ángulo. Comprueba rotura. Tres puntos y posiblemente sin arma en breve. Genial."
+          },
+          "effects": {
+            "hits": 3
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "Your weapon lands unevenly on your foe's shoulder. Make a breakage check.",
+            "es": "Tu arma aterriza de manera desigual en el hombro de tu enemigo. Haz una comprobación de rotura."
+          },
+          "textGore": {
+            "es": "Aterrizaje desigual en el hombro. Cuatro puntos y comprobación de rotura. El mithril no perdona la mala técnica."
+          },
+          "effects": {
+            "hits": 4
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "Impact on the arm. Ready to deliver a better blow. You gain initiative next round.",
+            "es": "Impacto en el brazo. Listo para asestar un golpe mejor. Obtienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "es": "Brazo golpeado. Seis puntos e iniciativa. La bestia nota el golpe. Tú notas que podrías haberlo hecho mejor."
+          },
+          "effects": {
+            "hits": 6
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "The blow impacts at a bad angle. Check for weapon breakage.",
+            "es": "El golpe impacta en un mal ángulo. Comprueba la rotura del arma."
+          },
+          "textGore": {
+            "es": "Mal ángulo. Ocho puntos y comprueba rotura. El arma exterminadora merece mejor técnica que esta."
+          },
+          "effects": {
+            "hits": 8
+          }
+        }
+      }
+    },
+    {
+      "min": 11,
+      "max": 20,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "Unnerved by the beast's gaze, your feint is weak.",
+            "es": "Desanimado por la mirada de la bestia tu finta es débil."
+          },
+          "textGore": {
+            "es": "La mirada de la bestia te intimida y tu finta sale débil. Tres puntos. La bestia ni parpadea."
+          },
+          "effects": {
+            "hits": 3
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "Your blow is deflected but you gain initiative next round.",
+            "es": "Tu golpe ha sido desviado pero obtienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "es": "Desviado. Cuatro puntos e iniciativa. Al menos has conseguido algo de la situación humillante."
+          },
+          "effects": {
+            "hits": 4
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "Acceptable strike to the leg. You gain initiative next round.",
+            "es": "Golpe aceptable en la pierna. Obtienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "es": "Golpe en la pierna. Cinco puntos e iniciativa. Aceptable para ser mithril contra algo de este tamaño."
+          },
+          "effects": {
+            "hits": 5
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "Strike to the back. The weapon seems to have damaged with a mere graze.",
+            "es": "Golpe en la espalda. El arma parece haber dañado con un simple roce."
+          },
+          "textGore": {
+            "es": "Espalda rozada. Ocho puntos. El arma sagrada debería hacer más contra esta abominación."
+          },
+          "effects": {
+            "hits": 8
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "Impact to the back. You gain initiative next round.",
+            "es": "Impacto en la espalda. Obtienes la iniciativa del asalto siguiente."
+          },
+          "textGore": {
+            "es": "Espalda golpeada. Diez puntos e iniciativa. El exterminador empieza a encontrar su ritmo."
+          },
+          "effects": {
+            "hits": 10
+          }
+        }
+      }
+    },
+    {
+      "min": 21,
+      "max": 30,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "The terrible creature's hide deflects most of the force of the impact.",
+            "es": "La piel de la terrible criatura desvía la mayor parte de la fuerza del impacto."
+          },
+          "textGore": {
+            "es": "La piel de la bestia absorbe el golpe. Cuatro miserables puntos. Como golpear una pared de piedra con un palo."
+          },
+          "effects": {
+            "hits": 4
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "Glancing blow to the flank. A flash of light reminds you that your weapon is magical.",
+            "es": "Impacto de refilón en el costado. Un destello de luz te recuerda que tu arma es mágica."
+          },
+          "textGore": {
+            "es": "Refilón con destello mágico. Cinco puntos. El destello es bonito. El daño es insuficiente."
+          },
+          "effects": {
+            "hits": 5
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "The blow leaves a chalk-like mark on the beast's hide.",
+            "es": "El golpe deja una marca como de tiza en la piel de la bestia."
+          },
+          "textGore": {
+            "es": "Marca de tiza en la piel. Seis puntos. El mithril deja una marca. La bestia la ignorará."
+          },
+          "effects": {
+            "hits": 6
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "Your blow is good but the beast loses none of its speed.",
+            "es": "Tu golpe es bueno pero la bestia no pierde nada de su velocidad."
+          },
+          "textGore": {
+            "es": "Golpe bueno pero sin efecto en la velocidad. Diez puntos. Lo sagrado necesita un punto de entrada mejor."
+          },
+          "effects": {
+            "hits": 10
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "Sparks fly from your weapon and engulf the creature.",
+            "es": "Vuelan chispas de tu arma que envuelven a la criatura."
+          },
+          "textGore": {
+            "es": "Chispas que envuelven a la criatura. Doce puntos. Las chispas son el preludio del caos que viene."
+          },
+          "effects": {
+            "hits": 12
+          }
+        }
+      }
+    },
+    {
+      "min": 31,
+      "max": 40,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "Solid strike to the flank with your weapon that fails to penetrate.",
+            "es": "Golpe sólido en el costado con tu arma que no logra penetrar."
+          },
+          "textGore": {
+            "es": "Costado golpeado sin penetrar. Cinco puntos. El arma rebota como si la bestia fuese de acero."
+          },
+          "effects": {
+            "hits": 5
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "You unbalance your foe. You have initiative next round.",
+            "es": "Desequilibras a tu enemigo. Tienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "es": "Desequilibrado. Seis puntos e iniciativa. El tropiezo de la bestia es tu momento. No lo desperdicies."
+          },
+          "effects": {
+            "hits": 6
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "Forceful, but far from vital areas. You bruise the calf muscle.",
+            "es": "Con fuerza, pero alejado de los puntos vitales. Magullas el músculo de la pantorrilla."
+          },
+          "textGore": {
+            "es": "Pantorrilla magullada. Siete puntos. Alejado de los vitales pero el músculo recuerda el mithril."
+          },
+          "effects": {
+            "hits": 7
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "You strike the rocky titan in the chest. It howls at you.",
+            "es": "Golpeas al rocoso titán en el pecho. Aúlla hacia ti."
+          },
+          "textGore": {
+            "es": "Titán en el pecho. Aúlla hacia ti. Doce puntos. El aullido es reconocimiento de tu existencia. Tómalo."
+          },
+          "effects": {
+            "hits": 12
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "Boom! Definitely forceful. Try to hit a vital area next time.",
+            "es": "¡Boom! Sin duda con fuerza. Intenta impactar en alguna zona vital la próxima vez."
+          },
+          "textGore": {
+            "es": "¡Boom! Quince puntos. La próxima vez apunta a algo vital o este ruido solo enfadará a la bestia."
+          },
+          "effects": {
+            "hits": 15
+          }
+        }
+      }
+    },
+    {
+      "min": 41,
+      "max": 50,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "Your blow was little more than a desperate parry.",
+            "es": "Tu golpe fue más que una parada desesperada."
+          },
+          "textGore": {
+            "es": "Más que una parada desesperada. Seis puntos. Pocas veces un insulto ha dolido más que este resultado."
+          },
+          "effects": {
+            "hits": 6
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "You strike with rage and force at the leg; the beast steps back to examine it.",
+            "es": "Golpeas con rabia y fuerza en la pierna; la bestia retrocede para mirársela."
+          },
+          "textGore": {
+            "es": "Pierna con rabia. Siete puntos. La bestia se mira la pierna. Tú te miras las manos preguntándote si puedes hacer más."
+          },
+          "effects": {
+            "hits": 7
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "The impact lands on the beast's horn. The vibration has had some effect.",
+            "es": "El impacto aterriza en el cuerno de la bestia. La vibración ha tenido algún efecto."
+          },
+          "textGore": {
+            "es": "Cuerno impactado. Ocho puntos. La vibración recorre el arma. La bestia siente algo inusual."
+          },
+          "effects": {
+            "hits": 8
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "You manage to get beneath it, striking its abdomen.",
+            "es": "Logras ponerte debajo de él, golpeándole en el abdomen."
+          },
+          "textGore": {
+            "es": "Abdomen desde abajo. Quince puntos. La posición baja es humillante pero efectiva."
+          },
+          "effects": {
+            "hits": 15
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "You tear sinew, hair, horn, and scales with a glancing blow to the flank.",
+            "es": "Desgarras tendones, pelo, cuerno y escamas con un golpe de refilón en el costado."
+          },
+          "textGore": {
+            "es": "Tendones, pelo, cuerno y escamas desgarrados. Dieciocho puntos. El exterminador no distingue entre tejidos."
+          },
+          "effects": {
+            "hits": 18
+          }
+        }
+      }
+    },
+    {
+      "min": 51,
+      "max": 65,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "Two quick strikes to the forearm that yield a modest result.",
+            "es": "Dos golpes rápidos en el antebrazo que provoca un resultado modesto."
+          },
+          "textGore": {
+            "es": "Antebrazo golpeado dos veces. Siete puntos. Modesto. Como describir tu actuación en general."
+          },
+          "effects": {
+            "hits": 7
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "Strike to the back where the hide is tough. You need to hit harder.",
+            "es": "Golpe en la espalda dónde la piel es dura. Necesitas golpear con más fuerza."
+          },
+          "textGore": {
+            "es": "Espalda dura. Ocho puntos. La magia choca contra la piel gruesa. Necesitas más fuerza o mejor puntería."
+          },
+          "effects": {
+            "hits": 8
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "Your blow catches your foe on the snout. It feels insulted though not seriously wounded.",
+            "es": "Tu golpe alcanza a tu enemigo en el morro. Se siente insultado aunque no está herido de gravedad."
+          },
+          "textGore": {
+            "es": "En el morro. Nueve puntos. Se siente insultado. El mithril en la nariz tiene su propia poesía."
+          },
+          "effects": {
+            "hits": 9
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "The vile creature dodges forward. You strike desperately at its muzzle.",
+            "es": "La vil criatura esquiva hacia delante. Le golpeas con desesperación en el hocico."
+          },
+          "textGore": {
+            "es": "Hocico golpeado al esquivar. Dieciocho puntos. La bestia que esquiva hacia tu arma es un regalo del cosmos."
+          },
+          "effects": {
+            "hits": 18
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "You find an unexpected weak spot as you strike its flank.",
+            "es": "Encuentras un punto débil inesperado al golpearle en el flanco."
+          },
+          "textGore": {
+            "es": "Punto débil en el flanco. Veinte puntos. El flanco abierto es donde el exterminador hace historia."
+          },
+          "effects": {
+            "hits": 20
+          }
+        }
+      }
+    },
+    {
+      "min": 66,
+      "max": 66,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "You strike the neck with your weapon's blade in a moment of carelessness.",
+            "es": "Golpeas en el cuello con la hoja de tu arma en un momento de descuido."
+          },
+          "textGore": {
+            "es": "Cuello con la hoja en momento de descuido. Veinte puntos. La hoja en el cuello en el momento exacto. El cuello sangra."
+          },
+          "effects": {
+            "hits": 20
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "You position yourself beneath the beast and use the force of its charge against it, striking its belly. It feels the pain instantly.",
+            "es": "Te sitúas bajo la bestia y usas la fuerza de su embestida contra ella, golpeándola en el vientre. Siente el dolor en el acto."
+          },
+          "textGore": {
+            "es": "Vientre desde abajo usando su propia embestida. Doce puntos, sangra tres por asalto, -10 permanente. El vientre abierto con la fuerza de la bestia contra sí misma."
+          },
+          "effects": {
+            "hits": 12,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -10
+            }
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "Strike to the shin that leaves it raw with bone exposed. That hurt. You have initiative.",
+            "es": "Golpe en la espinilla, que la deja en carne viva y con el hueso al aire. Eso ha dolido. Tienes la iniciativa."
+          },
+          "textGore": {
+            "es": "Espinilla en carne viva con hueso al aire. Quince puntos, sangra cinco por asalto, -10 permanente. El hueso blanco visible entre la carne roja."
+          },
+          "effects": {
+            "hits": 15,
+            "bleedPerRound": 5,
+            "penalty": {
+              "value": -10
+            }
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "Your attack impacts the shoulder. You feel pleased with the result. Blood flows from the wound.",
+            "es": "Tu ataque impacta en el hombro. Te sientes complacido con el resultado. La sangre fluye de la herida."
+          },
+          "textGore": {
+            "es": "Hombro impactado. Aturdido, sin poder parar, sangra diez por asalto, -15 permanente. La sangre sagrada de la bestia brota en cantidad obscena."
+          },
+          "effects": {
+            "stunnedRounds": 1,
+            "noParryRounds": 1,
+            "bleedPerRound": 10,
+            "penalty": {
+              "value": -15
+            }
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "Your weapon buries itself in the beast's chest and seems to devour its heart. It dies instantly. You are covered in blood.",
+            "es": "Tu arma se entierra en el pecho de la bestia y parece como si devorase su corazón. Muere en el acto. Estás cubierto de sangre."
+          },
+          "textGore": {
+            "es": "Arma enterrada en el pecho. Muere en el acto. Cincuenta puntos, +20 para ti. El corazón devorado por el metal. La sangre te cubre de cabeza a pies."
+          },
+          "effects": {
+            "hits": 50,
+            "attackerBonus": 20,
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 67,
+      "max": 70,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "Strong blow to the leg. You move swiftly to one side to avoid the counterstrike.",
+            "es": "Fuerte golpe en la pierna. Se mueves con celeridad hacia un lado para evitar el contragolpe."
+          },
+          "textGore": {
+            "es": "Pierna golpeada. Ocho puntos. Se mueve para evitar el contragolpe. Su tamaño hace que incluso ese movimiento sea aterrador."
+          },
+          "effects": {
+            "hits": 8
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "Impact to the thigh that leaves an ugly bruise. Your weapon groans and bends. It will break after your next attack.",
+            "es": "Impacto en el muslo que deja una fea magulladura. Tu arma cruje y se dobla. Se romperá después del siguiente ataque que hagas."
+          },
+          "textGore": {
+            "es": "Muslo con magulladura y arma doblada. Nueve puntos. El arma crujirá en el siguiente golpe. La magia tiene sus límites."
+          },
+          "effects": {
+            "hits": 9
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "Pounding the beast's thigh earns you some respect. You have initiative.",
+            "es": "El machacar el muslo de la bestia te proporciona un poco de respeto. Tienes la iniciativa."
+          },
+          "textGore": {
+            "es": "Muslo machacado con respeto ganado. Diez puntos e iniciativa. El mithril en el muslo produce un sonido sordo que resuena."
+          },
+          "effects": {
+            "hits": 10
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "Strong blow to the thigh. It stumbles but does not fall. You have initiative next round.",
+            "es": "Fuerte golpe en el muslo. Tropieza pero no cae. Tienes la iniciativa del siguiente asalto."
+          },
+          "textGore": {
+            "es": "Muslo fuerte. Veinte puntos e iniciativa. Tropieza pero no cae. La bestia que tropieza sigue siendo aterradora."
+          },
+          "effects": {
+            "hits": 20
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "Flat blow to the upper body of your foe that breaks some bones. The beast drops its guard.",
+            "es": "Golpe plano en la parte superior del cuerpo de tu enemigo que rompe algunos huesos. La bestia baja la guardia."
+          },
+          "textGore": {
+            "es": "Parte superior del cuerpo. Algunos huesos rotos. Treinta puntos, aturdido dos, sin poder parar dos. Los huesos que ceden bajo el exterminador hacen un sonido múltiple."
+          },
+          "effects": {
+            "hits": 30,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          }
+        }
+      }
+    },
+    {
+      "min": 71,
+      "max": 80,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "Good blow to the head that makes it bounce.",
+            "es": "Buen golpe en la cabeza que la hace rebotar."
+          },
+          "textGore": {
+            "es": "Cabeza que rebota. Nueve puntos. El rebote del cráneo contra el arma. El cerebro se agita dentro."
+          },
+          "effects": {
+            "hits": 9
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "Minor wound to the forearm as the beast shields itself with it. It must absorb all the damage.",
+            "es": "Herida leve en el antebrazo, al protegerse la bestia con el mismo. Debe aguantar todo el daño."
+          },
+          "textGore": {
+            "es": "Antebrazo protector. Diez puntos. Usa su propio brazo como escudo. El brazo absorbe todo. El brazo lo recordará."
+          },
+          "effects": {
+            "hits": 10
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "Impact to the upper arm. The attack has few flaws but is weak. Learn.",
+            "es": "Impacto en la parte superior del brazo. El ataque tiene pocos defectos pero es débil. Aprende."
+          },
+          "textGore": {
+            "es": "Parte superior del brazo. Quince puntos. Débil pero el mithril deja su marca química en el hueso."
+          },
+          "effects": {
+            "hits": 15
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "You reach its leg, striking hard. It will have a fine bruise. You slow it down. You have initiative.",
+            "es": "Lo alcanzas en la pierna, golpeando con dureza. Tendrá una bonita magulladura. Lo haces ir más lento. Tienes la iniciativa."
+          },
+          "textGore": {
+            "es": "Pierna con dureza. Trece puntos, sangra cinco, -10 permanente, +10 para ti. La bestia va más lenta. La sangre sagrada marca el suelo."
+          },
+          "effects": {
+            "hits": 13,
+            "bleedPerRound": 5,
+            "penalty": {
+              "value": -10
+            },
+            "attackerBonus": 10
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "Blow that reaches the beast's shoulder and chest. The shoulder is cut and the chest is bruised.",
+            "es": "Golpe que alcanza el hombro y el pecho de la bestia. El hombro presenta un corte y el pecho una magulladura."
+          },
+          "textGore": {
+            "es": "Hombro y pecho. Veinticuatro puntos, aturdido tres, sin poder parar tres, -20 permanente. El corte en el hombro y la magulladura en el pecho son el principio del fin."
+          },
+          "effects": {
+            "hits": 24,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": -20
+            }
+          }
+        }
+      }
+    },
+    {
+      "min": 81,
+      "max": 90,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "Violent blow to the forearm. You bruise your foe. You must make a breakage roll.",
+            "es": "Golpe violento en el antebrazo. Magullas a tu enemigo. Debes hacer una tirada de rotura."
+          },
+          "textGore": {
+            "es": "Antebrazo violento. Diez puntos y tirada de rotura. Magullado pero el arma puede no sobrevivir el encuentro."
+          },
+          "effects": {
+            "hits": 10
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "Weak blow to the arm joint. You think you know what went wrong.",
+            "es": "Golpe débil en la articulación del brazo. Crees saber lo que ha ido mal."
+          },
+          "textGore": {
+            "es": "Articulación débil. Quince puntos. Sabes lo que ha ido mal. El arma mágica merece mejor dirección."
+          },
+          "effects": {
+            "hits": 15
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "You hit no vital area but you can hear the ribs cracking along the flank. Your foe fights in some pain.",
+            "es": "No has impactado en ninguna zona vital pero puedes oír como crujen las costillas del costado. Tu enemigo pelea algo dolorido."
+          },
+          "textGore": {
+            "es": "Costillas crujiendo sin zona vital. Veinte puntos. El crujido de costillas sin ver la herida es inquietante."
+          },
+          "effects": {
+            "hits": 20
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "To land the attack you nearly have to climb atop your foe. You deliver a brutal blow to the neck and drop back down.",
+            "es": "Para lograr impactar con el ataque casi tienes que subir encima de tu enemigo. Le infliges un golpe brutal en el cuello y bajas al suelo."
+          },
+          "textGore": {
+            "es": "Cuello brutal desde encima. Doce puntos, must_stop, sangra cuatro, +20 para ti. Trepar sobre la bestia para golpear el cuello es locura. Funciona."
+          },
+          "effects": {
+            "hits": 12,
+            "mustParryRounds": 1,
+            "bleedPerRound": 4,
+            "attackerBonus": 20
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "Just as it seems you will miss, the weapon takes control and crashes into the creature's thigh.",
+            "es": "Justo cuando parece que vas a impactar el arma toma el control y se estrella contra el muslo de la criatura."
+          },
+          "textGore": {
+            "es": "Muslo con arma desbocada. Veinticinco puntos, aturdido tres, sin poder parar tres, sangra uno, -25 permanente. El muslo abierto por el exterminador descontrolado."
+          },
+          "effects": {
+            "hits": 25,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "bleedPerRound": 1,
+            "penalty": {
+              "value": -25
+            }
+          }
+        }
+      }
+    },
+    {
+      "min": 91,
+      "max": 95,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "Well placed and forceful. Try to hit a vital area next time.",
+            "es": "Bien situado y con fuerza. Intenta golpear en una zona vital la próxima vez."
+          },
+          "textGore": {
+            "es": "Bien situado. Quince puntos. La próxima vez en zona vital. Esta vez el golpe perfecto en el lugar incorrecto."
+          },
+          "effects": {
+            "hits": 15
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "Impact to the beast's flank. The thick hide protects it well.",
+            "es": "Impacto en el costado de la bestia. La gruesa piel le protege bien."
+          },
+          "textGore": {
+            "es": "Costado grueso. Veinte puntos. La piel gruesa absorbe lo mágico. Necesitas otro ángulo."
+          },
+          "effects": {
+            "hits": 20
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "The gash to the neck is not too deep. You gain initiative for the next 2 rounds.",
+            "es": "El tajo en el cuello no es demasiado profundo. Obtienes la iniciativa de los 2 asaltos siguientes."
+          },
+          "textGore": {
+            "es": "Cuello tajado. Doce puntos, sangra cuatro, +20 para ti. El tajo superficial en el cuello sangra constantemente."
+          },
+          "effects": {
+            "hits": 12,
+            "bleedPerRound": 4,
+            "attackerBonus": 20
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "You have an unmatched opportunity to strike your foe in the mouth. If it has a breath weapon it cannot use it.",
+            "es": "Tienes una oportunidad incomparable de golpear a tu enemigo en la boca. Si tiene arma de aliento no podrá usarla."
+          },
+          "textGore": {
+            "es": "Boca incomparable. Veinticinco puntos, aturdido dos, sin poder parar dos, sangra tres. El arma de aliento bloqueada. La boca sagrada ya no escupe nada."
+          },
+          "effects": {
+            "hits": 25,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "bleedPerRound": 3
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "Your masterful blow lands on its neck. Its doom is written on its face. It falls and dies after 3 rounds.",
+            "es": "Tu golpe maestro aterriza en su cuello. Su final queda marcado en su cara. Cae y muere después de 3 asaltos."
+          },
+          "textGore": {
+            "es": "Cuello maestro. Treinta y cinco puntos, muere en tres asaltos. El cuello marcado por el exterminador ya no sostiene bien la cabeza."
+          },
+          "effects": {
+            "hits": 35,
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 98,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "The impact severs a vein and an artery in the upper leg. It falls and dies after 12 rounds of inactivity. Impressive!",
+            "es": "El impacto secciona una vena y una arteria de la parte superior de la pierna. Cae y muere después de 12 asaltos de inactividad. ¡Impresionante!"
+          },
+          "textGore": {
+            "es": "Vena y arteria seccionadas. Muere en doce asaltos. La sangre arterial a presión. Doce asaltos de hemorragia imparable."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "You are a mighty warrior. Your blow impacts the beast's neck, breaking it. You crush bones and fracture the spine. It falls and dies in 1 round.",
+            "es": "Eres un guerrero poderoso. Tu golpe impacta en el cuello de la bestia, rompiéndolo. Machacas los huesos y fracturas la columna vertebral. Cae y muere en 1 asalto."
+          },
+          "textGore": {
+            "es": "Cuello roto, columna fracturada. Muere en un asalto. Veinticinco puntos. El cuello que cede hacia un lado de forma irreversible."
+          },
+          "effects": {
+            "attackerBonus": 25,
+            "outcome": "death"
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "Impact to the base of the skull. It dies instantly. It staggers for 1 round before realizing it is dead.",
+            "es": "Impacto en la base del cráneo. Muere en el acto. Va dando traspiés durante 1 asalto hasta que se da cuenta de su muerte."
+          },
+          "textGore": {
+            "es": "Base del cráneo. Muere en el acto. Va dando traspiés sin saber que está muerto. El mithril en el cerebelo es definitivo."
+          },
+          "effects": {
+            "attackerBonus": 20,
+            "outcome": "death"
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "The weapon penetrates the skull. It dies in 6 rounds. Your weapon is trapped. Your foe rolls over taking the weapon with it; all allies gain +10 to attack next round.",
+            "es": "El arma se introduce en el cráneo. Muere en 6 asaltos. Tu arma queda atrapada. Tu enemigo rueda sobre sí mismo llevándose consigo el arma, todos los aliados obtienen +10 de ataque en el siguiente asalto."
+          },
+          "textGore": {
+            "es": "Cráneo penetrado. Muere en seis asaltos. El arma atrapada. La bestia rueda llevando el arma dentro de su cabeza."
+          },
+          "effects": {
+            "attackerBonus": 10,
+            "outcome": "death"
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "Your weapon plunges into your foe's chest, revealing its exterminating nature. It dies a horrible and swift death. Take 12 rounds to recover your weapon.",
+            "es": "Tu arma se introduce en el pecho de tu enemigo revelando su naturaleza exterminadora. Tiene una muerte horrible y rápida. Tómate 12 asaltos para recuperar tu arma."
+          },
+          "textGore": {
+            "es": "Pecho penetrado. Muere horrible y rápido. Cuarenta puntos. Doce asaltos para recuperar el arma de las costillas que se cierran."
+          },
+          "effects": {
+            "hits": 40,
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 99,
+      "max": 100,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "You slip to the right flank and open your foe's side. Your attack breaks some ribs.",
+            "es": "Te escabulles hacia el costado derecho y le abres el costado a tu enemigo. Tu ataque parte algunas costillas."
+          },
+          "textGore": {
+            "es": "Costado abierto con costillas partidas. Treinta puntos, sangra diez, -25 permanente. Las costillas que ceden al arma producen un sonido húmedo."
+          },
+          "effects": {
+            "hits": 30,
+            "bleedPerRound": 10,
+            "penalty": {
+              "value": -25
+            }
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "A small bird reveals a weak point in your foe's armor. Your attack strikes that spot, killing it instantly.",
+            "es": "Un pequeño pájaro te muestra un punto débil en la armadura de tu enemigo. Tu ataque impacta en ese lugar matándolo en el acto."
+          },
+          "textGore": {
+            "es": "Punto débil revelado por el universo. Muere en el acto. El pájaro que señala el punto débil es lo más extraño que verás."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "You crush the neck bones with a powerful blow. Your foe falls and dies after 1 round.",
+            "es": "Aplastas los huesos del cuello con un golpe poderoso. Tu enemigo cae y muere después de 1 asalto."
+          },
+          "textGore": {
+            "es": "Cuello aplastado. Cinco puntos, muere en un asalto. Los huesos del cuello bajo el mithril no ofrecen resistencia."
+          },
+          "effects": {
+            "hits": 5,
+            "outcome": "death"
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "Blow that pierces the heart and kills it instantly. You got too close. It falls on you.",
+            "es": "Golpe que atraviesa el corazón y lo mata en el acto. Te has acercado demasiado. Te cae encima."
+          },
+          "textGore": {
+            "es": "Corazón atravesado. Muere en el acto. Veinte puntos. Te cae encima. El peso muerto de la bestia sobre ti."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "death"
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "The eye is within reach, so you drive your weapon there. It dies after 3 rounds of inactivity. You have half your round remaining.",
+            "es": "Tienes al alcance el ojo, por lo que introduces el arma allí. Muere después de 3 asaltos de inactividad. Te queda la mitad del asalto."
+          },
+          "textGore": {
+            "es": "Ojo perforado hasta el cerebro. Muere en tres asaltos. Veinticinco puntos, +25 para ti. El ojo como puerta directa al cerebro."
+          },
+          "effects": {
+            "attackerBonus": 25,
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 101,
+      "max": 150,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "Glancing blow to the abdomen that loses nearly all its force against the beast's hide.",
+            "es": "Golpe de refilón en el abdomen que pierde casi toda la potencia en la piel de la bestia."
+          },
+          "textGore": {
+            "es": "Abdomen de refilón. Doce puntos, sangra uno, +10 para ti. La piel aguanta pero el músculo debajo no tanto."
+          },
+          "effects": {
+            "hits": 12,
+            "bleedPerRound": 1,
+            "attackerBonus": 10
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "You wound your foe along its flank with an excellent attack. It recoils from your weapon.",
+            "es": "Hieres a tu enemigo a lo largo de su costado con un ataque excelente. Se aleja de tu arma."
+          },
+          "textGore": {
+            "es": "Costado largo. Trece puntos, sangra dos, +20 para ti. La herida larga sangra mientras la bestia se aleja."
+          },
+          "effects": {
+            "hits": 13,
+            "bleedPerRound": 2,
+            "attackerBonus": 20
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "Skillful attack that leaves your foe defenseless. Its guard is down.",
+            "es": "Ataque hábil que deja sin defensas a tu enemigo. Su guardia está baja."
+          },
+          "textGore": {
+            "es": "Sin defensas. Treinta puntos, aturdido tres, sin poder parar tres, +10 para ti. La guardia caída es una invitación que el mithril acepta."
+          },
+          "effects": {
+            "hits": 30,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "attackerBonus": 10
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "Brutal blow to the forearm. It trembles before you. You are its bane.",
+            "es": "Golpe brutal en el antebrazo. Tiembla ante ti. Eres su maldición."
+          },
+          "textGore": {
+            "es": "Antebrazo brutal. Treinta puntos, aturdido dos, sin poder parar dos. Tiembla ante ti. La bestia que tiembla es la bestia que va a perder."
+          },
+          "effects": {
+            "hits": 30,
+            "stunnedRounds": 2,
+            "noParryRounds": 2
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "Impact to the leg that severs a vein and tears muscles. It spins wildly for 6 rounds and dies.",
+            "es": "Impacto en la pierna que secciona una vena y desgarra músculos. Gira locamente durante 6 asaltos y muere."
+          },
+          "textGore": {
+            "es": "Pierna con vena seccionada. Veinte puntos, aturdido seis, sin poder parar seis, muere. Gira locamente seis asaltos regando el suelo de sangre."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 6,
+            "noParryRounds": 6,
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 151,
+      "max": 175,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "Your weapon bites deep, cutting muscles and tendons. The wound bleeds profusely.",
+            "es": "Tu arma muerde profundamente y corta músculos y tendones. La herida sangra profusamente."
+          },
+          "textGore": {
+            "es": "Músculos y tendones cortados. Veinte puntos, sangra cinco, -20 permanente. La herida profunda que no para de sangrar."
+          },
+          "effects": {
+            "hits": 20,
+            "bleedPerRound": 5,
+            "penalty": {
+              "value": -20
+            }
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "You crack your foe's head with good results. It is confused enough for you to strike again.",
+            "es": "Haces restallar la cabeza de tu enemigo con buenos resultados. Queda confundido lo suficiente como para que le golpees."
+          },
+          "textGore": {
+            "es": "Cabeza restallada. Veinticinco puntos, sin poder parar dos, -20 permanente. La cabeza que suena al impacto mágico."
+          },
+          "effects": {
+            "hits": 25,
+            "noParryRounds": 2,
+            "penalty": {
+              "value": -20
+            }
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "Incredible blow along the calf that sends your foe crashing face-first to the ground. The bigger they are...",
+            "es": "Golpe increíble a lo largo de la pantorrilla que envía a tu enemigo de bruces al suelo. Cuanto más altos son..."
+          },
+          "textGore": {
+            "es": "Pantorrilla que derriba. Veinticinco puntos, aturdido dos, sin poder parar dos, +10 para ti. Cuanto más grandes caen más fuerte suena."
+          },
+          "effects": {
+            "hits": 25,
+            "stunnedRounds": 2,
+            "noParryRounds": 2,
+            "attackerBonus": 10
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "Vicious blow to the forehead that fells your foe. If it lands on rocks it will enter a coma.",
+            "es": "Golpe con mala intención en la frente que hace caer a tu enemigo. Si cae sobre piedras entrará en coma."
+          },
+          "textGore": {
+            "es": "Frente con mala intención. Cuarenta puntos, aturdido seis, sin poder parar seis. Si cae sobre piedras entra en coma. La frente sagrada que cede."
+          },
+          "effects": {
+            "hits": 40,
+            "stunnedRounds": 6,
+            "noParryRounds": 6
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "Magnificent impact to the neck. You break its back and neck. It falls and dies of asphyxiation after 12 rounds.",
+            "es": "Magnífico impacto en el cuello. Rompes su espalda y su cuello. Cae y muere asfixiado después de 12 asaltos."
+          },
+          "textGore": {
+            "es": "Cuello que rompe espalda y cuello. Veinticinco puntos, sin poder parar veinte, muere asfixiado en doce asaltos. La columna y el cuello cediendo simultáneamente."
+          },
+          "effects": {
+            "hits": 25,
+            "noParryRounds": 20,
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 176,
+      "max": 200,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "Your foe loses focus for a moment and you seize it. The impact lands at the base of the skull, damaging tendons.",
+            "es": "El enemigo se despista un poco y lo aprovechas. El impacto aterriza en la base del cráneo, dañando los tendones."
+          },
+          "textGore": {
+            "es": "Base del cráneo con tendones dañados. Quince puntos, -25 permanente, +20 para ti. El descuido de la bestia paga el precio máximo."
+          },
+          "effects": {
+            "hits": 15,
+            "penalty": {
+              "value": -25
+            },
+            "attackerBonus": 20
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "Forceful blow to the chest. It falls. You receive an 'A' Unbalancing critical from being too close.",
+            "es": "Golpe con fuerza en el pecho. Cae. Recibes un crítico 'A' de Desequilibrio al estar demasiado cerca de él."
+          },
+          "textGore": {
+            "es": "Pecho que derriba. Veinte puntos, sin poder parar dos, +25 para ti. Recibes un crítico A de Desequilibrio. La caída de la bestia arrastra todo."
+          },
+          "effects": {
+            "hits": 20,
+            "noParryRounds": 2,
+            "attackerBonus": 25
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "Brutal blow to the flank. You split it open, making it loathe life. Its blood spills over you.",
+            "es": "Golpe brutal en el costado. Lo abres en canal haciéndole detestar la vida. Su sangre se derrama sobre ti."
+          },
+          "textGore": {
+            "es": "Costado en canal. Veintiocho puntos, aturdido tres, sin poder parar tres, sangra diez, -40 permanente. La sangre que se derrama sobre ti es caliente."
+          },
+          "effects": {
+            "hits": 28,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "bleedPerRound": 10,
+            "penalty": {
+              "value": -40
+            }
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "Blow to the abdomen. It has the largest bruise you have ever seen.",
+            "es": "Golpe en el abdomen. Tiene la mayor magulladura que hayas visto jamás."
+          },
+          "textGore": {
+            "es": "Abdomen con magulladura máxima. Veinticinco puntos, aturdido nueve, sin poder parar nueve, -25 permanente. La magulladura más grande jamás vista en un ser vivo."
+          },
+          "effects": {
+            "hits": 25,
+            "stunnedRounds": 9,
+            "noParryRounds": 9,
+            "penalty": {
+              "value": -25
+            }
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "Clean blow to the eye that kills it in 1 round. It fights normally during that round before realizing it is dead.",
+            "es": "Golpe limpio en el ojo que lo mata en 1 asalto. Pelea durante ese asalto normalmente antes de darse cuenta de que está muerto."
+          },
+          "textGore": {
+            "es": "Ojo limpio. Muere en un asalto. Veinticuatro puntos, -20 permanente. Pelea un asalto sin saber que el cerebro ya no funciona."
+          },
+          "effects": {
+            "hits": 24,
+            "penalty": {
+              "value": -20
+            },
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 201,
+      "max": 250,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "As your attack impacts the back, bones crack and splinter. Internal damage.",
+            "es": "Cuando impacta tu ataque en la espalda, los huesos crujen y se astillan. Daño interno."
+          },
+          "textGore": {
+            "es": "Espalda con huesos crujiendo y astillándose. Treinta y cinco puntos, aturdido dos, sangra diez, -30 permanente. Los fragmentos de hueso se clavan hacia dentro."
+          },
+          "effects": {
+            "hits": 35,
+            "stunnedRounds": 2,
+            "bleedPerRound": 10,
+            "penalty": {
+              "value": -30
+            }
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "You open your foe's abdomen. Blood covers you. This cruel wound will not heal easily.",
+            "es": "Abres el abdomen de tu enemigo. La sangre te cubre. Esta cruel herida no sanará con facilidad."
+          },
+          "textGore": {
+            "es": "Abdomen abierto. Treinta y cinco puntos, aturdido tres, sin poder parar tres, sangra diez, -40 permanente. La sangre te cubre. La herida no cerrará."
+          },
+          "effects": {
+            "hits": 35,
+            "stunnedRounds": 3,
+            "noParryRounds": 3,
+            "bleedPerRound": 10,
+            "penalty": {
+              "value": -40
+            }
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "Terrible blow to the leg. You can hear the mithril of your weapon singing as you split your foe in two.",
+            "es": "Terrible golpe a la pierna. Puedes oír hablar el mithril de tu arma mientras abres a tu enemigo en dos."
+          },
+          "textGore": {
+            "es": "Pierna abierta en dos. Treinta puntos, aturdido seis, sin poder parar seis, sangra doce, -50 permanente. El mithril habla mientras divide carne y hueso."
+          },
+          "effects": {
+            "hits": 30,
+            "stunnedRounds": 6,
+            "noParryRounds": 6,
+            "bleedPerRound": 12,
+            "penalty": {
+              "value": -50
+            }
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "You circle your foe's flank and strike its ear. The impact caves in the skull. It dies of massive brain damage in 3 rounds.",
+            "es": "Rodeas el costado de tu enemigo y le alcanzas en el oído. El impacto hunde el cráneo. Muere de daño cerebral masivo en 3 asaltos."
+          },
+          "textGore": {
+            "es": "Oído con cráneo hundido. Quince puntos, +20 para ti, muere de daño cerebral en tres asaltos. El cráneo que cede hacia dentro bajo el golpe sagrado."
+          },
+          "effects": {
+            "hits": 15,
+            "attackerBonus": 20,
+            "outcome": "death"
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "Your foe dodges right into your weapon. You gut your foe, spilling its entrails in a heap, entangling it. It dies after 4 rounds from shock.",
+            "es": "Tu enemigo se aparta justo hacia tu arma. Abres al enemigo a tu enemigo haciéndole que sus vísceras caigan en un montón, enredándole en ellas. Muere después de 4 asaltos por el shock."
+          },
+          "textGore": {
+            "es": "Vísceras en montón. Treinta y cinco puntos, muere en cuatro asaltos. Las entrañas enredando a la bestia en su propia muerte."
+          },
+          "effects": {
+            "hits": 35,
+            "outcome": "death"
+          }
+        }
+      }
+    },
+    {
+      "min": 251,
+      "max": null,
+      "results": {
+        "normal": {
+          "text": {
+            "en": "Your foe closes its eyes and you strike with great skill and fury. You blind it.",
+            "es": "El enemigo cierra los ojos y golpeas con gran habilidad y furia. Lo dejas ciego."
+          },
+          "textGore": {
+            "es": "Ojos cerrados, ciego. Veinte puntos, aturdido seis, sin poder parar seis, -100 permanente, incapacitado. La bestia ciega es la bestia conquistada."
+          },
+          "effects": {
+            "hits": 20,
+            "stunnedRounds": 6,
+            "noParryRounds": 6,
+            "penalty": {
+              "value": -100
+            },
+            "outcome": "incapacitation"
+          }
+        },
+        "magic": {
+          "text": {
+            "en": "You leap and strike with force at the eyes. It has not realized it is dead; it will next round. Your weapon is trapped for 1 round.",
+            "es": "Brincas y golpeas con fuerza en los ojos. No se ha dado cuenta de que está muerto; lo hará en el siguiente asalto. Tu arma queda atrapada durante 1 asalto."
+          },
+          "textGore": {
+            "es": "Ojos golpeados. Muere en el siguiente asalto. +20 para ti. El arma atrapada un asalto. No sabe que está muerto todavía. Tú sí."
+          },
+          "effects": {
+            "attackerBonus": 20,
+            "outcome": "death"
+          }
+        },
+        "mithril": {
+          "text": {
+            "en": "Terrifying and inspired blow that drives bones through the lungs. It realizes it is dead before falling into a coma. It dies after 18 rounds.",
+            "es": "Terrorífico e inspirado golpe que hace que los huesos atraviesen los pulmones. Se da cuenta de que está muerto antes de entrar en coma. Muere después de 18 asaltos."
+          },
+          "textGore": {
+            "es": "Pulmones atravesados por huesos propios. Muere en dieciocho asaltos. Consciente de su muerte antes del coma. Dieciocho asaltos de agonía consciente."
+          },
+          "effects": {
+            "outcome": "death"
+          }
+        },
+        "holy": {
+          "text": {
+            "en": "Your mighty blow is the stuff of legends. You shatter the spine. It dies after 2 rounds.",
+            "es": "Tu poderoso golpe es la fuente de la que se alimentan las leyendas. Rompes la espina dorsal. Muere después de 2 asaltos."
+          },
+          "textGore": {
+            "es": "Espina dorsal rota. Cincuenta puntos, muere en dos asaltos. El golpe que alimentará leyendas durante generaciones."
+          },
+          "effects": {
+            "hits": 50,
+            "outcome": "death"
+          }
+        },
+        "slaying": {
+          "text": {
+            "en": "Blow to the flank that kills your foe after a chain reaction of broken bones. You are covered in blood.",
+            "es": "Golpe en el costado que mata a tu enemigo después de una reacción en cadena de huesos rotos. Estás cubierto de sangre."
+          },
+          "textGore": {
+            "es": "Reacción en cadena de huesos rotos. Cien puntos, muere. Cubierto de sangre. Cada hueso que cede rompe el siguiente. Una sinfonía de destrucción."
+          },
+          "effects": {
+            "hits": 100,
+            "outcome": "death"
+          }
+        }
+      }
+    }
+  ]
+}

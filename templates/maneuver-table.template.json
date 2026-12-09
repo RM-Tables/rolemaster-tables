@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/result-table.schema.json",
+  "id": "0.0",
+  "slug": "example-moving-maneuver",
+  "kind": "maneuver-table",
+  "category": "moving",
+  "source": { "book": "manual-de-combate", "table": "0.0" },
+  "name": { "en": "Moving Maneuver Table", "es": "Tabla de maniobras de movimiento" },
+  "columns": [
+    { "id": "routine", "label": { "en": "Routine", "es": "Rutinaria" } },
+    { "id": "easy", "label": { "en": "Easy", "es": "Fácil" } },
+    { "id": "light", "label": { "en": "Light", "es": "Ligera" } },
+    { "id": "medium", "label": { "en": "Medium", "es": "Media" } },
+    { "id": "hard", "label": { "en": "Hard", "es": "Difícil" } },
+    { "id": "very-hard", "label": { "en": "Very Hard", "es": "Muy difícil" } },
+    { "id": "extremely-hard", "label": { "en": "Extremely Hard", "es": "Extremadamente difícil" } },
+    { "id": "sheer-folly", "label": { "en": "Sheer Folly", "es": "Locura" } },
+    { "id": "absurd", "label": { "en": "Absurd", "es": "Absurda" } }
+  ],
+  "rows": [
+    { "min": 1, "max": 5, "results": { "routine": { "text": { "en": "…", "es": "…" } } } }
+  ]
+}

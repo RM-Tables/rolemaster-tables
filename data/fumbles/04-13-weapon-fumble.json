@@ -1,0 +1,901 @@
+{
+  "$schema": "../../schema/result-table.schema.json",
+  "id": "4.13",
+  "slug": "weapon-fumble",
+  "kind": "fumble-table",
+  "category": "weapon",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "4.13"
+  },
+  "name": {
+    "es": "Pifia con Arma",
+    "en": "Weapon Fumble"
+  },
+  "columns": [
+    {
+      "id": "one-handed",
+      "label": {
+        "en": "One-handed arms",
+        "es": "Armas a una mano"
+      }
+    },
+    {
+      "id": "two-handed",
+      "label": {
+        "en": "Two-handed arms",
+        "es": "Armas a dos manos"
+      }
+    },
+    {
+      "id": "pole-arms",
+      "label": {
+        "en": "Pole arms",
+        "es": "Armas de asta"
+      }
+    },
+    {
+      "id": "mounted",
+      "label": {
+        "en": "Mounted arms",
+        "es": "Armas montado"
+      }
+    },
+    {
+      "id": "thrown",
+      "label": {
+        "en": "Thrown arms",
+        "es": "Armas arrojadizas"
+      }
+    },
+    {
+      "id": "missile",
+      "label": {
+        "en": "Missile arms",
+        "es": "Armas de proyectil"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 1,
+      "max": 25,
+      "results": {
+        "one-handed": {
+          "text": {
+            "en": "Your hands are sweaty. You should do better.",
+            "es": "Tus manos están sudorosas. Deberías mejorar."
+          },
+          "textGore": {
+            "es": "Las manos te sudan como cerdo en matadero. El pomo resbala entre los dedos y casi se te escapa. Vergonzoso, pero al menos sigues vivo."
+          }
+        },
+        "two-handed": {
+          "text": {
+            "en": "God, this weapon is heavy! You lose the opportunity to strike.",
+            "es": "¡Dios, como pesa el arma! Pierdes la oportunidad de golpear."
+          },
+          "textGore": {
+            "es": "Esa mole de acero pesa más de lo que recordabas. Los brazos te tiemblan, la respiración se entrecorta. Pierdes el asalto resoplando como fuelle."
+          }
+        },
+        "pole-arms": {
+          "text": {
+            "en": "You snag your own clothing and lose the opportunity to strike.",
+            "es": "Te enganchas con tus ropas y pierdes la oportunidad de golpear."
+          },
+          "textGore": {
+            "es": "El asta se enreda en tu capa como si tuviera vida propia. Forcejeas con la tela mientras tu enemigo te mira con lástima. Pierdes el ataque."
+          }
+        },
+        "mounted": {
+          "text": {
+            "en": "Your mount tangles with your weapon. You lose the opportunity to deliver an attack.",
+            "es": "Tu montura se traba con tu arma. Pierdes la oportunidad de asestar un ataque."
+          },
+          "textGore": {
+            "es": "Tu montura resopla, sacude la cabeza y se traba con tu propia arma. Animal y jinete formáis un nudo gordiano de incompetencia. Pierdes el ataque."
+          }
+        },
+        "thrown": {
+          "text": {
+            "en": "Your grip is weak. You choose not to attack until you regain control.",
+            "es": "Tu agarre es débil. Prefieres no atacar hasta que recuperes el control."
+          },
+          "textGore": {
+            "es": "El arma se desliza entre tus dedos como una anguila. Decides aferrarte a ella en vez de arrojarla. La cordura, por una vez, gana."
+          }
+        },
+        "missile": {
+          "text": {
+            "en": "Sweat runs into your eyes. You choose not to attack. Good choice.",
+            "es": "El sudor se introduce en tus ojos. Prefieres no atacar. Buena elección."
+          },
+          "textGore": {
+            "es": "El sudor te pica en los ojos como ácido. Bajas el arma antes de disparar a ciegas a un compañero. Sabia decisión, por una vez."
+          }
+        }
+      }
+    },
+    {
+      "min": 26,
+      "max": 30,
+      "results": {
+        "one-handed": {
+          "text": {
+            "en": "Clumsy. You drop your weapon. You spend 2 rounds recovering it, unless you draw a new one next round.",
+            "es": "Torpe. Dejas caer tu arma. Tardas 2 asaltos en recuperarla, a menos que desenvaines una nueva en el próximo asalto."
+          },
+          "textGore": {
+            "es": "Patoso. El arma se te escurre y cae al barro con un patético chapoteo. Tardas 2 asaltos en recuperarla, salvo que saques otra antes."
+          }
+        },
+        "two-handed": {
+          "text": {
+            "en": "Your weapon goes flying. You spend 4 rounds recovering it, unless you draw a new one next round.",
+            "es": "Tu arma sale volando. Tardas 4 asaltos en recuperarla, a menos que desenvaines una nueva en el próximo asalto."
+          },
+          "textGore": {
+            "es": "Tu arma sale despedida girando como aspa de molino y aterriza a metros de distancia. Tardas 4 asaltos en recuperarla, salvo que desenvaines otra."
+          }
+        },
+        "pole-arms": {
+          "text": {
+            "en": "You misjudge and your weapon goes out of control. You lose the option to attack.",
+            "es": "Fallas en tu decisión y tu arma queda fuera de control. Pierdes la opción de atacar."
+          },
+          "textGore": {
+            "es": "Tu indecisión te cuesta cara. El asta gira en tus manos como pez moribundo. Pierdes el ataque."
+          }
+        },
+        "mounted": {
+          "text": {
+            "en": "You cannot find the right angle. You lose 2 rounds of attack (though you may parry).",
+            "es": "No puedes encontrar el ángulo bueno. Pierdes 2 asaltos de ataque (aunque puedes parar)."
+          },
+          "textGore": {
+            "es": "Buscas el ángulo. No lo encuentras. Buscas otro. Tampoco. Pierdes 2 asaltos de ataque dando vueltas como pollo sin cabeza (puedes parar)."
+          }
+        },
+        "thrown": {
+          "text": {
+            "en": "You misjudge but still maintain your grip on the weapon. You have -10 to your next attack.",
+            "es": "Fallas en tu decisión pero aún mantienes asida tu arma. Tienes -10 a tu próximo ataque."
+          },
+          "textGore": {
+            "es": "Dudas en el último instante. El arma sigue en tu mano pero el ritmo se ha roto. Tu próximo ataque va a -10."
+          }
+        },
+        "missile": {
+          "text": {
+            "en": "Your ten thumbs cannot load the weapon. You must reload.",
+            "es": "Tus diez pulgares no puede cargar el arma. Deberás recargarla."
+          },
+          "textGore": {
+            "es": "Tus dedos parecen salchichas crudas. La munición se te resbala una y otra vez. Te toca recargar desde cero."
+          }
+        }
+      }
+    },
+    {
+      "min": 31,
+      "max": 40,
+      "results": {
+        "one-handed": {
+          "text": {
+            "en": "Your foot slips. You lose the opportunity to deliver that crucial attack.",
+            "es": "Tu pie resbala. Pierdes la oportunidad de realizar ese ataque tan importante."
+          },
+          "textGore": {
+            "es": "Tu pie resbala sobre algo viscoso que prefieres no identificar. El ataque se va al carajo. Pierdes ese golpe que tan importante parecía."
+          }
+        },
+        "two-handed": {
+          "text": {
+            "en": "Your mind is elsewhere. You spend the rest of the round trying to get your bearings.",
+            "es": "Estás en la luna. Pasas el resto del asalto intentando aclararte."
+          },
+          "textGore": {
+            "es": "Te quedas mirando el aire como un imbécil. Pasas el asalto intentando recordar dónde estás y por qué llevas tanto hierro en las manos."
+          }
+        },
+        "pole-arms": {
+          "text": {
+            "en": "You are very clumsy. Your foot slides out. Stunned for 1 round.",
+            "es": "Eres muy torpe. Tu pie se desliza. Aturdido durante 1 asalto."
+          },
+          "textGore": {
+            "es": "Patoso integral. El pie se desliza, el cuerpo sigue y la cabeza llega tarde a la fiesta. Aturdido 1 asalto."
+          }
+        },
+        "mounted": {
+          "text": {
+            "en": "You slip from the saddle. You lose 2 rounds of attack (though you may parry).",
+            "es": "Resbalas de la silla de montar. Pierdes 2 asaltos de ataque (aunque puedes parar)."
+          },
+          "textGore": {
+            "es": "Te resbalas de la silla como saco de patatas. Pierdes 2 asaltos de ataque mientras te reacomodas (aún puedes parar entre maldiciones)."
+          }
+        },
+        "thrown": {
+          "text": {
+            "en": "You stumble. You lose 2 rounds of attack (though you may parry).",
+            "es": "Tropiezas. Pierdes 2 asaltos de ataque (aunque puedes parar)."
+          },
+          "textGore": {
+            "es": "Tropiezas con tu propio pie. Pierdes 2 asaltos manoteando para no estamparte de bruces (aún puedes parar)."
+          }
+        },
+        "missile": {
+          "text": {
+            "en": "Your ammunition slips to the ground. You must reload.",
+            "es": "Tu munición resbala al suelo. Deberás recargar."
+          },
+          "textGore": {
+            "es": "Tu munición se desparrama por el suelo como dientes de un cadáver. A recargar, payaso."
+          }
+        }
+      }
+    },
+    {
+      "min": 41,
+      "max": 50,
+      "results": {
+        "one-handed": {
+          "text": {
+            "en": "You are tense and pull a muscle. You take 1d5 hits of damage.",
+            "es": "Estás tenso, por lo que se te monta un músculo. Recibes 1d5 puntos de daño."
+          },
+          "textGore": {
+            "es": "Tensas tanto el brazo que un músculo cruje y se desgarra como cuero viejo. 1d5 puntos de daño, regalo de tu propio cuerpo."
+          }
+        },
+        "two-handed": {
+          "text": {
+            "en": "You trip over an imaginary dead turtle. You lose 2 rounds of attack (though you may parry).",
+            "es": "Tropiezas en una imaginaria tortuga muerta. Pierdes 2 asaltos de ataque (aunque puedes parar)."
+          },
+          "textGore": {
+            "es": "Tropiezas con una tortuga muerta imaginaria. Es real para ti. Pierdes 2 asaltos de ataque maldiciendo a un reptil que nadie más ve (puedes parar)."
+          }
+        },
+        "pole-arms": {
+          "text": {
+            "en": "Your weapon spins for 2 rounds. You may still parry at -10.",
+            "es": "Tu arma gira durante 2 asaltos. Aún puedes parar con -10."
+          },
+          "textGore": {
+            "es": "El asta empieza a girar sobre tu mano como bastón de feriante. Te toma 2 asaltos pararla. Aún puedes parar a -10."
+          }
+        },
+        "mounted": {
+          "text": {
+            "en": "Your mount dodges an invisible foe. Stunned 2 rounds.",
+            "es": "Tu montura esquiva a un enemigo invisible. Aturdido 2 asaltos."
+          },
+          "textGore": {
+            "es": "Tu montura se asusta de un fantasma propio. Se encabrita, tú casi caes, te aferras al cuello del bicho. Aturdido 2 asaltos."
+          }
+        },
+        "thrown": {
+          "text": {
+            "en": "You begin juggling your weapon due to a poor grip. You lose control and are stunned 3 rounds.",
+            "es": "Comienzas a hacer juegos malabares con tu arma debido a un mal agarre. Pierdes el control quedando aturdido 3 asaltos."
+          },
+          "textGore": {
+            "es": "Empiezas a hacer malabares con tu propia arma sin querer. Tres asaltos aturdido mientras intentas no acabar empalado por tu propia herramienta."
+          }
+        },
+        "missile": {
+          "text": {
+            "en": "You realize your ammunition is defective. After discarding it you realize your error. Reload.",
+            "es": "Te das cuenta de que tu munición es defectuosa. Después de desecharla te das cuenta de tu error. Recarga."
+          },
+          "textGore": {
+            "es": "Descartas la munición pensando que es defectuosa. No lo era. El error fue tuyo. Recarga, genio."
+          }
+        }
+      }
+    },
+    {
+      "min": 51,
+      "max": 60,
+      "results": {
+        "one-handed": {
+          "text": {
+            "en": "You attempt to surprise your foe with a sweeping maneuver. You are terrible. You lose 2 rounds while you try to recover.",
+            "es": "Intentas sorprender a tu enemigo con una maniobra envolvente. Eres malo. Pierdes 2 asaltos mientras intentas recuperarte."
+          },
+          "textGore": {
+            "es": "Intentas una maniobra envolvente de manual y sales hecho un ovillo. Pierdes 2 asaltos buscando dónde quedaron tus pies."
+          }
+        },
+        "two-handed": {
+          "text": {
+            "en": "Your combination of acrobatics and attacks is anything but impressive. You lose 2 rounds of attack (though you may parry).",
+            "es": "Tu combinación de acrobacias y ataques es todo menos impresionante. Pierdes 2 asaltos de ataque (aunque puedes parar)."
+          },
+          "textGore": {
+            "es": "Tu numerito de acrobata con dos manos de acero es tan grotesco que un crío se taparía los ojos. Pierdes 2 asaltos (aún puedes parar)."
+          }
+        },
+        "pole-arms": {
+          "text": {
+            "en": "You trip over a nearby fixed object. Stunned and unable to parry for 2 rounds.",
+            "es": "Tropiezas con un objeto fijo cercano. Aturdido y sin poder parar durante 2 asaltos."
+          },
+          "textGore": {
+            "es": "Tropiezas con un mojón, un muerto, una raíz; lo que sea, ahí está. Aturdido y sin poder parar durante 2 asaltos."
+          }
+        },
+        "mounted": {
+          "text": {
+            "en": "You lose your grip on your weapon. Fortunately, it catches in your mount's stirrup. You lose all grace and are stunned for 3 rounds.",
+            "es": "Pierdes el agarre de tu arma. Por suerte, queda fija en el estribo de tu montura. Pierdes toda gracia y quedas aturdido durante 3 asaltos."
+          },
+          "textGore": {
+            "es": "Pierdes el agarre del arma. Por pura suerte queda clavada en el estribo. Pareces un tullido a caballo. Aturdido 3 asaltos."
+          }
+        },
+        "thrown": {
+          "text": {
+            "en": "Poor shot. Your weapon travels 2d3 meters to the left of your enemy.",
+            "es": "Pobre disparo. Tu arma viaja 2d3 metros a la izquierda de tu enemigo."
+          },
+          "textGore": {
+            "es": "Lanzamiento patético. El arma vuela 2d3 metros a la izquierda del objetivo y se clava en cualquier cosa menos en lo que querías."
+          }
+        },
+        "missile": {
+          "text": {
+            "en": "Your ammunition tries to escape your weapon! Try a melee attack next time.",
+            "es": "¡Tu munición intenta salirse de tu arma! Intenta un ataque cuerpo a cuerpo la próxima vez."
+          },
+          "textGore": {
+            "es": "¡Tu munición intenta huir del arma como una rata! Próxima vez prueba a clavarle el dedo al enemigo. Será más efectivo."
+          }
+        }
+      }
+    },
+    {
+      "min": 61,
+      "max": 65,
+      "results": {
+        "one-handed": {
+          "text": {
+            "en": "You snag your weapon on your own clothing, sending it flying from your hand. You spend 2 rounds trying to keep it from hitting the ground.",
+            "es": "Enganchas el arma en tus propias ropas, haciendo que salga disparada de tu mano. Pasas 2 asaltos intentando que no caiga al suelo."
+          },
+          "textGore": {
+            "es": "El arma se engancha en tu propia camisa y sale catapultada. Pasas 2 asaltos cazándola al vuelo como un tonto malabarista."
+          }
+        },
+        "two-handed": {
+          "text": {
+            "en": "Your weapon flies from your hands but you manage to catch it before it leaves your reach. You lose 2 rounds of attack.",
+            "es": "Tu arma sale volando de tus manos pero eres capaz de cogerla antes de que salga de tu alcance. Pierdes 2 asaltos de ataque."
+          },
+          "textGore": {
+            "es": "El arma se te escapa girando en el aire. Saltas, la atrapas, sobrevives a tu propia torpeza. Pierdes 2 asaltos de ataque."
+          }
+        },
+        "pole-arms": {
+          "text": {
+            "en": "The shaft catches in your legs. You nearly fall in an impressive display of clumsiness. Your next attack is at -20.",
+            "es": "El asta fue enganchado en tus piernas. Casi caes en una impresionante muestra de torpeza. Tu siguiente ataque será a -20."
+          },
+          "textGore": {
+            "es": "El asta se cuela entre tus piernas y casi te tira de bruces. Tu próximo ataque va a -20, y el ridículo es eterno."
+          }
+        },
+        "mounted": {
+          "text": {
+            "en": "Your poor mount stumbles. Stunned for 2 rounds.",
+            "es": "Tu pobre montura tropieza. Aturdido durante 2 asaltos."
+          },
+          "textGore": {
+            "es": "Tu pobre bestia tropieza y casi se cae de hocicos. Aturdido 2 asaltos mientras el animal te perdona en silencio."
+          }
+        },
+        "thrown": {
+          "text": {
+            "en": "Your weapon flies straight up! You duck for cover while your weapon rolls for breakage.",
+            "es": "¡Tu arma sale despedida hacia arriba! Te agachas cubriéndote mientras tu arma tira por rotura."
+          },
+          "textGore": {
+            "es": "El arma sale despedida hacia el cielo como si quisiera escapar de ti. Te agachas mientras cae. Tira por rotura."
+          }
+        },
+        "missile": {
+          "text": {
+            "en": "Your weapon falls from your hands. You spend 2 rounds recovering it, unless you draw a new one.",
+            "es": "Tu arma cae de tus manos. Pasas 2 asaltos recuperándola, a menos que desenvaines una nueva."
+          },
+          "textGore": {
+            "es": "El arma se te escurre de las manos y aterriza en el barro. Pasas 2 asaltos recuperándola, salvo que desenfundes otra."
+          }
+        }
+      }
+    },
+    {
+      "min": 66,
+      "max": 66,
+      "results": {
+        "one-handed": {
+          "text": {
+            "en": "You execute a perfect attack... against your nearest ally (or yourself if no one is nearby). Your ally takes 1d10 hits and a 'B' critical.",
+            "es": "Ejecutas un ataque perfecto... contra tu aliado más cercano (o contra ti mismo si no hay nadie cerca). Tu aliado recibe 1d10 puntos un crítico 'B'."
+          },
+          "textGore": {
+            "es": "Ejecutas un mandoble perfecto, técnica de manual... contra tu propio aliado (o contra ti mismo si nadie hay cerca). El infortunado recibe 1d10 puntos y un crítico 'B'. Buen trabajo."
+          }
+        },
+        "two-handed": {
+          "text": {
+            "en": "An acrobatic maneuver leaves you flat on your back on the ground. You take 2d10 hits and an 'E' Crush critical.",
+            "es": "Maniobra acrobática que te deja estirado de espaldas en el suelo. Recibes 2d10 puntos un crítico 'E' de Aplastamiento."
+          },
+          "textGore": {
+            "es": "Pirueta acrobática que termina contigo de espaldas en el suelo, sin aire y con la sensación de haber sido pisado por un caballo. 2d10 puntos y un crítico 'E' de Aplastamiento. De ti mismo."
+          }
+        },
+        "pole-arms": {
+          "text": {
+            "en": "Roll for weapon breakage as you have driven it into the ground. Stunned 6 rounds from the impact.",
+            "es": "Debes tirar por rotura de tu arma ya que la has clavado en el suelo. Aturdido 6 asaltos debido al impacto."
+          },
+          "textGore": {
+            "es": "Clavas el asta en el suelo con tal fuerza que el palo casi se parte y tu cráneo casi te dice adiós. Tira por rotura. Aturdido 6 asaltos."
+          }
+        },
+        "mounted": {
+          "text": {
+            "en": "Your wild swing severs the girth of your mount. You and your saddle fall from your poor beast. You receive an 'A' Crush critical.",
+            "es": "Tu mandoble rebana la cincha de tu montura. Tú y tu silla de montar caéis de tu pobre bestia. Recibes un crítico 'A' de Aplastamiento."
+          },
+          "textGore": {
+            "es": "Tu mandoble parte limpiamente la cincha. Caes con silla y todo, hecho un fardo, mientras tu montura mira con desprecio. Crítico 'A' de Aplastamiento."
+          }
+        },
+        "thrown": {
+          "text": {
+            "en": "Your fierce battle cry is followed by silence as you strike yourself. Receive a 'D' Crush critical.",
+            "es": "Tu feroz grito es seguido por el silencio al golpearte tú mismo. Recibe un crítico 'D' de Aplastamiento."
+          },
+          "textGore": {
+            "es": "Lanzas un grito feroz... seguido de un silencio aún más feroz al golpearte a ti mismo con tu propia arma. Crítico 'D' de Aplastamiento. Inolvidable."
+          }
+        },
+        "missile": {
+          "text": {
+            "en": "Receive an 'A' Crush critical as your weapon snaps in two.",
+            "es": "Recibe un crítico 'A' de Aplastamiento ya que tu arma se parte en dos."
+          },
+          "textGore": {
+            "es": "El arma se parte en dos con un chasquido seco. Un fragmento te golpea en plena cara. Crítico 'A' de Aplastamiento, gentileza de tu propia herramienta."
+          }
+        }
+      }
+    },
+    {
+      "min": 67,
+      "max": 70,
+      "results": {
+        "one-handed": {
+          "text": {
+            "en": "You trip over an imaginary surface. You spend 2 rounds stumbling about. You may still parry.",
+            "es": "Tropiezas sobre una superficie imaginaria. Pasas 2 asaltos dando traspiés. Aún puedes parar."
+          },
+          "textGore": {
+            "es": "Tropiezas con una superficie que solo existe en tu cabeza. Pasas 2 asaltos haciendo el cangrejo. Aún puedes parar entre traspiés."
+          }
+        },
+        "two-handed": {
+          "text": {
+            "en": "You gracefully drop your weapon to the ground. You manage to kick it back into your hand but lose 2 rounds while trying.",
+            "es": "Dejas caer tu arma al suelo con gracia. Eres capaz de patearla y hacerla volver a tu mano pero pierdes 2 asaltos mientras lo intentas."
+          },
+          "textGore": {
+            "es": "Tiras el arma al suelo con una elegancia digna de mejor causa. Logras recogerla con el pie y devolverla a tu mano, pero pierdes 2 asaltos en la pantomima."
+          }
+        },
+        "pole-arms": {
+          "text": {
+            "en": "Your weapon seems to have a mind of its own! Your next round is at -50 while you try to bring it under control.",
+            "es": "¡Tu arma parece tener mente propia! Tu siguiente asalto será a -50 mientras intentas mantenerla bajo control."
+          },
+          "textGore": {
+            "es": "El arma cobra vida y trata de huir. Tu próximo asalto será a -50 mientras la sometes a base de improperios."
+          }
+        },
+        "mounted": {
+          "text": {
+            "en": "Your girth breaks! You slide to one side quickly. Stunned for 2 rounds.",
+            "es": "¡Tu cincha se rompe! Te deslizas hacia un lado rápidamente. Aturdido durante 2 asaltos."
+          },
+          "textGore": {
+            "es": "¡La cincha cede con un chasquido seco! Te ladeas a punto de desplomarte. Aturdido 2 asaltos colgando como saco torcido."
+          }
+        },
+        "thrown": {
+          "text": {
+            "en": "You cannot control your aim; your weapon flies 2d3 meters to the right of the target.",
+            "es": "No puedes controlar tu puntería; tu arma sale volando 2d3 metros a la derecha del objetivo."
+          },
+          "textGore": {
+            "es": "Tu puntería se va al diablo. El arma vuela 2d3 metros a la derecha del objetivo, donde no había nada que valga la pena golpear."
+          }
+        },
+        "missile": {
+          "text": {
+            "en": "Your grip fails and your weapon flies from your hands. You spend 2 rounds recovering it, unless you draw a new one.",
+            "es": "Tu agarre falla y tu arma sale despedida de tus manos. Pasas 2 asaltos recuperándola, a menos que desenvaines una nueva."
+          },
+          "textGore": {
+            "es": "El agarre cede y el arma sale catapultada de tus manos. Pasas 2 asaltos buscándola entre cuerpos y barro, salvo que saques otra."
+          }
+        }
+      }
+    },
+    {
+      "min": 71,
+      "max": 80,
+      "results": {
+        "one-handed": {
+          "text": {
+            "en": "You are distracted by that cursed goblin in the corner. You lose the next 2 rounds of attack.",
+            "es": "Te ha distraído ese maldito duende de la esquina. Pierdes los 2 asaltos de ataque siguientes."
+          },
+          "textGore": {
+            "es": "Te distrae un duende imaginario en la esquina. Solo tú lo ves. Pierdes los 2 asaltos siguientes mientras tu enemigo te observa, perplejo."
+          }
+        },
+        "two-handed": {
+          "text": {
+            "en": "You strain the muscles in your shoulders from your powerful attack (which misses). Stunned for 2 rounds.",
+            "es": "Entrahas los músculos de tus hombros debido a tu poderoso ataque (que falla). Aturdido durante 2 asaltos."
+          },
+          "textGore": {
+            "es": "Tus hombros chillan con un crujido húmedo tras un mandoble titánico... que falla. Aturdido 2 asaltos mientras los músculos se quejan."
+          }
+        },
+        "pole-arms": {
+          "text": {
+            "en": "Your ineptitude is obvious to all. You lose 3 rounds of attacks and are stunned for 2 rounds.",
+            "es": "Tu ineptitud es obvia para todos. Pierdes 3 asaltos de ataques y estás aturdido durante 2 asaltos."
+          },
+          "textGore": {
+            "es": "Tu incompetencia es manifiesta para todos los presentes, vivos o muertos. Pierdes 3 asaltos de ataque y estás aturdido 2 más."
+          }
+        },
+        "mounted": {
+          "text": {
+            "en": "Your weapon falls to the ground (roll for breakage).",
+            "es": "Tu arma cae al suelo (tira por rotura)."
+          },
+          "textGore": {
+            "es": "El arma cae al suelo con un golpe seco que no augura nada bueno. Tira por rotura."
+          }
+        },
+        "thrown": {
+          "text": {
+            "en": "Just as you are about to fire, you step into an imaginary hole. You lose 3 rounds trying to get to your feet.",
+            "es": "Justo cuando vas a disparar, pones el pie en un agujero imaginario. Pierdes 3 asaltos intentando poner en pie."
+          },
+          "textGore": {
+            "es": "Justo cuando ibas a disparar, el pie cae en un agujero invisible. Pierdes 3 asaltos arrastrándote para volver a estar de pie."
+          }
+        },
+        "missile": {
+          "text": {
+            "en": "Your bowstring snaps! Draw a new weapon or restring this one.",
+            "es": "¡La cuerda del arco se rompe! Saca un arma nueva o ponle una cuerda a esta."
+          },
+          "textGore": {
+            "es": "¡La cuerda del arco revienta con un latigazo brutal! Saca otra arma o ponle cuerda nueva si tienes paciencia."
+          }
+        }
+      }
+    },
+    {
+      "min": 81,
+      "max": 85,
+      "results": {
+        "one-handed": {
+          "text": {
+            "en": "You suddenly have the wind knocked out of you. Take 2 rounds to compose yourself.",
+            "es": "Te quedas sin respiración de repente. Tómate 2 asaltos para relajarte."
+          },
+          "textGore": {
+            "es": "Te quedas sin aire de golpe, como si te hubieran dado un puñetazo invisible en el pecho. 2 asaltos jadeando."
+          }
+        },
+        "two-handed": {
+          "text": {
+            "en": "You lose your grip just as you begin to swing. Your weapon tries to escape you. You spend 3 rounds trying to regain control. You may still parry.",
+            "es": "Pierdes el agarre en el momento en que comienzas a golpear. Tu arma intenta escaparse de ti. Pasas 3 asaltos intentando recuperar el control. Aún puedes parar."
+          },
+          "textGore": {
+            "es": "El agarre cede en pleno mandoble. El arma tira de ti como bestia salvaje. Pasas 3 asaltos domándola (aún puedes parar)."
+          }
+        },
+        "pole-arms": {
+          "text": {
+            "en": "A poor move that narrowly misses your own head. Stunned and unable to parry for 3 rounds (try a bow next time).",
+            "es": "Un mal movimiento que falla por poco golpearte la cabeza. Aturdido e incapaz de parar durante 3 asaltos (inténtalo con un arco la próxima vez)."
+          },
+          "textGore": {
+            "es": "Por un pelo no te abres la cabeza con tu propia arma. Aturdido y sin poder parar durante 3 asaltos (prueba con un arco la próxima vez, inútil)."
+          }
+        },
+        "mounted": {
+          "text": {
+            "en": "Your weapon escapes your hands! Draw a new one.",
+            "es": "¡Tu arma se escapa de tus manos! Desenvaina una nueva."
+          },
+          "textGore": {
+            "es": "¡El arma sale catapultada de tus manos sin previo aviso! Desenvaina otra antes de que tu enemigo termine de reírse."
+          }
+        },
+        "thrown": {
+          "text": {
+            "en": "Your weapon falls to the ground as you begin to aim. You spend 4 rounds recovering it, unless you draw a new one.",
+            "es": "Tu arma cae al suelo cuando comienzas a apuntar con ella. Pasas 4 asaltos recuperándola, a menos que desenvaines una nueva."
+          },
+          "textGore": {
+            "es": "El arma cae al suelo justo cuando ibas a apuntar. Pasas 4 asaltos buscándola entre cadáveres y barro, salvo que desenfundes otra."
+          }
+        },
+        "missile": {
+          "text": {
+            "en": "Your weapon recoils when you fire. Your attack misses, and you are stunned and unable to parry for 3 rounds.",
+            "es": "Tu arma retrocede cuando disparas. Tu ataque falla, pero estás aturdido e incapaz de parar durante 3 asaltos."
+          },
+          "textGore": {
+            "es": "El retroceso te golpea el hombro como mula coceando. El disparo falla y quedas aturdido y sin poder parar 3 asaltos."
+          }
+        }
+      }
+    },
+    {
+      "min": 86,
+      "max": 90,
+      "results": {
+        "one-handed": {
+          "text": {
+            "en": "Perhaps you will learn that dancing is not appropriate in combat. Stunned 2 rounds due to your incompetence.",
+            "es": "Por suerte aprenderás que ese bailoteo no es apropiado en combate. Aturdido 2 asaltos por tu falta de capacidad."
+          },
+          "textGore": {
+            "es": "Tu pasito de baile en pleno combate aprende a saberte mal. Aturdido 2 asaltos por tu propia incapacidad."
+          }
+        },
+        "two-handed": {
+          "text": {
+            "en": "You pulled a muscle during that last swing and now it begins to hurt! Stunned for 3 rounds while you recover.",
+            "es": "¡Has tirado de algún músculo durante el último mandoble y ahora comienza a doler! Aturdido durante 3 asaltos mientras te recuperas."
+          },
+          "textGore": {
+            "es": "Has tirado de algo en el último mandoble. Ese músculo gritón te recordará el error durante semanas. Aturdido 3 asaltos."
+          }
+        },
+        "pole-arms": {
+          "text": {
+            "en": "There it goes! Your weapon leaps from your hands; you spend 6 rounds recovering it, unless you draw a new one.",
+            "es": "¡Allá va eso! Tu arma salta de tus manos; pasas 6 asaltos recuperándola, a menos que desenvaines una nueva."
+          },
+          "textGore": {
+            "es": "¡Allá va! El arma escapa de tus manos como pájaro asustado. Pasas 6 asaltos persiguiéndola, salvo que saques otra."
+          }
+        },
+        "mounted": {
+          "text": {
+            "en": "Roll for weapon breakage as it strikes the hardest part of your enemy. You take 2d10 hits from the impact.",
+            "es": "Tira por rotura de tu arma ya que golpea la parte más dura de tu enemigo. Recibes 2d10 puntos del impacto."
+          },
+          "textGore": {
+            "es": "Tu arma golpea la parte más dura de tu enemigo —puro hueso, puro acero— y se resiente. Tira por rotura. Recibes 2d10 puntos del impacto."
+          }
+        },
+        "thrown": {
+          "text": {
+            "en": "Your poor, weak throw sends the weapon 1 meter from you. It immediately bounces back and hits you. No damage but you are stunned for 6 rounds.",
+            "es": "Tu pobre y débil disparo manda el arma a 1 metro de ti. Inmediatamente te retrocede y te golpea. No recibes daño pero estás aturdido durante 6 asaltos."
+          },
+          "textGore": {
+            "es": "Lanzamiento patético: el arma vuela un metro, hace una pirueta absurda y regresa a golpearte en la frente. No daño, pero aturdido 6 asaltos."
+          }
+        },
+        "missile": {
+          "text": {
+            "en": "You fired too soon! Your arrow falls 3d3 meters short of your enemy. Additionally, you spend 2 rounds finding more ammunition.",
+            "es": "¡Has disparado demasiado pronto! Tu flecha cae 3d3 metros antes de llegar a tu enemigo. Además tardas 2 asaltos en encontrar más munición."
+          },
+          "textGore": {
+            "es": "¡Disparas demasiado pronto, manazas! La flecha cae 3d3 metros antes del objetivo y tardas 2 asaltos en encontrar más munición."
+          }
+        }
+      }
+    },
+    {
+      "min": 91,
+      "max": 95,
+      "results": {
+        "one-handed": {
+          "text": {
+            "en": "You fall as your attack carries you too far forward. Stunned for 3 rounds.",
+            "es": "Caes al ir tu ataque demasiado lejos de ti. Aturdido durante 3 asaltos."
+          },
+          "textGore": {
+            "es": "Te lanzas hacia adelante con tanto ímpetu que el suelo viene a recibirte de cara. Aturdido 3 asaltos comiendo tierra."
+          }
+        },
+        "two-handed": {
+          "text": {
+            "en": "You fall and nearly disembowel yourself with your own weapon! Stunned 4 rounds.",
+            "es": "¡Caes y casi te destripas con tu propia arma! Aturdido 4 asaltos."
+          },
+          "textGore": {
+            "es": "¡Caes hacia adelante y por poco te abres en canal con tu propia arma! El filo te roza la piel del vientre. Aturdido 4 asaltos sudando frío."
+          }
+        },
+        "pole-arms": {
+          "text": {
+            "en": "You fall, striking the ground with your head. Unconscious for 4 rounds and stunned 3 more.",
+            "es": "Caes golpeando el suelo con tu cabeza. Inconsciente durante 4 asaltos y aturdido 3 más."
+          },
+          "textGore": {
+            "es": "Caes de cabeza contra el suelo con un crujido inquietante. Inconsciente 4 asaltos. Cuando despiertes, sigues aturdido otros 3."
+          }
+        },
+        "mounted": {
+          "text": {
+            "en": "Your beast rears just as you were about to strike. Stunned 1 round and unable to parry for 3 rounds.",
+            "es": "Tu bestia se encabrita justo cuando ibas a golpear. Aturdido 1 asalto y no puedes parar durante 3 asaltos."
+          },
+          "textGore": {
+            "es": "Tu bestia se encabrita justo en el momento del golpe, relinchando como poseída. Aturdido 1 asalto y sin poder parar durante 3 asaltos."
+          }
+        },
+        "thrown": {
+          "text": {
+            "en": "Your weapon flies behind you, landing 4d3 meters away.",
+            "es": "Tu arma sale volando detrás de ti, cayendo a 4d3 metros."
+          },
+          "textGore": {
+            "es": "El arma vuela hacia atrás como si te odiase, aterrizando a 4d3 metros detrás de ti. Probablemente cerca de algún enemigo."
+          }
+        },
+        "missile": {
+          "text": {
+            "en": "Your shot goes wide as you slip and fall while firing. Stunned for 6 rounds and unable to parry for 2 rounds.",
+            "es": "Tu disparo sale desviado al resballar y caer mientras lo realizabas. Aturdido durante 6 asaltos y no puedes parar durante 2 asaltos."
+          },
+          "textGore": {
+            "es": "Resbalas en pleno disparo y caes hecho un trapo. Aturdido 6 asaltos y sin poder parar 2 asaltos. El arco te golpea en la barbilla al caer."
+          }
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 99,
+      "results": {
+        "one-handed": {
+          "text": {
+            "en": "The excitement is too much for you! Your momentary frenzy leaves you stunned and unable to parry for 3 rounds.",
+            "es": "¡La excitación es demasiado para ti! Tu frenesí momentáneo te deja aturdido y sin poder parar durante 3 asaltos."
+          },
+          "textGore": {
+            "es": "¡La excitación del combate te supera y entras en frenesí descontrolado! Aturdido y sin poder parar 3 asaltos mientras tu propio cerebro te traiciona."
+          }
+        },
+        "two-handed": {
+          "text": {
+            "en": "You stumble and fall. Unconscious for 4 rounds and unable to parry for 3 rounds.",
+            "es": "Tropiezas y caes. Inconsciente durante 4 asaltos y sin poder parar durante 3 asaltos."
+          },
+          "textGore": {
+            "es": "Tropiezas y caes con un golpe que te apaga las luces. Inconsciente 4 asaltos y sin poder parar 3 más. Tu enemigo decide qué hacer contigo."
+          }
+        },
+        "pole-arms": {
+          "text": {
+            "en": "Your shoulder should not have done that! Stunned and unable to parry for 3 rounds. You fight at -25.",
+            "es": "¡Tu hombro no debería haber hecho eso! Aturdido y sin poder parar durante 3 asaltos. Luchas a -25."
+          },
+          "textGore": {
+            "es": "¡Tu hombro suelta un chasquido húmedo que no debería! Aturdido y sin poder parar 3 asaltos. Luchas a -25 con el brazo casi muerto."
+          }
+        },
+        "mounted": {
+          "text": {
+            "en": "Your mount leaps wildly. You take 4d10 hits from the impact and are stunned and unable to parry for 6 rounds.",
+            "es": "Tu montura salta salvajemente. Recibes 4d10 puntos del impacto y quedas aturdido y sin poder parar durante 6 asaltos."
+          },
+          "textGore": {
+            "es": "Tu montura salta como demonio enloquecido. Recibes 4d10 puntos del impacto al caer y quedas aturdido y sin poder parar 6 asaltos."
+          }
+        },
+        "thrown": {
+          "text": {
+            "en": "You stumble as you throw. Your throw goes wild, leaving you stunned for 12 rounds.",
+            "es": "Tropiezas al disparar. Tu lanzamiento sale salvajemente, quedando aturdido durante 12 asaltos."
+          },
+          "textGore": {
+            "es": "Tropiezas al lanzar. El arma sale por donde le da la gana y tú quedas aturdido 12 asaltos preguntándote qué demonios acaba de pasar."
+          }
+        },
+        "missile": {
+          "text": {
+            "en": "Your weapon breaks! (you misjudged your own strength). Stunned for 4 rounds.",
+            "es": "¡Tu arma se rompe! (no has medido tu fuerza). Aturdido durante 4 asaltos."
+          },
+          "textGore": {
+            "es": "¡Tu arma estalla en pedazos! (no calculaste tu fuerza, salvaje). Aturdido 4 asaltos con astillas en la cara."
+          }
+        }
+      }
+    },
+    {
+      "min": 100,
+      "max": 100,
+      "results": {
+        "one-handed": {
+          "text": {
+            "en": "You attempt to mutilate yourself. You receive a 'D' critical.",
+            "es": "Intentas mutilarte. Recibes un crítico 'D'."
+          },
+          "textGore": {
+            "es": "Te automutilas con la elegancia de un carnicero borracho. Crítico 'D' contigo mismo. El bardo escribirá una canción ridícula al respecto."
+          }
+        },
+        "two-handed": {
+          "text": {
+            "en": "Worst move in years! Unconscious for 2 days with a sore groin. There is a 50% chance your enemies are incapacitated with laughter for 3 rounds.",
+            "es": "¡El peor movimiento en años! Inconsciente durante 2 días con una ingle dolorida. Hay un 50% de probabilidades de que tus enemigos estén 3 asaltos incapacitados de la risa."
+          },
+          "textGore": {
+            "es": "El peor movimiento de tu carrera. La empuñadura aterriza justo entre tus piernas. Inconsciente 2 días con la ingle palpitante. 50% de que tus enemigos queden 3 asaltos incapacitados de la carcajada."
+          }
+        },
+        "pole-arms": {
+          "text": {
+            "en": "Your weapon breaks, a piece striking you in the head. Stunned and unable to parry for 6 rounds.",
+            "es": "Tu arma se rompe, golpeándote un trozo en la cabeza. Aturdido y sin poder parar durante 6 asaltos."
+          },
+          "textGore": {
+            "es": "Tu arma se parte con un crujido seco y un fragmento te golpea en plena sien. Aturdido y sin poder parar 6 asaltos."
+          }
+        },
+        "mounted": {
+          "text": {
+            "en": "You cannot stay on your mount! You fall and receive a 'D' Crush critical.",
+            "es": "¡No puedes mantenerte en tu montura! Caes y recibes un crítico 'D' de Aplastamiento."
+          },
+          "textGore": {
+            "es": "¡No puedes mantenerte en la silla! Caes de cabeza al suelo con la elegancia de un saco de nabos. Crítico 'D' de Aplastamiento."
+          }
+        },
+        "thrown": {
+          "text": {
+            "en": "You accidentally strike yourself in your attempt to attack. You receive a 'D' Crush critical.",
+            "es": "Te golpeas accidentalmente en tu intento de ataque. Recibes un crítico 'D' de Aplastamiento."
+          },
+          "textGore": {
+            "es": "Te golpeas en pleno intento de ataque con tu propia arma. Crítico 'D' de Aplastamiento. La estupidez tiene precio."
+          }
+        },
+        "missile": {
+          "text": {
+            "en": "Abysmal execution. You take 5 hits as the weapon strikes you. You permanently sever a finger, losing 2 hits per round due to bleeding.",
+            "es": "Ejecución pésima. Recibes 5 puntos al golpearte el arma. Te amputas permanentemente un dedo perdiendo 2 puntos por asalto debido a la hemorragia."
+          },
+          "textGore": {
+            "es": "Ejecución pésima de manual. 5 puntos al golpearte con tu propia arma. Te amputas un dedo de cuajo: pierdes 2 puntos por asalto por la sangre que mana a borbotones."
+          }
+        }
+      }
+    }
+  ]
+}

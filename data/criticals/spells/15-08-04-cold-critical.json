@@ -1,0 +1,1644 @@
+{
+  "$schema": "../../../schema/result-table.schema.json",
+  "id": "15.8.4",
+  "slug": "cold-critical",
+  "kind": "critical-table",
+  "category": "spell",
+  "source": {
+    "book": "manual-de-combate",
+    "table": "15.8.4"
+  },
+  "name": {
+    "es": "Aciertos Críticos de Frío",
+    "en": "Cold Criticals"
+  },
+  "columns": [
+    {
+      "id": "A",
+      "label": {
+        "en": "A",
+        "es": "A"
+      }
+    },
+    {
+      "id": "B",
+      "label": {
+        "en": "B",
+        "es": "B"
+      }
+    },
+    {
+      "id": "C",
+      "label": {
+        "en": "C",
+        "es": "C"
+      }
+    },
+    {
+      "id": "D",
+      "label": {
+        "en": "D",
+        "es": "D"
+      }
+    },
+    {
+      "id": "E",
+      "label": {
+        "en": "E",
+        "es": "E"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "min": 1,
+      "max": 5,
+      "results": {
+        "A": {
+          "text": {
+            "en": "A breeze of cold air.",
+            "es": "Brisa de aire frío."
+          },
+          "textGore": {
+            "en": "A little cold breeze. Charming. Was that a spell or did you leave the window open, you utter incompetent?",
+            "es": "Una brisita fría. Encantador. ¿Eso era un hechizo o has dejado la ventana abierta, pedazo de inepto?"
+          },
+          "notation": "hp=0"
+        },
+        "B": {
+          "text": {
+            "en": "A chill runs through the foe from head to toe.",
+            "es": "Un escalofrío recorre al adversario de arriba a abajo."
+          },
+          "textGore": {
+            "en": "A chill runs through the foe. How adorable. My dead grandmother causes more shivers with her memory than you do with your conjurations.",
+            "es": "Un escalofriíto recorre al adversario. Qué adorable. Mi abuelo muerto causa más escalofrío con su memoria que tú con tus conjuros."
+          },
+          "notation": "hp=0"
+        },
+        "C": {
+          "text": {
+            "en": "The cold bites at the foe's exposed skin.",
+            "es": "El frío muerde la piel del adversario."
+          },
+          "textGore": {
+            "en": "The cold bites the skin... like a toothless kitten. Fascinating display of arcane incompetence.",
+            "es": "El frío le muerde la piel... como un gatito sin dientes. Fascinante demostración de incompetencia arcana."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "hp=1"
+        },
+        "D": {
+          "text": {
+            "en": "A frigid blast strikes the chest.",
+            "es": "Un ramalazo gélido le golpea en el pecho."
+          },
+          "textGore": {
+            "en": "A frigid blast strikes the chest. The foe doesn't even flinch. Was that supposed to be ice magic? How precious.",
+            "es": "Un ramalazo gélido le golpea en el pecho. El adversario ni se inmuta. ¿Eso pretendía ser magia de hielo? Qué tierno."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "hp=2"
+        },
+        "E": {
+          "text": {
+            "en": "The air freezes briefly around the foe.",
+            "es": "El aire se congela brevemente a su alrededor."
+          },
+          "textGore": {
+            "en": "Air freezes briefly around the foe. Briefly. As brief as your talent. An open window in winter is more threatening.",
+            "es": "El aire se congela brevemente a su alrededor. Brevemente. Tan breve como tu talento. Una ventana abierta en invierno es más amenazante."
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "hp=3"
+        }
+      }
+    },
+    {
+      "min": 6,
+      "max": 10,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Frost licks across the surface of the armor.",
+            "es": "La escarcha lame la superficie de la armadura."
+          },
+          "textGore": {
+            "en": "Frost licks the armor without conviction. I've seen more ice in a beer mug than in your pathetic spell.",
+            "es": "La escarcha lame la armadura sin convicción alguna. He visto más hielo en una jarra de cerveza que en tu patético hechizo."
+          },
+          "effects": {
+            "hits": 1
+          },
+          "notation": "hp=1"
+        },
+        "B": {
+          "text": {
+            "en": "Cold seeps between the joints of the equipment.",
+            "es": "El frío se cuela entre las juntas del equipo."
+          },
+          "textGore": {
+            "en": "Cold seeps between equipment joints. What an extraordinary achievement: you've managed what any draft of air accomplishes.",
+            "es": "El frío se cuela entre las juntas del equipo. Qué logro más extraordinario: has conseguido lo que consigue cualquier corriente de aire."
+          },
+          "effects": {
+            "hits": 2
+          },
+          "notation": "hp=2"
+        },
+        "C": {
+          "text": {
+            "en": "Burst of frozen air.",
+            "es": "Estallido de aire congelado."
+          },
+          "textGore": {
+            "en": "A burst of frozen air that barely raises goosebumps. Did your master teach you spells or gazpacho recipes?",
+            "es": "Un estallido de aire congelado que apenas consigue poner la piel de gallina. ¿Tu maestro te enseñó conjuros o recetas de gazpacho?"
+          },
+          "effects": {
+            "hits": 3
+          },
+          "notation": "hp=3"
+        },
+        "D": {
+          "text": {
+            "en": "Ice crystals form on the foe's clothing.",
+            "es": "Cristales de hielo se forman en la ropa del adversario."
+          },
+          "textGore": {
+            "en": "Ice crystals form on clothing. Decorative, I suppose. As a sorcerer you make an excellent interior decorator.",
+            "es": "Cristales de hielo se forman en la ropa. Decorativo, supongo. Como hechicero eres un excelente decorador de interiores."
+          },
+          "effects": {
+            "hits": 4
+          },
+          "notation": "hp=4"
+        },
+        "E": {
+          "text": {
+            "en": "The cold briefly paralyzes reflexes.",
+            "es": "El frío le paraliza brevemente los reflejos."
+          },
+          "textGore": {
+            "en": "Cold briefly paralyzes reflexes. A minimal achievement for a maximal mediocrity. At least you didn't freeze yourself.",
+            "es": "El frío le paraliza los reflejos brevemente. Un logro mínimo para una mediocridad máxima. Al menos no te has congelado a ti mismo."
+          },
+          "effects": {
+            "hits": 4,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=4 init_loss=1"
+        }
+      }
+    },
+    {
+      "min": 11,
+      "max": 15,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Bitterly cold wind. Sharp as a blade.",
+            "es": "Viento muy frío. Cortante como una cuchilla."
+          },
+          "textGore": {
+            "en": "Cutting wind that at least makes teeth chatter. Lips crack slightly, a thin thread of blood appearing. Almost impressive, for your level.",
+            "es": "Viento cortante que al menos le hace castañetear los dientes. Los labios se agrietan levemente y aparece un hilillo de sangre. Casi impresionante, para tu nivel."
+          },
+          "effects": {
+            "hits": 2,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=2 init_loss=1"
+        },
+        "B": {
+          "text": {
+            "en": "Frigid gust shakes the foe.",
+            "es": "Ráfaga gélida que le sacude."
+          },
+          "textGore": {
+            "en": "Frigid gust shakes the foe. Exposed skin reddens and superficial capillaries begin bursting, leaving purple-black spots. Progress, I suppose.",
+            "es": "Ráfaga gélida que le sacude. La piel expuesta se enrojece y los capilares superficiales empiezan a reventar, dejando puntos morados. Progreso, supongo."
+          },
+          "effects": {
+            "hits": 3,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=3 init_loss=1"
+        },
+        "C": {
+          "text": {
+            "en": "Slightly loses balance on the frost.",
+            "es": "Pierde ligeramente el equilibrio sobre la escarcha."
+          },
+          "textGore": {
+            "en": "Slips on the frost. Hand skin momentarily sticks to armor metal, tearing a thin layer of epidermis upon release.",
+            "es": "Resbala sobre la escarcha. La piel de las manos se pega momentáneamente al metal de la armadura, arrancando una fina capa de epidermis al separarse."
+          },
+          "effects": {
+            "hits": 4,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=4 init_loss=1"
+        },
+        "D": {
+          "text": {
+            "en": "Weak but frigid strike.",
+            "es": "Golpe flojo pero gélido."
+          },
+          "textGore": {
+            "en": "Weak but frigid strike. Skin turns cerulean and hardens. Body hair becomes tiny frost needles that prick with movement.",
+            "es": "Golpe flojo pero gélido. La piel se vuelve cerúlea y se endurece. Los vellos se convierten en diminutas agujas de escarcha que pinchan al moverse."
+          },
+          "effects": {
+            "hits": 5,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=5 init_loss=1"
+        },
+        "E": {
+          "text": {
+            "en": "Frigid gust shakes the foe.",
+            "es": "Ráfaga gélida que sacude al adversario."
+          },
+          "textGore": {
+            "en": "With armor: frost seeps through joints and bites the skin. init_loss=1, hp=5. Without protection: skin begins crystallizing at the edges, cracking like old porcelain. init_loss=2, hp=6.",
+            "es": "Con armadura: la escarcha se filtra por las junturas y muerde la piel. init_loss=1, hp=5. Sin protección: la piel empieza a cristalizar en los bordes, agrietándose como porcelana vieja. init_loss=2, hp=6."
+          },
+          "effects": {
+            "hits": 5,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=5. Con armadura/ropa: init_loss=1. Sin protección: init_loss=2, hp=6."
+        }
+      }
+    },
+    {
+      "min": 16,
+      "max": 20,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Bitterly cold breeze cuts off breathing.",
+            "es": "Brisa muy fría que le corta la respiración."
+          },
+          "textGore": {
+            "en": "Cold cuts off breathing. Lips turn purple and crack, spilling blood that freezes instantly into tiny crimson stalactites on the chin.",
+            "es": "El frío le corta la respiración. Los labios se ponen morados y se agrietan, derramando sangre que se congela al instante en estalactitas diminutas en la barbilla."
+          },
+          "effects": {
+            "hits": 3,
+            "initiativeLossRounds": 1
+          },
+          "notation": "hp=3 init_loss=1"
+        },
+        "B": {
+          "text": {
+            "en": "Bitterly cold wind envelops the foe.",
+            "es": "Viento muy frío que le envuelve."
+          },
+          "textGore": {
+            "en": "Frigid wind wraps like an icy shroud. Nose and ear skin blanches white. Fingers go numb as blood retreats from extremities.",
+            "es": "Viento gélido que le envuelve como un sudario helado. La piel de la nariz y las orejas se blanquea. Los dedos se entumecen y la sangre se retira de las extremidades."
+          },
+          "effects": {
+            "hits": 4,
+            "initiativeLossRounds": 2
+          },
+          "notation": "hp=4 init_loss=2"
+        },
+        "C": {
+          "text": {
+            "en": "Ice cracks beneath the foe's feet.",
+            "es": "El hielo cruje bajo sus pies."
+          },
+          "textGore": {
+            "en": "Ice cracks underfoot and creeps up the boots. Ankle skin cracks in crystalline patterns, tiny blood drops freezing as they emerge.",
+            "es": "El hielo cruje bajo sus pies y trepa por las botas. La piel de los tobillos se agrieta con un patrón cristalino, pequeñas gotas de sangre se congelan al brotar."
+          },
+          "effects": {
+            "hits": 5,
+            "initiativeLossRounds": 2
+          },
+          "notation": "hp=5 init_loss=2"
+        },
+        "D": {
+          "text": {
+            "en": "Loses balance on the icy surface.",
+            "es": "Pierde el equilibrio sobre la superficie helada."
+          },
+          "textGore": {
+            "en": "Loses balance on the icy surface. On falling, palm skin sticks to the ice and tears off upon rising, leaving raw flesh exposed to the cold.",
+            "es": "Pierde el equilibrio sobre la superficie helada. Al caer, la piel de la palma se queda pegada al hielo y se arranca al levantarse, dejando la carne viva expuesta al frío."
+          },
+          "effects": {
+            "hits": 6,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=6 must_stop=1"
+        },
+        "E": {
+          "text": {
+            "en": "Moderate strike. Intense cold.",
+            "es": "Golpe moderado. Frío intenso."
+          },
+          "textGore": {
+            "en": "Moderate strike of intense cold. Impact skin blanches instantly, cells crystallizing beneath the surface. First-degree frostburn.",
+            "es": "Golpe moderado de frío intenso. La piel del impacto se blanquea al instante, las células cristalizan bajo la superficie. Quemadura por congelación de primer grado."
+          },
+          "effects": {
+            "hits": 7,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=7 must_stop=1"
+        }
+      }
+    },
+    {
+      "min": 21,
+      "max": 35,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Minor strike. Frost on the joints.",
+            "es": "Golpe leve. Escarcha en las articulaciones."
+          },
+          "textGore": {
+            "en": "Minor strike. Frost clings to joints; upon flexing fingers, skin cracks like old ceramic, leaving bloody furrows that freeze on contact.",
+            "es": "Golpe leve. La escarcha se adhiere a las articulaciones y al flexionar los dedos, la piel se agrieta como cerámica vieja, dejando surcos sangrantes que se congelan al instante."
+          },
+          "effects": {
+            "hits": 4,
+            "initiativeLossRounds": 2
+          },
+          "notation": "hp=4 init_loss=2"
+        },
+        "B": {
+          "text": {
+            "en": "Strike accompanied by crackling frost.",
+            "es": "Golpe acompañado de escarcha crepitante."
+          },
+          "textGore": {
+            "en": "Strike with crackling frost that expands beneath the skin. Capillaries freeze and burst, leaving purple-black mottling under the epidermis.",
+            "es": "Golpe acompañado de escarcha que crepita al expandirse bajo la piel. Los capilares se congelan y revientan, dejando un moteado morado y negro bajo la epidermis."
+          },
+          "effects": {
+            "hits": 5,
+            "initiativeLossRounds": 2
+          },
+          "notation": "hp=5 init_loss=2"
+        },
+        "C": {
+          "text": {
+            "en": "Moderate but well-placed strike.",
+            "es": "Golpe moderado pero certero."
+          },
+          "textGore": {
+            "en": "Moderate but precise strike. Impact zone skin blanches and hardens. When pressed, it crunches like thin ice. The dermis beneath has crystallized.",
+            "es": "Golpe moderado pero certero. La piel de la zona de impacto se blanquea y endurece. Al presionarla, cruje como hielo fino. La dermis debajo ha cristalizado."
+          },
+          "effects": {
+            "hits": 6,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=6 must_stop=1"
+        },
+        "D": {
+          "text": {
+            "en": "Frostburn on exposed skin.",
+            "es": "Quemadura por congelación en la piel expuesta."
+          },
+          "textGore": {
+            "en": "Frostburn on exposed skin. Flesh turns waxy, translucent; veins visible beneath, dark blue and rigid like frozen wires.",
+            "es": "Quemadura por congelación en la piel expuesta. La carne se vuelve cerosa, translúcida, y las venas se ven azul oscuro debajo, rígidas como alambres congelados."
+          },
+          "effects": {
+            "hits": 7,
+            "mustParryRounds": 1,
+            "bleedPerRound": 1,
+            "penalty": {
+              "value": -20,
+              "rounds": "mustParry"
+            }
+          },
+          "notation": "hp=7 must_stop=1 bleed=1 penalty=-20/ms"
+        },
+        "E": {
+          "text": {
+            "en": "Bitterly cold strike. Frost spreads across the armor.",
+            "es": "Golpe muy frío. La escarcha se extiende por la armadura."
+          },
+          "textGore": {
+            "en": "Frigid strike. Frost spreads across the armor. Upon moving the arm, skin in contact with metal tears off in strips, sticking to the steel.",
+            "es": "Golpe gélido. La escarcha se extiende por la armadura. Al mover el brazo, la piel que estaba en contacto con el metal se arranca en tiras que se quedan pegadas al acero."
+          },
+          "effects": {
+            "hits": 8,
+            "mustParryRounds": 2,
+            "penalty": {
+              "value": -15,
+              "rounds": "mustParry"
+            }
+          },
+          "notation": "hp=8 must_stop=2 penalty=-15/ms"
+        }
+      }
+    },
+    {
+      "min": 36,
+      "max": 45,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Bitterly cold strike. General numbness.",
+            "es": "Golpe muy frío. Entumecimiento general."
+          },
+          "textGore": {
+            "en": "Frigid strike. Numbness spreads like frozen gangrene. Fingertips turn black; crystallized blood shreds capillaries from within.",
+            "es": "Golpe gélido. El entumecimiento se extiende como gangrena helada. Los dedos se vuelven negros por las puntas, la sangre cristalizada desgarra los capilares desde dentro."
+          },
+          "effects": {
+            "hits": 5,
+            "mustParryRounds": 1
+          },
+          "notation": "hp=5 must_stop=1"
+        },
+        "B": {
+          "text": {
+            "en": "Bitterly cold strike. Ice clings to the joints.",
+            "es": "Golpe muy frío. El hielo se adhiere a sus articulaciones."
+          },
+          "textGore": {
+            "en": "Ice clings to joints; attempting movement tears the skin with a dry crunch. Frozen tendons screech like rusted hinges.",
+            "es": "El hielo se adhiere a las articulaciones y al intentar moverse, la piel se desgarra con un crujido seco. Los tendones, congelados, chirrían como bisagras oxidadas."
+          },
+          "effects": {
+            "hits": 6,
+            "mustParryRounds": 1,
+            "initiativeLossRounds": 3
+          },
+          "notation": "hp=6 must_stop=1 init_loss=3"
+        },
+        "C": {
+          "text": {
+            "en": "Frostbite blisters. Skin cracks open.",
+            "es": "Ampollas por congelación. La piel se agrieta."
+          },
+          "textGore": {
+            "en": "Frostbite blisters cover the skin. Upon bursting, crystallized fluid seeps out leaving craters of dead flesh — blue-grey and hard as stone.",
+            "es": "Ampollas de congelación cubren la piel. Al reventar, el fluido sale cristalizado y deja cráteres de carne muerta, gris azulada y dura como piedra."
+          },
+          "effects": {
+            "hits": 7,
+            "mustParryRounds": 2,
+            "bleedPerRound": 1
+          },
+          "notation": "hp=7 must_stop=2 bleed=1"
+        },
+        "D": {
+          "text": {
+            "en": "Facial cold shock. Pain is intense.",
+            "es": "Shock facial por el frío. El dolor es intenso."
+          },
+          "textGore": {
+            "en": "Cold strikes the face like an ice hammer. Nose freezes and skin cracks. Lips split and blood freezes into a grotesque crimson mask.",
+            "es": "El frío golpea la cara como un martillo de hielo. La nariz se congela y la piel se agrieta. Los labios se parten y la sangre se congela formando una máscara carmesí grotesca."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 1,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -5
+            }
+          },
+          "notation": "hp=8 stunned=1 bleed=2 penalty=-5/perm"
+        },
+        "E": {
+          "text": {
+            "en": "Strong strike to lower body. Destroys foot protection.",
+            "es": "Golpe fuerte en la parte inferior del cuerpo. Destruye protecciones de los pies."
+          },
+          "textGore": {
+            "en": "Devastating strike to lower body. Foot protection destroyed. Bare feet: toes freeze solid and blacken, snapping like twigs when walking. penalty=-20/perm.",
+            "es": "Golpe devastador en la parte inferior. Destruye protecciones de los pies. Pies desnudos: los dedos se congelan sólidos y se ennegrecen, quebrándose como ramitas al caminar. penalty=-20/perm."
+          },
+          "effects": {
+            "stunnedRounds": 1
+          },
+          "notation": "stunned=1. Destruye protecciones pies. Pies desnudos: penalty=-20/perm."
+        }
+      }
+    },
+    {
+      "min": 46,
+      "max": 50,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Moderate strike. Numbness spreads.",
+            "es": "Golpe moderado. El entumecimiento se extiende."
+          },
+          "textGore": {
+            "en": "Moderate strike. Numbness reaches the chest. Skin turns translucent and waxy; veins beneath resemble frozen rivers of dark blood.",
+            "es": "Golpe moderado. El entumecimiento se extiende hasta el pecho. La piel se vuelve translúcida y cerosa, las venas debajo parecen ríos congelados de sangre oscura."
+          },
+          "effects": {
+            "hits": 6,
+            "mustParryRounds": 2
+          },
+          "notation": "hp=6 must_stop=2"
+        },
+        "B": {
+          "text": {
+            "en": "Minor frostbite. Skin turns bluish.",
+            "es": "Congelación leve. La piel se vuelve azulada."
+          },
+          "textGore": {
+            "en": "Frostbite turns skin into a mosaic of blue and black. Surface layers harden; upon cracking, they reveal grey, bloodless, dead frozen flesh.",
+            "es": "Congelación que convierte la piel en un mosaico azulado y negro. Las capas superficiales se endurecen y al agrietarse revelan carne gris, sin sangre, muerta y helada."
+          },
+          "effects": {
+            "hits": 7,
+            "mustParryRounds": 2,
+            "bleedPerRound": 2
+          },
+          "notation": "hp=7 must_stop=2 bleed=2"
+        },
+        "C": {
+          "text": {
+            "en": "Cold strikes like a hammer.",
+            "es": "El frío le golpea como un martillo."
+          },
+          "textGore": {
+            "en": "Cold strikes like an ice hammer. Ribs creak as the torso contracts. Chest skin hardens and splits in lines that bleed crystals.",
+            "es": "El frío golpea como un martillo de hielo. Las costillas crujen al contraerse el torso. La piel del pecho se endurece y se parte en líneas que sangran cristales."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=8 stunned=1"
+        },
+        "D": {
+          "text": {
+            "en": "Mild generalized frostbite. Lips turn purple.",
+            "es": "Congelación leve generalizada. Labios morados."
+          },
+          "textGore": {
+            "en": "Generalized frostbite. Purple lips crack to the flesh. Tongue sticks to the palate; tearing it free strips a layer of mucosa that bleeds and freezes.",
+            "es": "Congelación generalizada. Los labios morados se agrietan hasta la carne. La lengua se pega al paladar y al despegarla arranca una capa de mucosa que sangra y se congela."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 1,
+            "bleedPerRound": 2,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "hp=9 stunned=1 bleed=2 penalty=-10/perm"
+        },
+        "E": {
+          "text": {
+            "en": "Frigid whirlwind spins foe around. Weapon flies from grasp.",
+            "es": "Torbellino gélido que le hace girar sobre sí mismo. El arma sale volando."
+          },
+          "textGore": {
+            "en": "A frigid whirlwind spins the foe. Weapon flies free because frozen fingers have snapped at the joints. Three phalanges scatter on the ground like ice dice.",
+            "es": "Un torbellino gélido lo hace girar. El arma sale volando porque los dedos, congelados, se han partido por las articulaciones. Tres falanges caen al suelo como dados de hielo."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=10 stunned=1"
+        }
+      }
+    },
+    {
+      "min": 51,
+      "max": 55,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Destabilizing strike. Ground freezes beneath the foe's feet.",
+            "es": "Golpe que le desestabiliza. El suelo se congela bajo sus pies."
+          },
+          "textGore": {
+            "en": "Ground freezes underfoot and upon falling, the kneecap impacts ice and splits cleanly. The cold cauterizes the pain — almost merciful.",
+            "es": "El suelo se congela bajo sus pies y al caer, la rodilla impacta contra el hielo y la rótula se parte limpiamente. El frío cauteriza el dolor, casi misericordioso."
+          },
+          "effects": {
+            "hits": 7,
+            "stunnedRounds": 1
+          },
+          "notation": "hp=7 stunned=1"
+        },
+        "B": {
+          "text": {
+            "en": "Strong deflected strike. Frostbite on shield wrist.",
+            "es": "Golpe fuerte desviado. Congelación en la muñeca del escudo."
+          },
+          "textGore": {
+            "en": "Strong deflected strike. Shield wrist freezes solid. Attempting to move the fingers, two snap off with a dry crack, like icicles.",
+            "es": "Golpe fuerte desviado. La muñeca del escudo se congela sólida. Al intentar mover los dedos, dos de ellos se parten con un chasquido seco, como carámbanos."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 1,
+            "bleedPerRound": 3
+          },
+          "notation": "hp=8 stunned=1 bleed=3"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to lower body. Without leg armor: shock and intense pain.",
+            "es": "Golpe en la parte inferior del cuerpo. Sin armadura piernas: shock y dolor intenso."
+          },
+          "textGore": {
+            "en": "Strike to lower body. Without leg armor: skin freezes and shatters like glass, exposing muscle that crystallizes within seconds.",
+            "es": "Golpe en la parte inferior del cuerpo. Sin armadura en piernas: la piel se congela y se parte como cristal, dejando el músculo expuesto que se cristaliza en cuestión de segundos."
+          },
+          "effects": {
+            "stunnedRounds": 2,
+            "bleedPerRound": 0
+          },
+          "notation": "stunned=2. Con armadura piernas: bleed=0. Sin armadura: bleed=5."
+        },
+        "D": {
+          "text": {
+            "en": "Strike to flank. Driven back 1.5m. Blisters across entire impact zone.",
+            "es": "Golpe en costado. Retrocede 1.5m. Ampollas por toda la zona de impacto."
+          },
+          "textGore": {
+            "en": "Strike to flank. Driven back 1.5m. Impact zone skin becomes an ice plate that cracks and peels, revealing frozen blue-grey muscle. Blisters everywhere.",
+            "es": "Golpe en el costado. Retrocede 1.5m. La piel de toda la zona de impacto se convierte en una placa de hielo que se agrieta y descama, revelando músculo congelado azul grisáceo. Ampollas por toda la zona."
+          },
+          "effects": {
+            "hits": 10,
+            "stunnedRounds": 2,
+            "bleedPerRound": 3
+          },
+          "notation": "hp=10 stunned=2 bleed=3"
+        },
+        "E": {
+          "text": {
+            "en": "Strong lateral strike. Numbing pain paralyzes.",
+            "es": "Fuerte golpe lateral. Dolor entumecedor que paraliza."
+          },
+          "textGore": {
+            "en": "Strong lateral strike. Pain so intense it feels like heat. Blood crystallizes beneath the skin at impact, forming internal needles that shred surrounding tissue.",
+            "es": "Fuerte golpe lateral. El dolor es tan intenso que parece calor. La sangre de la zona de impacto se cristaliza bajo la piel, formando agujas internas que desgarran el tejido circundante."
+          },
+          "effects": {
+            "hits": 11,
+            "noParryRounds": 1,
+            "bleedPerRound": 4
+          },
+          "notation": "hp=11 cant_stop=1 bleed=4"
+        }
+      }
+    },
+    {
+      "min": 56,
+      "max": 60,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strong but diffuse strike. Cold envelops like a shroud.",
+            "es": "Golpe fuerte pero difuso. El frío le envuelve como un manto."
+          },
+          "textGore": {
+            "en": "Cold wraps like a funeral shroud. Skin turns waxy and brittle. Eyelashes freeze and upon blinking, tear from the eyelids with tiny drops of frozen blood.",
+            "es": "El frío le envuelve como un manto funerario. La piel se vuelve cérea y quebradiza. Las pestañas se congelan y al parpadear, se arrancan de los párpados con diminutas gotas de sangre congelada."
+          },
+          "effects": {
+            "hits": 8,
+            "stunnedRounds": 2
+          },
+          "notation": "hp=8 stunned=2"
+        },
+        "B": {
+          "text": {
+            "en": "All wood on back becomes useless and brittle from freezing.",
+            "es": "Toda la madera en la espalda se vuelve inútil y quebradiza por la congelación."
+          },
+          "textGore": {
+            "en": "All wood on the back becomes brittle as glass. Skin beneath froze to it; upon shattering, it takes chunks of dermis and muscle.",
+            "es": "Toda la madera en la espalda se vuelve quebradiza como cristal. La piel bajo la madera se ha congelado a ella, y al romperse, se lleva trozos de dermis y músculo."
+          },
+          "effects": {
+            "hits": 9,
+            "stunnedRounds": 2,
+            "bleedPerRound": 2
+          },
+          "notation": "hp=9 stunned=2 bleed=2"
+        },
+        "C": {
+          "text": {
+            "en": "Freezing blast against back. Exposed organic matter destroyed.",
+            "es": "Congelación contra la espalda. Materia orgánica expuesta destruida."
+          },
+          "textGore": {
+            "en": "Freezing blast to the back. Exposed organic matter destroyed. Beneath, skin has crystallized like sugar glass; dorsal muscles resemble slaughterhouse meat in a cold room.",
+            "es": "Congelación contra la espalda. La materia orgánica expuesta se destruye, pero debajo la piel se ha cristalizado como azúcar glass, y los músculos dorsales parecen carne de matadero colgada en una cámara frigorífica."
+          },
+          "effects": {
+            "hits": 9,
+            "noParryRounds": 1
+          },
+          "notation": "hp=9 cant_stop=1"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to shield arm. Deep frostbite.",
+            "es": "Golpe en brazo del escudo. Congelación profunda."
+          },
+          "textGore": {
+            "en": "Strike to shield arm. Deep frostbite turns forearm muscles into solid blocks. Veins congest with crystallized blood that shreds vessel walls.",
+            "es": "Golpe en el brazo del escudo. Congelación profunda que convierte los músculos del antebrazo en bloques sólidos. Las venas se congestionan de sangre cristalizada que desgarra las paredes vasculares."
+          },
+          "effects": {
+            "noParryRounds": 1,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -15
+            }
+          },
+          "notation": "hp=0 cant_stop=1 bleed=3 penalty=-15/perm"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to weapon arm. Cold runs up to the shoulder.",
+            "es": "Golpe en brazo del arma. El frío le recorre hasta el hombro."
+          },
+          "textGore": {
+            "en": "Strike to weapon arm. Cold runs to the shoulder, freezing nerves one by one. Fingers blanch and harden. Bending the elbow splits the skin in a clean cut that doesn't bleed — the blood is frozen.",
+            "es": "Golpe en el brazo del arma. El frío le recorre hasta el hombro, congelando los nervios uno a uno. Los dedos se blanquean y endurecen. Al flexionar el codo, la piel se parte en un corte limpio que no sangra: la sangre está congelada."
+          },
+          "effects": {
+            "noParryRounds": 1,
+            "bleedPerRound": 4,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "hp=0 cant_stop=1 bleed=4 penalty=-20/perm"
+        }
+      }
+    },
+    {
+      "min": 61,
+      "max": 65,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Cold penetrates to the bone.",
+            "es": "El frío le penetra hasta los huesos."
+          },
+          "textGore": {
+            "en": "Cold penetrates to the bone. Literally. Bone marrow begins crystallizing; bones creak from within, threatening to crack like old pottery.",
+            "es": "El frío le penetra hasta los huesos. Literalmente. La médula ósea empieza a cristalizar y los huesos crujen desde dentro, amenazando con resquebrajarse como cerámica vieja."
+          },
+          "effects": {
+            "hits": 9,
+            "noParryRounds": 1
+          },
+          "notation": "hp=9 cant_stop=1"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to leg. Deep frostbite in tissues.",
+            "es": "Golpe en pierna. Congelación profunda en los tejidos."
+          },
+          "textGore": {
+            "en": "Strike to leg. Deep tissue frostbite. Thigh muscle hardens like a cold-room ham. Skin retracts leaving cracks that expose crystallized fascia.",
+            "es": "Golpe en la pierna. La congelación penetra los tejidos profundos. El músculo del muslo se endurece como un jamón en cámara fría. La piel se retrae dejando grietas que exponen fascia cristalizada."
+          },
+          "effects": {
+            "hits": 10,
+            "noParryRounds": 1,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -5
+            }
+          },
+          "notation": "hp=10 cant_stop=1 bleed=3 penalty=-5/perm"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to leg. Leather boots and greaves destroyed by freezing.",
+            "es": "Golpe en pierna. Botas y grebas de cuero destruidas por la congelación."
+          },
+          "textGore": {
+            "en": "Strike to leg. Leather boots and greaves shatter into frozen fragments that embed in the skin. Shin flesh freezes to the bone, dark blue and gleaming.",
+            "es": "Golpe en la pierna. Las botas y grebas de cuero estallan en fragmentos congelados que se incrustan en la piel. La carne de la espinilla se congela al hueso, azul oscura y brillante."
+          },
+          "effects": {
+            "hits": 11,
+            "stunnedRounds": 4
+          },
+          "notation": "hp=11 stunned=4"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to shield arm. Without shield: arm useless (muscles/nerves).",
+            "es": "Golpe en brazo del escudo. Sin escudo: brazo inútil (músculos/nervios)."
+          },
+          "textGore": {
+            "en": "Strike to shield arm. With shield: hp=20, entire arm trembles and muscles harden like stone. Without shield: arm muscles and nerves crystallize; arm hangs useless like a dead branch. stunned=5.",
+            "es": "Golpe en brazo del escudo. Con escudo: hp=20, el brazo entero tiembla y los músculos se endurecen como piedra. Sin escudo: los músculos y nervios del brazo cristalizan, el brazo cuelga inútil como una rama muerta. stunned=5."
+          },
+          "effects": {
+            "hits": 20
+          },
+          "notation": "Con escudo: hp=20. Sin escudo: brazo inútil (músculos/nervios), stunned=5."
+        },
+        "E": {
+          "text": {
+            "en": "Strike to weapon arm. Drops everything. Frostbite to the elbow.",
+            "es": "Golpe en brazo del arma. Deja caer todo. Congelación hasta el codo."
+          },
+          "textGore": {
+            "en": "Strike to weapon arm. Drops everything — fingers have frozen solid. Frostbite to the elbow leaves the forearm rigid, dark blue, with cracked skin showing crystallized muscle.",
+            "es": "Golpe en brazo del arma. Deja caer todo porque los dedos se han congelado sólidos. La congelación hasta el codo deja el antebrazo rígido, azul oscuro, con la piel agrietada mostrando músculo cristalizado."
+          },
+          "effects": {
+            "hits": 13,
+            "stunnedRounds": 3,
+            "penalty": {
+              "value": -30
+            }
+          },
+          "notation": "hp=13 stunned=3 penalty=-30/perm"
+        }
+      }
+    },
+    {
+      "min": 66,
+      "max": 66,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to chest. Drops everything from numbed hands.",
+            "es": "Golpe en el pecho. Deja caer todo de las manos entumecidas."
+          },
+          "textGore": {
+            "en": "Strike to chest. Hands so numb that fingers snap upon gripping. Drops everything. Two fingernails remain on the ground, torn away with the frost.",
+            "es": "Golpe en el pecho. Las manos están tan entumecidas que los dedos se parten al intentar agarrar. Deja caer todo. Dos uñas se quedan en el suelo, arrancadas con la escarcha."
+          },
+          "effects": {
+            "hits": 10,
+            "noParryRounds": 3
+          },
+          "notation": "hp=10 cant_stop=3"
+        },
+        "B": {
+          "text": {
+            "en": "Cold paralyzes foe completely.",
+            "es": "El frío le paraliza por completo."
+          },
+          "textGore": {
+            "en": "Cold paralyzes foe completely. Body coated in frost that penetrates pores. Without armor: blood thickens and oozes slowly, freezing into red stalactites. bleed=5.",
+            "es": "El frío le paraliza por completo. El cuerpo se cubre de una capa de escarcha que penetra los poros. Sin armadura: la sangre se espesa y brota lentamente, congelándose en estalactitas rojas. bleed=5."
+          },
+          "effects": {
+            "noParryRounds": 4
+          },
+          "notation": "cant_stop=4. Sin armadura/capa: bleed=5."
+        },
+        "C": {
+          "text": {
+            "en": "Falls to the ground.",
+            "es": "Cae al suelo."
+          },
+          "textGore": {
+            "en": "Falls to the ground. With wrist armor: congested blood bursts capillaries, bleed=3. Without armor: wrist skin shatters into crystals, veins visible blue-black, frozen solid. penalty=-25, bleed=6.",
+            "es": "Cae al suelo con un golpe seco. Con armadura en muñecas: la sangre congestionada revienta los capilares, bleed=3. Sin armadura: la piel de las muñecas se parte en cristales, las venas se ven azul-negro, congeladas sólidas. penalty=-25, bleed=6."
+          },
+          "effects": {
+            "stunnedRounds": 6,
+            "bleedPerRound": 3
+          },
+          "notation": "stunned=6. Con armadura muñecas: bleed=3. Sin armadura: penalty=-25/perm, bleed=6."
+        },
+        "D": {
+          "text": {
+            "en": "Strike to neck.",
+            "es": "Golpe en cuello."
+          },
+          "textGore": {
+            "en": "Strike to neck. With armor: cold freezes neck veins which swell grotesquely beneath cerulean skin. stunned=6, bleed=4. Without armor: trachea freezes and attempting to breathe produces the crunch of stepped-on ice. stunned=3, penalty=-50, bleed=5.",
+            "es": "Golpe en el cuello. Con armadura: el frío congela las venas del cuello que se hinchan grotescamente bajo la piel cerúlea. stunned=6, bleed=4. Sin armadura: la tráquea se congela y al intentar respirar cruje como hielo pisado. stunned=3, penalty=-50, bleed=5."
+          },
+          "effects": {
+            "stunnedRounds": 6,
+            "bleedPerRound": 4
+          },
+          "notation": "Con armadura cuello: stunned=6, bleed=4. Sin armadura: stunned=3, penalty=-50/perm, bleed=5."
+        },
+        "E": {
+          "text": {
+            "en": "Strike to shoulder. Nerves and cartilage destroyed by freezing. Shoulder useless. Without helm: unconscious 1 day.",
+            "es": "Golpe en el hombro. Nervios y cartílagos destrozados por la congelación. Hombro inútil. Sin yelmo: inconsciente 1 día."
+          },
+          "textGore": {
+            "en": "Well executed. Strike to shoulder. Nerves and cartilage crystallize; upon moving the arm, they pulverize with a nauseating crunch. Shoulder becomes a bag of frozen gravel. Without helm: cold penetrates the skull, unconscious 1 day, bleed=6.",
+            "es": "Bien ejecutado. Golpe en el hombro. Los nervios y cartílagos cristalizan y al mover el brazo se pulverizan con un crujido nauseabundo. El hombro queda como un saco de grava helada. Sin yelmo: el frío penetra el cráneo, inconsciente 1 día, bleed=6."
+          },
+          "effects": {
+            "hits": 15
+          },
+          "notation": "hp=15. Hombro inútil. Sin yelmo: outcome=incapacitation (1 día), bleed=6."
+        }
+      }
+    },
+    {
+      "min": 67,
+      "max": 70,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to back. Freezing spreads along the spine.",
+            "es": "Golpe en espalda. La congelación se extiende por la columna."
+          },
+          "textGore": {
+            "en": "Strike to back. Freezing spreads along the spine like icy vines. Each vertebra creaks beneath frost; skin cracks following the spinal line.",
+            "es": "Golpe en la espalda. La congelación se extiende por la columna como enredadera de hielo. Cada vértebra cruje bajo la escarcha y la piel se agrieta siguiendo la línea de la espina dorsal."
+          },
+          "effects": {
+            "hits": 10,
+            "noParryRounds": 1,
+            "penalty": {
+              "value": -5
+            }
+          },
+          "notation": "hp=10 cant_stop=1 penalty=-5/perm"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to back. Cold penetrates between vertebrae.",
+            "es": "Golpe en espalda. El frío penetra entre las vértebras."
+          },
+          "textGore": {
+            "en": "Strike to back. Cold penetrates between vertebrae, freezing cerebrospinal fluid. Intervertebral discs harden; upon moving, the foe hears a horrifying internal screech.",
+            "es": "Golpe en la espalda. El frío penetra entre las vértebras, congelando el líquido cefalorraquídeo. Los discos intervertebrales se endurecen y al moverse, el adversario oye un chirrido interno espantoso."
+          },
+          "effects": {
+            "hits": 11,
+            "stunnedRounds": 2,
+            "noParryRounds": 1,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "hp=11 stunned=2 cant_stop=1 penalty=-10/perm"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to back. Frost visible on the skin.",
+            "es": "Golpe en espalda. Escarcha visible sobre la piel."
+          },
+          "textGore": {
+            "en": "Strike to back. Frost coats the skin like a second crystal dermis. Upon twisting the torso, the ice layer cracks and tears the skin away in bloody strips.",
+            "es": "Golpe en la espalda. La escarcha cubre la piel como una segunda dermis de cristal. Al girar el torso, la capa de hielo se parte y arranca la piel con ella en tiras sanguinolentas."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 2,
+            "noParryRounds": 1,
+            "penalty": {
+              "value": -15
+            }
+          },
+          "notation": "hp=12 stunned=2 cant_stop=1 penalty=-15/perm"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to back. Impact courses through entire body.",
+            "es": "Golpe en espalda. El impacto le recorre entero."
+          },
+          "textGore": {
+            "en": "Strike to back knocks foe down. Impact freezes dorsal muscles solid. Upon falling, skin splits and reveals frozen blue-grey flesh, bloodless.",
+            "es": "Golpe en la espalda que lo derriba. El impacto congela los músculos dorsales sólidos. Al caer, la piel se parte por el impacto y revela carne congelada gris azulada, sin sangre."
+          },
+          "effects": {
+            "hits": 13,
+            "stunnedRounds": 3,
+            "noParryRounds": 1,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "hp=13 stunned=3 cant_stop=1 penalty=-20/perm"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to shield arm. Without shield: arm frozen useless.",
+            "es": "Golpe en brazo del escudo. Sin escudo: brazo congelado inútil."
+          },
+          "textGore": {
+            "en": "Strike to shield arm. With shield: falls along with two fingers that snap off like icicles. bleed=2. Without shield: arm freezes solid to the shoulder, useless, crystallized muscles visible through translucent skin. stunned=6.",
+            "es": "Golpe en brazo del escudo. Con escudo: el escudo cae junto con dos dedos que se parten como carámbanos. bleed=2. Sin escudo: el brazo se congela sólido hasta el hombro, inútil, los músculos cristalizados visibles bajo la piel translúcida. stunned=6."
+          },
+          "effects": {
+            "bleedPerRound": 2
+          },
+          "notation": "Con escudo: bleed=2. Sin escudo: brazo inútil, stunned=6."
+        }
+      }
+    },
+    {
+      "min": 71,
+      "max": 75,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Unbalancing strike. Pain and shock overwhelm the foe.",
+            "es": "Golpe de desequilibrio. El dolor y el shock le anulan."
+          },
+          "textGore": {
+            "en": "Pain and shock overwhelm the foe. Facial skin freezes; lips split to the gums and blood freezes into a grotesque crimson beard.",
+            "es": "El dolor y el shock le anulan. La piel del rostro se congela, los labios se parten hasta la encía y la sangre se congela formando una barba carmesí y grotesca."
+          },
+          "effects": {
+            "hits": 11,
+            "stunnedRounds": 2,
+            "penalty": {
+              "value": -10
+            }
+          },
+          "notation": "hp=11 stunned=2 penalty=-10/perm"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to shield flank. Pain and shock are severe.",
+            "es": "Golpe en costado del escudo. El dolor y el shock son severos."
+          },
+          "textGore": {
+            "en": "Strike to shield flank. Pain and shock are severe. Ribs contract from cold; skin between them cracks, exposing frozen intercostal musculature.",
+            "es": "Golpe en el costado del escudo. El dolor y el shock son severos. Las costillas se contraen por el frío y la piel entre ellas se agrieta, dejando ver la musculatura intercostal congelada."
+          },
+          "effects": {
+            "hits": 12,
+            "noParryRounds": 2,
+            "bleedPerRound": 3
+          },
+          "notation": "hp=12 cant_stop=2 bleed=3"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to flank. Shock and deep tissue freezing.",
+            "es": "Golpe en costado. Shock y congelación profunda de los tejidos."
+          },
+          "textGore": {
+            "en": "Strike to flank. Deep tissue freezing crystallizes to the viscera. Spleen hardens like an ice stone; upon movement, an ominous internal crunch is heard.",
+            "es": "Golpe en el costado. La congelación profunda cristaliza los tejidos hasta las vísceras. El bazo se endurece como una piedra de hielo y al moverse se oye un crujido interno ominoso."
+          },
+          "effects": {
+            "noParryRounds": 2,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -20
+            }
+          },
+          "notation": "hp=0 cant_stop=2 bleed=3 penalty=-20/perm"
+        },
+        "D": {
+          "text": {
+            "en": "Shield arm shoulder freezes solid. Arm rendered useless.",
+            "es": "El hombro del brazo del escudo se congela. Brazo inutilizado."
+          },
+          "textGore": {
+            "en": "Shield arm shoulder freezes solid. Joint crystallizes with an audible snap. Tendons become brittle as glass, shattering at the slightest movement. Arm useless.",
+            "es": "El hombro del brazo del escudo se congela sólido. La articulación cristaliza con un chasquido audible. Los tendones se vuelven quebradizos como cristal y se parten al menor movimiento. Brazo inútil."
+          },
+          "effects": {
+            "hits": 14,
+            "stunnedRounds": 2
+          },
+          "notation": "hp=14 stunned=2"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to weapon arm. Freezing and total numbness. Arm useless.",
+            "es": "Golpe en brazo del arma. Congelación y entumecimiento total. Brazo inútil."
+          },
+          "textGore": {
+            "en": "Strike to weapon arm. Total freezing crystallizes muscles, tendons, and nerves. Arm stands rigid, nearly translucent, with veins visible like black roots under ice. Arm completely useless.",
+            "es": "Golpe en el brazo del arma. La congelación total cristaliza músculos, tendones y nervios. El brazo queda rígido, translúcido casi, con las venas visibles como raíces negras bajo hielo. Brazo completamente inútil."
+          },
+          "effects": {
+            "hits": 15,
+            "stunnedRounds": 3
+          },
+          "notation": "hp=15 stunned=3"
+        }
+      }
+    },
+    {
+      "min": 76,
+      "max": 80,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to chest. Cold grips like a fist of ice.",
+            "es": "Golpe en el pecho. El frío le aprieta como un puño de hielo."
+          },
+          "textGore": {
+            "en": "Cold grips the chest like an ice fist. Ribs creak inward. Torso skin hardens and splits in a mosaic pattern, revealing dark blue frozen muscle.",
+            "es": "El frío le aprieta el pecho como un puño de hielo. Las costillas crujen hacia dentro. La piel del torso se endurece y se parte en un patrón de mosaico, revelando músculo congelado azul oscuro."
+          },
+          "effects": {
+            "hits": 12,
+            "stunnedRounds": 2,
+            "noParryRounds": 1
+          },
+          "notation": "hp=12 stunned=2 cant_stop=1"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to chest. Frost seeps between the ribs.",
+            "es": "Golpe en el pecho. La escarcha se filtra entre las costillas."
+          },
+          "textGore": {
+            "en": "Strike to chest. Frost seeps between ribs and freezes the pleura. Each breath causes crystallized membranes to crack and split — stabbing pain with every inhale.",
+            "es": "Golpe en el pecho. La escarcha se filtra entre las costillas y congela la pleura. Al respirar, las membranas cristalizadas crujen y se parten, causando punzadas de dolor con cada aliento."
+          },
+          "effects": {
+            "hits": 13,
+            "stunnedRounds": 4,
+            "bleedPerRound": 3,
+            "penalty": {
+              "value": -15
+            }
+          },
+          "notation": "hp=13 stunned=4 bleed=3 penalty=-15/perm"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to chest. Without armor: falls.",
+            "es": "Golpe en pecho. Sin armadura: cae."
+          },
+          "textGore": {
+            "en": "Strike to chest. Blood crystallizes inside torso veins. bleed=4. With armor: armor freezes to the chest, fusing with skin. stunned=3. Without armor: pectoral muscles become ice slabs that crack and fall away. penalty=-25.",
+            "es": "Golpe en el pecho. La sangre cristaliza dentro de las venas del torso. bleed=4. Con armadura: la armadura se congela al pecho, fundiéndose con la piel. stunned=3. Sin armadura: los músculos pectorales se convierten en losas de hielo que se agrietan y caen. penalty=-25."
+          },
+          "effects": {
+            "stunnedRounds": 3,
+            "bleedPerRound": 4
+          },
+          "notation": "bleed=4. Con armadura pecho: stunned=3. Sin armadura: cae, penalty=-25/perm."
+        },
+        "D": {
+          "text": {
+            "en": "Strike to chest. Freezing entombs the foe in ice.",
+            "es": "Golpe en pecho. La congelación le atrapa como una tumba de hielo."
+          },
+          "textGore": {
+            "en": "Chest freezes as if entombed in an ice sarcophagus. Lungs contract and breathing becomes an agonized whistle. Each heartbeat slows audibly.",
+            "es": "El pecho se congela como si lo encerraran en un sarcófago de hielo. Los pulmones se contraen y la respiración se vuelve un silbido agónico. Cada latido del corazón se ralentiza audiblemente."
+          },
+          "effects": {
+            "hits": 15,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": -25
+            }
+          },
+          "notation": "hp=15 cant_stop=3 penalty=-25/perm"
+        },
+        "E": {
+          "text": {
+            "en": "Strike to chest. Falls to the ground. Drops everything. Shock and nerve damage from frostbite.",
+            "es": "Golpe en pecho. Cae al suelo. Deja caer todo. Shock y daños nerviosos por congelación."
+          },
+          "textGore": {
+            "en": "Strike to chest. Falls. Drops everything. Torso nerves freeze and pain transforms into terrible numbness. Chest skin has turned black and brittle like obsidian.",
+            "es": "Golpe en el pecho. Cae al suelo. Deja caer todo. Los nervios del torso se congelan y el dolor muta en un entumecimiento terrible. La piel del pecho se ha vuelto negra y quebradiza como obsidiana."
+          },
+          "effects": {
+            "stunnedRounds": 12,
+            "penalty": {
+              "value": -30
+            }
+          },
+          "notation": "hp=0 stunned=12 penalty=-30/perm"
+        }
+      }
+    },
+    {
+      "min": 81,
+      "max": 85,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to back. Ice spreads across the entire surface.",
+            "es": "Golpe en espalda. El hielo se extiende por toda la superficie."
+          },
+          "textGore": {
+            "en": "Ice spreads across the entire back like a crystalline plague. Muscles harden layer by layer. Skin turns translucent — blue-grey flesh visible beneath, motionless.",
+            "es": "El hielo se extiende por toda la espalda como una plaga cristalina. Los músculos se endurecen capa por capa. La piel se vuelve translúcida y se ve la carne azul grisácea debajo, inmóvil."
+          },
+          "effects": {
+            "hits": 13,
+            "noParryRounds": 2
+          },
+          "notation": "hp=13 cant_stop=2"
+        },
+        "B": {
+          "text": {
+            "en": "Strike to back. Freezing penetrates to the marrow.",
+            "es": "Golpe en espalda. La congelación penetra hasta la médula."
+          },
+          "textGore": {
+            "en": "Freezing penetrates to the spinal marrow. Spinal nerves crystallize one by one, causing involuntary spasms as each segment shuts down. Back skin cracks like a frozen lake.",
+            "es": "La congelación penetra hasta la médula de la columna. Los nervios espinales se cristalizan uno a uno, causando espasmos involuntarios mientras cada segmento se apaga. La piel de la espalda se parte como un lago helado."
+          },
+          "effects": {
+            "hits": 14,
+            "noParryRounds": 3,
+            "bleedPerRound": 4
+          },
+          "notation": "hp=14 cant_stop=3 bleed=4"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to thigh. Bone shatters from freezing. Flesh crystallizes.",
+            "es": "Golpe en muslo. El hueso se rompe por la congelación. La carne cristaliza."
+          },
+          "textGore": {
+            "en": "Masterful. Strike to thigh. Femur freezes from the marrow outward and snaps with an obscene crack. Flesh crystallizes — the cross-section reveals layers of pink ice, vitrified muscle, and bone splinters.",
+            "es": "Magistral. Golpe en el muslo. El hueso del fémur se congela desde la médula hacia fuera y se rompe con un chasquido obsceno. La carne cristaliza y al mirar el corte se ven capas de hielo rosado, músculo vitrificado y astillas de hueso."
+          },
+          "effects": {
+            "stunnedRounds": 6,
+            "bleedPerRound": 5,
+            "penalty": {
+              "value": -40
+            }
+          },
+          "notation": "hp=0 stunned=6 bleed=5 penalty=-40/perm"
+        },
+        "D": {
+          "text": {
+            "en": "Both hands freeze solid. Loses use of both arms.",
+            "es": "Ambas manos se congelan sólidas. Pierde el uso de los dos brazos."
+          },
+          "textGore": {
+            "en": "Both hands freeze solid. Fingers fuse into ice blocks with flesh inside. Loses use of both arms. Striking the hands against anything would shatter them like porcelain vases.",
+            "es": "Ambas manos se congelan sólidas. Los dedos se fusionan en bloques de hielo con carne dentro. Pierde el uso de ambos brazos. Al golpear las manos contra algo, se partirían como jarrones de porcelana."
+          },
+          "effects": {
+            "stunnedRounds": 9,
+            "bleedPerRound": 6
+          },
+          "notation": "hp=0 stunned=9 bleed=6"
+        },
+        "E": {
+          "text": {
+            "en": "Throat and lungs frozen. Falls to the ground suffocating.",
+            "es": "Garganta y pulmones congelados. Cae al suelo asfixiado."
+          },
+          "textGore": {
+            "en": "Chilling. Throat and lungs freeze. Falls to the ground suffocating. Coughing expels frozen blood crystals and fragments of vitrified lung tissue. The trachea crunches like ice underfoot with each attempt to breathe.",
+            "es": "Escalofriante. Garganta y pulmones se congelan. Cae al suelo asfixiado. Al toser, expulsa cristales de sangre congelada y fragmentos de tejido pulmonar vitrificado. La tráquea cruje como hielo bajo las botas con cada intento de respirar."
+          },
+          "effects": {
+            "hits": 17,
+            "outcome": "death"
+          },
+          "notation": "hp=17 outcome=death"
+        }
+      }
+    },
+    {
+      "min": 86,
+      "max": 90,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to legs. Falls. Without armor: loses left foot.",
+            "es": "Golpe en piernas. Cae. Sin armadura: pierde pie izquierdo."
+          },
+          "textGore": {
+            "en": "Strike to legs. Falls. With armor: calf muscles freeze solid beneath creaking metal. stunned=2. Without armor: loses left foot, which snaps at the ankle like a frozen branch. The stump is frozen flesh, dark blue, bloodless. penalty=-70.",
+            "es": "Golpe en las piernas. Cae. Con armadura: los músculos de las pantorrillas se congelan sólidos bajo el metal que cruje. stunned=2. Sin armadura: pierde el pie izquierdo, que se parte por el tobillo como una rama helada. El muñón es carne congelada, azul oscura, sin sangre. penalty=-70."
+          },
+          "effects": {
+            "stunnedRounds": 2
+          },
+          "notation": "Con armadura: stunned=2. Sin armadura: pierde pie izquierdo, penalty=-70/perm."
+        },
+        "B": {
+          "text": {
+            "en": "Strike to legs. Falls. Without armor: loses a foot.",
+            "es": "Golpe en piernas. Cae. Sin armadura: pierde un pie."
+          },
+          "textGore": {
+            "en": "Strike to legs. Falls. With armor: leg blood crystallizes inside veins, which burst one by one beneath the skin. stunned=3. Without armor: loses a foot that fragments upon hitting the ground, scattering chunks of frozen bone and flesh. penalty=-85.",
+            "es": "Golpe en las piernas. Cae. Con armadura: la sangre de las piernas cristaliza dentro de las venas, que revientan una a una bajo la piel. stunned=3. Sin armadura: pierde un pie que se fragmenta al golpear el suelo, esparciendo trozos de hueso y carne congelada. penalty=-85."
+          },
+          "effects": {
+            "stunnedRounds": 3
+          },
+          "notation": "Con armadura: stunned=3. Sin armadura: pierde pie, penalty=-85/perm."
+        },
+        "C": {
+          "text": {
+            "en": "Strike to legs. Destroys protection. Both feet frozen solid.",
+            "es": "Golpe en piernas. Destruye protecciones. Ambos pies congelados sólidos."
+          },
+          "textGore": {
+            "en": "Strike to legs. Protection destroyed. Both feet freeze solid: toes fuse into ice blocks of bone and flesh. Crumbling with each step, rendered useless.",
+            "es": "Golpe en las piernas. Destruye protecciones. Ambos pies se congelan sólidos: los dedos se fusionan en bloques de hielo con hueso y carne dentro. Quebrándose a cada paso, inutilizados."
+          },
+          "effects": {
+            "stunnedRounds": 9,
+            "bleedPerRound": 6,
+            "penalty": {
+              "value": -80
+            }
+          },
+          "notation": "hp=0 stunned=9 bleed=6 penalty=-80/perm"
+        },
+        "D": {
+          "text": {
+            "en": "Strike to upper chest. Knocked down. With chest armor: unconscious. Without armor: dies in 12 rounds (heart chilled).",
+            "es": "Golpe en pecho superior. Derriba. Con armadura pecho: inconsciente. Sin armadura: muere en 12 asaltos (corazón enfriado)."
+          },
+          "textGore": {
+            "en": "Notable. Strike to upper chest. Knocked down. With armor: lungs cool; each breath weaker than the last. Unconscious. Without armor: heart chills degree by degree. Each beat slower, weaker, until it stops. Dies in 12 rounds.",
+            "es": "Notable. Golpe en el pecho superior. Derriba. Con armadura: los pulmones se enfrían, cada respiración es más débil. Inconsciente. Sin armadura: el corazón se enfría grado a grado. Cada latido es más lento, más débil, hasta que se detiene. Muere en 12 asaltos."
+          },
+          "effects": {
+            "outcome": "incapacitation"
+          },
+          "notation": "Con armadura pecho: outcome=incapacitation. Sin armadura: outcome=death (12 asaltos)."
+        },
+        "E": {
+          "text": {
+            "en": "Strike to back. Spine freezes and shatters into a thousand pieces. Generalized shock.",
+            "es": "Golpe en espalda. La columna vertebral se congela y se rompe en mil pedazos. Shock generalizado."
+          },
+          "textGore": {
+            "en": "Splendid. Strike to back. Spine freezes solid and internal pressure shatters it into a thousand pieces of bone and ice. Vertebral fragments embed in surrounding muscle like shrapnel. Generalized shock.",
+            "es": "Espléndido. Golpe en la espalda. La columna vertebral se congela sólida y la presión interna la hace estallar en mil pedazos de hueso y hielo. Los fragmentos vertebrales se incrustan en los músculos circundantes como metralla. Shock generalizado."
+          },
+          "effects": {
+            "outcome": "death"
+          },
+          "notation": "outcome=death"
+        }
+      }
+    },
+    {
+      "min": 91,
+      "max": 95,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to head knocks foe down. Without helm: loses both ears.",
+            "es": "Golpe en cabeza que derriba. Sin yelmo: pierde las 2 orejas."
+          },
+          "textGore": {
+            "en": "Strike to head knocks foe down. With helm: frost penetrates openings, freezing ears black. stunned=3. Without helm: ears freeze solid and snap off with a nauseating crunch, falling like two petals of bloodied ice. stunned=6, penalty=-50.",
+            "es": "Golpe en la cabeza que derriba. Con yelmo: la escarcha penetra por las aberturas, congelando las orejas que se ennegrecen. stunned=3. Sin yelmo: las orejas se congelan sólidas y se parten con un crujido nauseabundo, cayendo al suelo como dos pétalos de hielo ensangrentado. stunned=6, penalty=-50."
+          },
+          "effects": {
+            "stunnedRounds": 3
+          },
+          "notation": "Con yelmo: stunned=3. Sin yelmo: stunned=6, penalty=-50/perm, pierde orejas."
+        },
+        "B": {
+          "text": {
+            "en": "Strike to hip. Shatters to pieces from freezing.",
+            "es": "Golpe en cadera. Se rompe en pedazos por la congelación."
+          },
+          "textGore": {
+            "en": "Devastating. Strike to hip. Iliac bone freezes to the marrow and explodes into frozen bone fragments. Joint pulverizes. Pelvic shards protrude from the flesh like ice teeth. Leg connected only by tendons and skin.",
+            "es": "Demoledor. Golpe en la cadera. El hueso ilíaco se congela hasta la médula y estalla en fragmentos de hueso helado. La articulación se pulveriza. Los trozos de pelvis sobresalen de la carne como dientes de hielo. La pierna queda conectada solo por tendones y piel."
+          },
+          "effects": {
+            "hits": 17,
+            "noParryRounds": 3,
+            "penalty": {
+              "value": -75
+            }
+          },
+          "notation": "hp=17 cant_stop=3 penalty=-75/perm"
+        },
+        "C": {
+          "text": {
+            "en": "Strike to abdomen. With armor: unconscious. Without armor: dies in 9 rounds (internal organs).",
+            "es": "Golpe en abdomen. Con armadura: inconsciente. Sin armadura: muere en 9 asaltos (órganos internos)."
+          },
+          "textGore": {
+            "en": "Strike to abdomen. With armor: organs chill and go into shock. Unconscious, hp=17. Without armor: intestines freeze and crack inside the abdomen. Liver crystallizes and splits. Kidneys become ice stones. Dies in 9 rounds.",
+            "es": "Golpe en el abdomen. Con armadura: los órganos se enfrían y entran en shock. Inconsciente, hp=17. Sin armadura: los intestinos se congelan y se resquebrajan dentro del abdomen. El hígado cristaliza y se parte. Los riñones se convierten en piedras de hielo. Muere en 9 asaltos."
+          },
+          "effects": {
+            "hits": 17,
+            "outcome": "incapacitation"
+          },
+          "notation": "Con armadura: outcome=incapacitation, hp=17. Sin armadura: outcome=death (9 asaltos)."
+        },
+        "D": {
+          "text": {
+            "en": "Blood freezes completely within the veins.",
+            "es": "La sangre se congela por completo dentro de las venas."
+          },
+          "textGore": {
+            "en": "The ancient texts did not do justice to this level of destruction. Blood freezes completely within the veins. Every blood vessel in the body bursts simultaneously as ice expands. Skin mottles purple-black as death spreads from heart to extremities.",
+            "es": "Los textos antiguos no hacían justicia a este nivel de destrucción. La sangre se congela por completo dentro de las venas. Cada vaso sanguíneo del cuerpo estalla simultáneamente al expandirse el hielo. La piel se cubre de un moteado púrpura y negro mientras la muerte se extiende desde el corazón hacia las extremidades."
+          },
+          "effects": {
+            "hits": 18,
+            "outcome": "death"
+          },
+          "notation": "hp=18 outcome=death"
+        },
+        "E": {
+          "text": {
+            "en": "Lower half of body freezes completely. A macabre sculpture.",
+            "es": "La mitad inferior del cuerpo se congela por completo. Una escultura macabra."
+          },
+          "textGore": {
+            "en": "A masterwork of ice. Lower body freezes completely. Legs become pillars of ice with vitrified bone and muscle within. A macabre sculpture: the expression of agony frozen for eternity on the face.",
+            "es": "Obra maestra del hielo. La mitad inferior del cuerpo se congela por completo. Las piernas se convierten en columnas de hielo con hueso y músculo vitrificado dentro. Una escultura macabra: la expresión de agonía congelada para la eternidad en el rostro."
+          },
+          "effects": {
+            "hits": 19,
+            "outcome": "death"
+          },
+          "notation": "hp=19 outcome=death"
+        }
+      }
+    },
+    {
+      "min": 96,
+      "max": 99,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Strike to neck. Without armor: loses lips, cannot speak 2 weeks, unconscious.",
+            "es": "Golpe en cuello. Sin armadura: pierde labios, no habla 2 semanas, inconsciente."
+          },
+          "textGore": {
+            "en": "Strike to neck. With armor: cold paralyzes cervical nerves. stunned=9. Without armor: lips freeze solid and shatter into pieces that fall like chunks of pink ceramic. Cannot speak for 2 weeks. Unconscious.",
+            "es": "Golpe en el cuello. Con armadura: el frío paraliza los nervios cervicales. stunned=9. Sin armadura: los labios se congelan sólidos y se parten en pedazos que caen al suelo como trozos de cerámica rosa. No puede hablar en 2 semanas. Inconsciente."
+          },
+          "effects": {
+            "stunnedRounds": 9
+          },
+          "notation": "Con armadura: stunned=9. Sin armadura: outcome=incapacitation, pierde labios."
+        },
+        "B": {
+          "text": {
+            "en": "Strike to neck and throat. With neck armor: unconscious. Without armor: neck freezes and shatters to pieces, dies in 9 rounds.",
+            "es": "Golpe en cuello y garganta. Con armadura cuello: inconsciente. Sin armadura: cuello se congela y rompe en pedazos, muere en 9 asaltos."
+          },
+          "textGore": {
+            "en": "Exquisite. Strike to neck and throat. With neck armor: cold penetrates, neck muscles crystallize, unconscious. Without armor: neck freezes completely and upon falling, breaks apart. Head rolls free from the body through an ice fracture. Dies in 9 rounds.",
+            "es": "Exquisito. Golpe en cuello y garganta. Con armadura: el frío penetra y los músculos del cuello cristalizan, inconsciente. Sin armadura: el cuello se congela completamente y al caer, se parte en pedazos. La cabeza rueda separada del cuerpo por una fractura de hielo. Muere en 9 asaltos."
+          },
+          "effects": {
+            "outcome": "incapacitation"
+          },
+          "notation": "Con armadura cuello: outcome=incapacitation. Sin armadura: outcome=death (9 asaltos)."
+        },
+        "C": {
+          "text": {
+            "en": "Strike to flank. Pelvis frozen and shattered to pieces. Shock and nerve damage.",
+            "es": "Golpe en costado. Pelvis congelada y rota en pedazos. Shock y lesiones nerviosas."
+          },
+          "textGore": {
+            "en": "Strike to flank. Pelvis freezes to the marrow and explodes into fragments that perforate frozen intestines. Nerve shock is absolute. Pelvic organs become a mass of crystals and pulverized bone.",
+            "es": "Golpe en el costado. La pelvis se congela hasta la médula y estalla en fragmentos que perforan los intestinos congelados. El shock nervioso es absoluto. Los órganos pélvicos se convierten en una masa de cristales y hueso pulverizado."
+          },
+          "effects": {
+            "hits": 18,
+            "outcome": "death"
+          },
+          "notation": "hp=18 outcome=death"
+        },
+        "D": {
+          "text": {
+            "en": "Heart and lungs freeze suddenly. Shock and asphyxiation.",
+            "es": "Corazón y pulmones se congelan de repente. Shock y asfixia."
+          },
+          "textGore": {
+            "en": "Well done. The bards will lack the words for this. Heart flash-freezes: a block of ice that ceases beating instantly. Lungs crystallize; upon the last attempt to breathe, they fragment like blown glass. Shock and asphyxiation.",
+            "es": "Bien hecho. Los bardos no podrán cantar esto porque les faltarán las palabras. El corazón se congela de golpe: un bloque de hielo que deja de latir al instante. Los pulmones se cristalizan y al último intento de respirar, se fragmentan como cristal soplado. Shock y asfixia."
+          },
+          "effects": {
+            "hits": 19,
+            "outcome": "death"
+          },
+          "notation": "hp=19 outcome=death"
+        },
+        "E": {
+          "text": {
+            "en": "Foe becomes a statue of ice. Motionless and lifeless.",
+            "es": "El adversario se convierte en una estatua de hielo. Inmóvil y sin vida."
+          },
+          "textGore": {
+            "en": "The magnum opus of eternal cold. Foe becomes a perfect ice statue. Every cell crystallized. Every drop of blood turned to frozen ruby. Motionless, lifeless — a monument to your power. Almost beautiful, were it not for the expression of absolute terror frozen upon the face.",
+            "es": "La magnum opus del frío eterno. El adversario se convierte en una estatua de hielo perfecta. Cada célula cristalizada. Cada gota de sangre convertida en rubí helado. Inmóvil, sin vida, un monumento a tu poder. Casi hermoso, si no fuera por la expresión de terror absoluto congelada en su rostro."
+          },
+          "effects": {
+            "hits": 20,
+            "attackerBonus": 10,
+            "outcome": "death"
+          },
+          "notation": "hp=20 outcome=death bonus=10"
+        }
+      }
+    },
+    {
+      "min": 100,
+      "max": 100,
+      "results": {
+        "A": {
+          "text": {
+            "en": "Coma for 1 month. Loses nose. Severe frostbite and shock.",
+            "es": "Coma durante 1 mes. Pierde la nariz. Congelación grave y shock."
+          },
+          "textGore": {
+            "en": "Coma for 1 month. Nose, frozen solid, snaps and falls to the ground in three pieces of frozen cartilage. Frostbite so severe that facial skin cracks to the bone. Brain slows to near-cessation.",
+            "es": "Coma durante 1 mes. La nariz, congelada sólida, se parte y cae al suelo en tres pedazos de cartílago helado. La congelación es tan severa que la piel de la cara se agrieta hasta el hueso. El cerebro se ralentiza hasta casi detenerse."
+          },
+          "effects": {
+            "hits": 21,
+            "outcome": "incapacitation"
+          },
+          "notation": "hp=21 outcome=incapacitation"
+        },
+        "B": {
+          "text": {
+            "en": "Head freezes solid and desiccates. Brain and skull brittle as glass.",
+            "es": "La cabeza se congela y reseca. Cerebro y cráneo quebradizos como cristal."
+          },
+          "textGore": {
+            "en": "Fascinating result. Head freezes and desiccates. Brain crystallizes into a geode of pink ice, visible through the skull which has become translucent and brittle as Bohemian crystal. One tap and it would shatter to dust.",
+            "es": "Fascinante resultado. La cabeza se congela y se reseca. El cerebro se cristaliza como una geoda de hielo rosado, visible a través del cráneo que se vuelve translúcido y quebradizo como cristal de Bohemia. Un golpecito y se haría añicos."
+          },
+          "effects": {
+            "attackerBonus": 5,
+            "outcome": "death"
+          },
+          "notation": "outcome=death bonus=5"
+        },
+        "C": {
+          "text": {
+            "en": "Destroys eyes. Coma 2 weeks. Permanent paralysis from neck down.",
+            "es": "Destruye los ojos. Coma 2 semanas. Parálisis permanente del cuello para abajo."
+          },
+          "textGore": {
+            "en": "Clinically perfect destruction. Eyes freeze and explode inside the sockets, spilling crystallized vitreous humor. Coma 2 weeks. Spinal cord freezes solid: permanent paralysis from neck down. Condemned to live in a prison of frozen flesh.",
+            "es": "Destrucción clínica perfecta. Los ojos se congelan y estallan dentro de las cuencas, derramando humor vítreo cristalizado. Coma 2 semanas. La médula espinal se congela sólida: parálisis permanente del cuello para abajo. Condenado a vivir en una cárcel de carne congelada."
+          },
+          "effects": {
+            "outcome": "incapacitation"
+          },
+          "notation": "outcome=incapacitation"
+        },
+        "D": {
+          "text": {
+            "en": "Devastating strike. Chest shatters to pieces. Bodily fluids freeze solid.",
+            "es": "Golpe demoledor. El pecho se rompe en pedazos. Los fluidos corporales se congelan."
+          },
+          "textGore": {
+            "en": "Superb. Devastating strike. Chest freezes and ice pressure causes it to explode. Ribs fly outward like frozen bone shrapnel. Lungs, heart, everything fragments into a rain of red and white crystals. Bodily fluids freeze into a pool of rubies.",
+            "es": "Soberbio. Golpe demoledor. El pecho se congela y la presión del hielo lo hace estallar en pedazos. Las costillas salen disparadas como metralla de hueso helado. Los pulmones, el corazón, todo se fragmenta en una lluvia de cristales rojos y blancos. Los fluidos corporales se congelan formando un charco de rubíes."
+          },
+          "effects": {
+            "hits": 20,
+            "outcome": "death"
+          },
+          "notation": "hp=20 outcome=death"
+        },
+        "E": {
+          "text": {
+            "en": "Body freezes completely and shatters into a thousand pieces upon landing 6 meters back. Nothing left to identify.",
+            "es": "El cuerpo se congela por completo y se rompe en mil pedazos al caer 6 metros más atrás. No queda nada que identificar."
+          },
+          "textGore": {
+            "en": "The definitive work of cryomancy. Body freezes completely in an instant: every cell, every drop of blood, every thought — crystallized. The ice statue is hurled 6 meters back and upon impact with the ground, explodes into ten thousand fragments of bone, flesh, and ice. Nothing left to identify. Not even the gods could reassemble this puzzle. Instant death.",
+            "es": "La obra definitiva de la criomancia. El cuerpo se congela por completo en un instante: cada célula, cada gota de sangre, cada pensamiento, cristalizado. La estatua de hielo sale despedida 6 metros hacia atrás y al impactar contra el suelo, explota en diez mil fragmentos de hueso, carne y hielo. No queda nada que identificar. Ni los dioses podrían recomponer este rompecabezas. Muerte instantánea."
+          },
+          "effects": {
+            "outcome": "death"
+          },
+          "notation": "outcome=death"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "attack-table.schema.json",
+  "title": "Attack table",
+  "description": "A weapon, unarmed/creature or elemental spell attack table: roll (rows) x armour type (columns) -> hits and critical.",
+  "type": "object",
+  "required": ["id", "slug", "kind", "category", "source", "name", "criticalTypes", "armorTypes", "rows"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "common.schema.json#/$defs/tableId" },
+    "slug": { "$ref": "common.schema.json#/$defs/slug" },
+    "kind": { "const": "attack-table" },
+    "category": { "enum": ["weapon", "unarmed-or-creature", "spell"] },
+    "source": { "$ref": "common.schema.json#/$defs/source" },
+    "name": { "$ref": "common.schema.json#/$defs/i18n" },
+    "group": { "$ref": "common.schema.json#/$defs/i18n" },
+    "criticalTypes": {
+      "description": "Critical type codes this table can produce (see data/catalogs/critical-types.json).",
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[A-Z]$" }
+    },
+    "fumbleRange": {
+      "type": "object",
+      "required": ["min", "max"],
+      "properties": { "min": { "type": "integer" }, "max": { "type": "integer" } }
+    },
+    "weapon": {
+      "type": "object",
+      "properties": {
+        "lengthM": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+        "weightKg": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+        "breakNumbers": { "oneOf": [{ "type": "array", "items": { "type": "integer" } }, { "type": "string" }] },
+        "gripRange": { "type": "object", "properties": { "min": { "type": "integer" }, "max": { "type": "integer" } } }
+      }
+    },
+    "rangeModifiers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["fromM", "toM", "modifier"],
+        "properties": { "fromM": { "type": "number" }, "toM": { "type": "number" }, "modifier": { "type": "integer" } }
+      }
+    },
+    "reload": {
+      "type": "object",
+      "properties": {
+        "type": { "type": "string" },
+        "modifier": { "type": "integer" },
+        "description": { "$ref": "common.schema.json#/$defs/i18n" }
+      }
+    },
+    "sizeLimits": {
+      "description": "Highest result usable by an attack of each size (creature tables), e.g. { small: 105 }.",
+      "type": "object",
+      "additionalProperties": { "type": "integer" }
+    },
+    "notes": { "$ref": "common.schema.json#/$defs/i18n" },
+    "armorTypes": {
+      "description": "Column order of every row's results array. Usually 20 down to 1.",
+      "type": "array",
+      "items": { "type": "integer", "minimum": 1, "maximum": 20 },
+      "minItems": 1
+    },
+    "rows": {
+      "description": "Sorted from the highest roll down. Rolls below the lowest row miss.",
+      "type": "array",
+      "items": {
+        "allOf": [
+          { "$ref": "common.schema.json#/$defs/roll" },
+          {
+            "type": "object",
+            "required": ["results"],
+            "properties": {
+              "results": {
+                "description": "One cell per armorTypes entry. null = no effect. 'F' = fumble. Otherwise <hits>[<severity A-J>[<critical type>]], e.g. '8', '5A', '14EK'.",
+                "type": "array",
+                "items": {
+                  "oneOf": [
+                    { "type": "null" },
+                    { "type": "string", "pattern": "^(F|\\d+([A-J][A-Z]?)?)$" }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "additionalProperties": false
+}

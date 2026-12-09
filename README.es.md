@@ -2,7 +2,7 @@
 
 *[English version](README.md)*
 
-Las tablas de combate de **Rolemaster (2.ª edición, edición española de JOC Internacional)** en **JSON** limpio y legible por máquinas, con vistas en **Markdown** en español e inglés.
+Las tablas de combate de **Rolemaster (2.ª edición, edición española de JOC Internacional)** en **JSON** limpio y legible por máquinas, y un generador de vistas en **Markdown** en español e inglés.
 
 > ⚠️ **Proyecto de aficionados, no oficial y sin ánimo de lucro.** No está afiliado a Iron Crown Enterprises (ICE) ni a JOC Internacional. El material del juego pertenece a sus titulares y se comparte para quienes tienen los libros, que están descatalogados. **Lee el [aviso legal](DISCLAIMER.es.md) antes de usarlo.**
 
@@ -23,7 +23,7 @@ La documentación completa (formato, esquemas, herramientas) está en el [README
 | Maniobras | *todavía ninguna; se busca ayuda* | `data/maneuvers/` |
 | Catálogos (tipos de armadura, de crítico, severidades, recarga) | 4 | `data/catalogs/` |
 
-Vistas en Markdown: **[Español](markdown/es/README.md)** · **[English](markdown/en/README.md)**. Erratas conocidas: [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
+Las vistas en Markdown no se guardan en el repositorio, para que pese poco. Para generarlas, descarga el repositorio (Code → Download ZIP) y ejecuta `npm run render` (Node 18+). Luego abre `markdown/es/README.md`. Erratas conocidas: [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
 
 ## Nombres de archivo
 
@@ -44,7 +44,7 @@ Lee [CONTRIBUTING.md](CONTRIBUTING.md) (en inglés). En resumen:
 
 - ⏳ **Es un proyecto de tiempo libre, no a tiempo completo. Las revisiones pueden tardar semanas o meses.** Gracias por tu paciencia.
 - Nadie hace push directamente. Todo entra mediante un pull request revisado, desde un fork.
-- Edita solo `data/`, ejecuta `npm run check` y sube también el `markdown/` regenerado.
+- Edita solo `data/` y ejecuta `npm run check` antes de subir los cambios. No subas `markdown/`.
 - Cita libro, tabla y página en cada corrección.
 - Solo ediciones descatalogadas. Nunca material de productos que estén a la venta. Nada de escaneos ni PDFs.
 - Una tabla, o un tipo de corrección, por pull request.

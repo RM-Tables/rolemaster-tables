@@ -24,7 +24,7 @@ This repository is maintained by one person in their free time. It is **not a fu
 1. **Only material from the source editions listed in [`data/sources.json`](data/sources.json).** To add a new book, propose it in an issue first.
 2. **Never add material from a product that is currently sold** (any in-print ICE product). This project only covers out-of-print editions.
 3. **No scans, PDFs or images of book pages.** Only structured data.
-4. **Edit `data/` only.** `markdown/` is generated: run `npm run render` and commit the result together with your data change.
+4. **Edit `data/` only.** `markdown/` is generated locally by `npm run render` and is git-ignored. Don't commit it.
 5. **Follow the schema and naming scheme** (see [README.md](README.md#data-format)). Run `npm run check` before you push. It has to pass.
 6. **One table, or one kind of fix, per pull request.**
 7. **Corrections must cite the source:** book, table number and, if possible, the page. Explain what was wrong. ("Row 76-80, column C: book says +6 hits, file had +9.")
@@ -40,4 +40,4 @@ Open an issue with the **"Table correction"** template. You don't need to know J
 
 1. Copy the matching file from [`templates/`](templates/) into the correct `data/` folder.
 2. Name it `<table number, zero-padded, dashes>-<english-slug>.json`, for example `02-12-broadsword.json`.
-3. Fill it in, run `npm run check`, and commit both `data/` and `markdown/`.
+3. Fill it in, run `npm run check`, and commit the `data/` file.

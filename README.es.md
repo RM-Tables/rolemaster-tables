@@ -20,7 +20,7 @@ La documentación completa (formato, esquemas, herramientas) está en el [README
 | Críticos de hechizos | 15.8.2 – 15.8.5 | `data/criticals/spells/` |
 | Pifias (armas, sin armas, hechizos) | 4.13, 4.14, 15.7 | `data/fumbles/` |
 | Modificadores a la TR (ataque básico de hechizos) | 15.1 | `data/resistance-rolls/` |
-| Maniobras | *todavía ninguna; se busca ayuda* | `data/maneuvers/` |
+| Maniobras (de movimiento y estáticas) | 15.3.1, 15.7.4 | `data/maneuvers/` |
 | Catálogos (tipos de armadura, de crítico, severidades, recarga) | 4 | `data/catalogs/` |
 
 Las vistas en Markdown no se guardan en el repositorio, para que pese poco. Para generarlas, descarga el repositorio (Code → Download ZIP) y ejecuta `npm run render` (Node 18+). Luego abre `markdown/es/README.md`. Erratas conocidas: [KNOWN-ISSUES.md](KNOWN-ISSUES.md).

@@ -54,6 +54,11 @@
           "description": "Optional graphic variant of the text, written for this project.",
           "$ref": "common.schema.json#/$defs/i18n"
         },
+        "status": {
+          "description": "Maneuver outcome class.",
+          "enum": ["failure", "no-action", "partial", "success", "extraordinary"]
+        },
+        "percentComplete": { "description": "Movement maneuvers: percentage of the action completed.", "type": "integer" },
         "effects": { "$ref": "#/$defs/effects" },
         "notation": { "description": "Effects in the compact notation of the Spanish edition, e.g. '+6PV 3O ✗'.", "type": "string" }
       },

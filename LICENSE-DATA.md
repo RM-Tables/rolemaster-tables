@@ -1,6 +1,6 @@
 # Licence for the data
 
-The files under `data/` and `markdown/` contain two kinds of material. They are licensed differently.
+The files under `data/`, and the Markdown views generated from them, contain two kinds of material. They are licensed differently.
 
 ## 1. Third-party material: not licensed by this project
 

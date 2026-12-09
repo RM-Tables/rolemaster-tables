@@ -29,8 +29,10 @@ The combat tables for **Rolemaster (2nd edition, Spanish edition by JOC Internac
 | Spell criticals (heat, electricity, cold, impact) | 15.8.2 – 15.8.5 (4) | `data/criticals/spells/` |
 | Fumbles (weapon, unarmed, spell) | 4.13, 4.14, 15.7 (3) | `data/fumbles/` |
 | Resistance-roll modifiers (basic spell attack) | 15.1 (1) | `data/resistance-rolls/` |
-| Maneuvers | *none yet, help wanted* | `data/maneuvers/` |
+| Maneuvers (moving, static) | 15.3.1, 15.7.4 (2) | `data/maneuvers/` |
 | Catalogs: armour types, critical types, severities, reload rules | 4 | `data/catalogs/` |
+
+Maneuver results carry a `status` (`failure`, `no-action`, `partial`, `success`, `extraordinary`) and, for moving maneuvers, a `percentComplete`.
 
 Every critical and fumble result has its text in **English and Spanish**, its **effects as structured fields** (hits, stun, bleeding, parry restrictions, penalties, death…), and an optional, more graphic **"gore" text variant**.
 
@@ -192,7 +194,7 @@ Try `npm run example` for a full attack → critical resolution.
 |---|---|
 | `npm run validate` | Checks every file in `data/` against the schema and the naming rules |
 | `npm run render` | Generates the Markdown views in `markdown/` from `data/` (local only, not committed) |
-| `npm run check` | Validates and renders everything (this is what CI runs) |
+| `npm run check` | Validates `data/` (this is what CI runs) |
 
 The JSON Schemas also work with any standard validator, for example `npx ajv-cli validate --spec=draft2020 -s schema/attack-table.schema.json -r schema/common.schema.json -d "data/attack-tables/**/*.json"`.
 

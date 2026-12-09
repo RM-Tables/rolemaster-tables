@@ -8,6 +8,7 @@
   "engines": { "node": ">=18" },
   "scripts": {
     "validate": "node tools/validate.mjs",
+    "render": "node tools/render-markdown.mjs",
     "check": "node tools/validate.mjs",
     "example": "node tools/example.mjs"
   }

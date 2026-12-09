@@ -26,11 +26,11 @@
       "additionalProperties": false
     },
     "roll": {
-      "description": "Inclusive roll range. max null = open-ended (no upper limit). unmodified = applies to the unmodified (natural) roll only.",
+      "description": "Inclusive roll range. min null = no lower limit, max null = no upper limit. unmodified = applies to the unmodified (natural) roll only.",
       "type": "object",
       "required": ["min", "max"],
       "properties": {
-        "min": { "type": "integer" },
+        "min": { "type": ["integer", "null"] },
         "max": { "type": ["integer", "null"] },
         "unmodified": { "type": "boolean" }
       }

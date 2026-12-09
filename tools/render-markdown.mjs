@@ -8,14 +8,14 @@ import { DATA, ROOT, listDataFiles, readJson } from './lib.mjs'
 const LANGS = ['en', 'es']
 const OUT = join(ROOT, 'markdown')
 const L = {
-  en: { roll: 'Roll', at: 'AT', result: 'Result', effects: 'Effects', source: 'Source', table: 'Table', unmod: 'unmodified',
+  en: { to: 'to', roll: 'Roll', at: 'AT', result: 'Result', effects: 'Effects', source: 'Source', table: 'Table', unmod: 'unmodified',
         generated: 'Generated from', doNotEdit: 'do not edit by hand.', fumble: 'Fumble range', crits: 'Critical types',
         legend: 'Cells: `hits[severity[critical type]]`, `F` = fumble, `·` = no effect. Rolls below the lowest row miss.',
         index: 'Rolemaster tables', size: 'Maximum result by attack size', range: 'Range modifiers', notes: 'Notes',
         hits: 'hits', stun: 'stunned', must: 'must parry', noparry: 'no parry', bleed: 'bleed/rnd', init: 'initiative lost',
         atk: 'attacker', pen: 'penalty', death: 'death', incap: 'incapacitated', ifArm: 'if armoured', spell: 'spell lost',
         pp: 'power points lost', dev: 'spell deviated', cap: 'spell capacity lost', rnds: 'rnds' },
-  es: { roll: 'Tirada', at: 'TA', result: 'Resultado', effects: 'Efectos', source: 'Fuente', table: 'Tabla', unmod: 'sin modificar',
+  es: { to: 'a', roll: 'Tirada', at: 'TA', result: 'Resultado', effects: 'Efectos', source: 'Fuente', table: 'Tabla', unmod: 'sin modificar',
         generated: 'Generado a partir de', doNotEdit: 'no editar a mano.', fumble: 'Rango de pifia', crits: 'Tipos de crítico',
         legend: 'Celdas: `PV[severidad[tipo de crítico]]`, `F` = pifia, `·` = sin efecto. Las tiradas por debajo de la fila más baja fallan.',
         index: 'Tablas de Rolemaster', size: 'Resultado máximo por tamaño del ataque', range: 'Modificadores por distancia', notes: 'Notas',
@@ -26,9 +26,9 @@ const L = {
 
 const t = (obj, lang) => (obj ? obj[lang] ?? obj.en ?? Object.values(obj)[0] : '')
 const esc = (s) => String(s ?? '').replace(/\|/g, '\\|').replace(/\n/g, ' ')
-const pad = (n) => String(n).padStart(2, '0')
+const pad = (n) => (n < 0 ? String(n) : String(n).padStart(2, '0'))
 const roll = (r, s) => {
-  const base = r.max == null ? `${pad(r.min)}+` : r.min === r.max ? pad(r.min) : `${pad(r.min)}-${pad(r.max)}`
+  const base = r.min == null ? `≤ ${pad(r.max)}` : r.max == null ? `${pad(r.min)}+` : r.min === r.max ? pad(r.min) : `${pad(r.min)} ${s.to} ${pad(r.max)}`
   return r.unmodified ? `${base} (${s.unmod})` : base
 }
 
@@ -86,7 +86,8 @@ function renderResult(table, rel, lang, s) {
     for (const r of table.rows) {
       const res = r.results[col.id]
       if (!res) continue
-      out.push(`| ${roll(r, s)} | ${esc(t(res.text, lang))} | ${esc(effects(res.effects, s))} |`)
+      const pct = res.percentComplete != null ? `**${res.percentComplete}%** ` : ''
+      out.push(`| ${roll(r, s)} | ${pct}${esc(t(res.text, lang))} | ${esc(effects(res.effects, s))} |`)
     }
     out.push('')
   }

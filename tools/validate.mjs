@@ -27,10 +27,10 @@ function checkRows(file, rows, width, cellCheck) {
   if (!Array.isArray(rows) || rows.length === 0) return err(file, 'rows must be a non-empty array')
   const ranges = []
   rows.forEach((r, i) => {
-    if (!Number.isInteger(r.min)) err(file, `row ${i}: min must be an integer`)
+    if (r.min !== null && !Number.isInteger(r.min)) err(file, `row ${i}: min must be an integer or null`)
     if (r.max !== null && !Number.isInteger(r.max)) err(file, `row ${i}: max must be an integer or null`)
-    if (r.max != null && r.max < r.min) err(file, `row ${i}: max < min`)
-    if (!r.unmodified) ranges.push([r.min, r.max ?? Infinity, i])
+    if (r.max != null && r.min != null && r.max < r.min) err(file, `row ${i}: max < min`)
+    if (!r.unmodified) ranges.push([r.min ?? -Infinity, r.max ?? Infinity, i])
     cellCheck(r, i)
   })
   ranges.sort((a, b) => a[0] - b[0])

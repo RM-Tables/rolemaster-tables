@@ -39,7 +39,7 @@ export function parseCell(cell) {
 
 /** The row whose range contains `roll` (rows may be in any order). */
 export function findRow(table, roll, { unmodified = false } = {}) {
-  const hits = table.rows.filter((r) => roll >= r.min && (r.max == null || roll <= r.max))
+  const hits = table.rows.filter((r) => (r.min == null || roll >= r.min) && (r.max == null || roll <= r.max))
   if (unmodified) {
     const u = hits.find((r) => r.unmodified)
     if (u) return u
